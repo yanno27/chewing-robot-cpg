@@ -44,9 +44,9 @@ cd controller
 python jaw_gui.py
 ```
 
-"Coupled CPG" opens the settings of the controller described in the report. [`controller/README.md`](controller/README.md)
-explains them. Keep hands out of the jaw while it moves. The controller ends a run above the hard stop set in the dialog,
-and the firmware stops at 200 N.
+"Coupled CPG" opens the settings of the controller described in the report, explained in
+[`controller/README.md`](controller/README.md). The controller ends a run above the hard stop set in the dialog, and the
+firmware stops at 200 N. Hands must stay out of the jaw while it moves.
 
 **The numbers and figures of the report:**
 
@@ -60,18 +60,10 @@ This takes about a minute and writes to `analysis/results/`, where the results a
 
 The code was written with Python 3.13 on macOS.
 
-## Limits to know before using it
-
-- The load cells read the sideways force in one direction only, because the firmware cuts each channel at zero
-  (`robot_tests/sideways_push_test.py`). The vertical force is the one the controller relies on.
-- The switch that keeps the unloading rule off on the flat top of the redesigned path was added after the mixing test and
-  checked on the logs, not in a run on the robot.
-- The logs do not say which food was on the robot. `data/runs.csv` gives it where it was noted.
-
 ## Credits
 
 The robot, its original firmware (v4) and the first version of the PC interface are by Barbara De Groot
 (*Towards replicating the full chewing process: Initial development of a Stewart platform-based chewing robot*, master
-thesis, CREATE Lab, EPFL, 2026; [Bdg9/RoboticsJawArduino](https://github.com/Bdg9/RoboticsJawArduino)). The original repository
-has no licence, so ask before reusing the firmware or the interface outside the lab. The mixing score follows ViewGum
+thesis, CREATE Lab, EPFL, 2026; [Bdg9/RoboticsJawArduino](https://github.com/Bdg9/RoboticsJawArduino)).
+The original repository has no licence. The mixing score follows ViewGum
 (Halazonetis et al., *Journal of Oral Rehabilitation*, 2013, [doi:10.1111/joor.12043](https://doi.org/10.1111/joor.12043)).

@@ -1,6 +1,6 @@
 # Tests on the robot
 
-Close the interface first: it holds the serial port. Each script finds the Teensy by itself (or use `--port`), writes a folder
+The interface must be closed, because it holds the serial port. Each script finds the Teensy by itself (or use `--port`), writes a folder
 in `force_run_results/` here, and explains its steps in its first lines and with `--help`.
 
 | Script | Question | Needs |

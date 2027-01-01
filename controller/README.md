@@ -25,7 +25,7 @@
 | lowering of the top of the bite | `_reflex_now`, `auto_reflex_gain` |
 | bite depth *b* from the peak force | `_learn_bite` |
 | choice of the path from the stiffness | `_update_mix_target` |
-| unloading rule | `_sudden_drop` and the part of `_cpg_step` that calls it |
+| unloading rule | `_sudden_drop` and the part of `_cpg_step` that calls it. Off on the flat top of the redesigned path: a switch added after the mixing test and checked on the logs, not on the robot |
 | probe (optional) | `_probe_step`, `_finish_probe` |
 
 ## Starting a run

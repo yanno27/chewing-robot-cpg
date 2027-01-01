@@ -1,6 +1,6 @@
 # Analysis of the report
 
-Run in this order; each script says in its first lines what it reads and writes.
+The scripts run in this order; the first lines of each say what it reads and writes.
 
 | Script | Writes (in `results/`) |
 |---|---|

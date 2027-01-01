@@ -4,7 +4,7 @@ Robot runs of 15 October to 19 December 2026 and the mixing scores, as used in t
 of what the controller wrote.
 
 ```
-runs.csv            index: one row per run, with its file, food, settings and firmware. Start here.
+runs.csv            index: one row per run, with its file, food, settings and firmware
 runs/
   development/      306 runs by date, recorded while the controller was being developed
   rigid_object/     6 runs on metal, with and without the probe (9 November)
@@ -27,7 +27,7 @@ chewed in several runs has several files.
 | Column | Meaning |
 |---|---|
 | `run`, `file` | name of the run; its log, relative to this folder. The events are in the same place, `..._events.csv` |
-| `group`, `name` | subfolder; the name typed in the interface. Names were typed by hand and some are wrong or outdated: trust `condition` and `food` |
+| `group`, `name` | subfolder; the name typed in the interface. Names were typed by hand; where they differ, `condition` and `food` are correct |
 | `food` | where it was noted; empty: not noted |
 | `condition`, `piece`, `specimen` | mixing test: condition, piece 1 to 5, label of the piece in `mixing_scores/` |
 | `patterns` | files of `controller/patterns/`; "a -> b": the jaw moved between the two. `late_grinding`, used in two early runs, is not in the repository |
@@ -36,7 +36,7 @@ chewed in several runs has several files.
 | `firmware` | v4, v5, v5.1 or v5.2, from the dates of flashing, since the logs do not store it |
 | `feedforward`, `friction_comp` | firmware options on |
 | `fast_start` | 1: the force of the first bites was not capped ("force ramp-up" off) |
-| `real_clock` | 0: older runs, whose controller clock ran slower than real time. Use `t_wall_s` there |
+| `real_clock` | 0: older runs, whose controller clock ran slower than real time; `t_wall_s` is the real time |
 | `loading_mm`, `opens_for_food`, `pause_every` | opening at which the food is loaded (0: none); opens wider for thick food; pause every n bites |
 | `unloading_closing_only` | 1: the unloading rule acts only while the jaw closes |
 | `position_logged` | 1: the jaw position was measured |
@@ -52,7 +52,7 @@ The settings were read from the titles of the saved plots, because the logs do n
 |---|---|
 | `t_s`, `t_wall_s` | controller time; real time (s) |
 | `F_N`, `F_norm_N` | vertical bite force, which the controller uses; size of the force in all directions (N, tared) |
-| `Fx_tared_N`, `Fy_tared_N` | sideways and front-back force (N, tared). Read in one direction only, see the main README |
+| `Fx_tared_N`, `Fy_tared_N` | sideways and front-back force (N, tared). Read in one direction only, because the firmware cuts each load-cell channel at zero |
 | `reflex_mm` | lowering of the top of the bite by the force |
 | `bite_depth`, `pattern_mix` | *b* and *m* of the report |
 | `x_mm`, `y_mm`, `z_mm` | target position of the jaw now (mm; z upwards, the teeth touch at 403) |
@@ -87,8 +87,7 @@ One face was photographed every five cycles, both faces after 50, 60 and 100. St
 
 `healthy-grind-5mm-R2` is a surplus sixth piece of its condition. It is not part of the group of five.
 
-## Not included
+## Not in the repository
 
-- The raw force samples (about 1000 per second, 1.3 GB) and the plots saved with each run.
-- 97 other runs, which the report does not use.
-- The original photographs (816 files).
+Raw force samples (about 1000 per second, 1.3 GB), the plots saved with each run, 97 runs not used in the report, and the 816
+original photographs.

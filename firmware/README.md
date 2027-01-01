@@ -3,7 +3,7 @@
 | Folder | What it is |
 |---|---|
 | `jaw_code_v5.2/` | **needed by the controller.** v4 plus feed-forward, friction compensation, a faster position filter and a position report |
-| `jaw_code_v4/` | the firmware as the robot was received, from [Bdg9/RoboticsJawArduino](https://github.com/Bdg9/RoboticsJawArduino); the way back |
+| `jaw_code_v4/` | the firmware as the robot was received, from [Bdg9/RoboticsJawArduino](https://github.com/Bdg9/RoboticsJawArduino) |
 | `hex/` | both, compiled, for the Teensy Loader |
 
 `checksums.md5` in each folder lists the source files as they were flashed.
@@ -15,9 +15,9 @@ v5.2 from 18 November on. See the column `firmware` of `data/runs.csv`.
 
 Open `main/main.ino` in the Arduino IDE with Teensyduino and the library CD74HC4067, or load the hex file with the Teensy
 Loader. The hex files were built with arduino-cli 1.4.1, Teensy core 1.62.0 (`teensy:avr:teensy41`) and CD74HC4067 1.0.2.
-Copy the six `cal_act*.txt` files from the SD card to a computer first: they hold the calibration of the actuators.
+The six `cal_act*.txt` files on the SD card hold the calibration of the actuators and need a backup before flashing.
 
-After flashing, run `robot_tests/firmware_loop_test.py`, then a first run with a low force limit.
+The new firmware is checked with `robot_tests/firmware_loop_test.py`, then a run with a low force limit.
 
 ## What v5.2 adds
 

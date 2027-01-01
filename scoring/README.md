@@ -15,9 +15,9 @@ python score_specimens.py PHOTO_FOLDER --map specimens.csv --no-wb      # new ph
 python piece_scores.py                                                  # data/mixing_scores/ -> piece_scores.csv
 ```
 
-For new photographs, name them `PIECE_CYCLES_SIDE.jpg` or list them in a map file (`file, specimen, cycles, side`). Always use
-`--no-wb`: the scores in `data/` were computed on the camera's own pixels. Photograph an unchewed piece and one mixed by hand of
-every new batch in the same light, since they set 0 % and 100 %.
+New photographs are named `PIECE_CYCLES_SIDE.jpg` or listed in a map file (`file, specimen, cycles, side`). The scores in `data/`
+were computed with `--no-wb`, on the camera's own pixels. An unchewed piece and one mixed by hand, from the same batch and in the
+same light, set 0 % and 100 %.
 
 The original photographs are not in this repository. `rebalanced_score.py` needs them; the other steps start from
 `data/mixing_scores/photo_scores.csv`.
