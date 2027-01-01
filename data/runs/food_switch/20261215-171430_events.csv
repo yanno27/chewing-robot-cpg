@@ -1,0 +1,48 @@
+t_s,kind,label
+0.0000,rule,grinding when the stiffness stays under 15 N/mm
+4.1252,bite,b 1.00→0.26
+4.1252,reading,stiffness: peak 76.3 N at b 0.31; read 27.5 N/mm; hard; target 0 %
+8.1932,bite,b 0.26→0.14
+8.1932,reading,stiffness: peak 57.2 N at b 0.16; read 31.8 N/mm; hard; target 0 %
+12.2358,bite,b 0.14→0.05
+12.2358,reading,stiffness: peak 56.5 N at b 0.06; read 43.1 N/mm; hard; target 0 %
+16.2784,bite,b 0.05→-0.17
+16.2784,reading,stiffness: peak 70.2 N at b -0.13; read 53.2 N/mm; hard; target 0 %
+20.3097,bite,b -0.17→-0.29
+20.3097,reading,stiffness: peak 61.6 N at b -0.27; read 53.2 N/mm; hard; target 0 %
+24.2988,bite,b -0.29→-0.30
+24.2988,reading,stiffness: peak 49.5 N at b -0.30; read 50.1 N/mm; hard; target 0 %
+28.3299,bite,b -0.30→-0.30
+28.3299,reading,stiffness: peak 48.5 N at b -0.30; read 44.9 N/mm; hard; target 0 %
+28.3299,pause,after bite 7
+28.3299,resume,13 s
+32.3697,bite,b -0.30→-0.24
+32.3697,reading,stiffness: peak 23.1 N at b -0.30; read 33.9 N/mm; hard; target 0 %
+36.4520,bite,b -0.24→-0.14
+36.4520,reading,stiffness: peak 25.5 N at b -0.24; read 5.5 N/mm; softness 0.91; target 45 %
+40.4197,bite,b -0.14→-0.05
+40.4197,reading,stiffness: peak 26.3 N at b -0.14; read 5.5 N/mm; softness 0.91; target 91 %
+40.7866,mix,mostly healthy_human_grinding
+44.3812,bite,b -0.05→0.03
+44.3812,reading,stiffness: peak 29.1 N at b -0.05; read 6.6 N/mm; softness 0.80; target 100 %
+48.4864,bite,b 0.03→0.11
+48.4864,reading,stiffness: peak 30.7 N at b 0.03; read 6.6 N/mm; softness 0.80; target 100 %
+52.6021,bite,b 0.11→0.19
+52.6021,reading,stiffness: peak 30.2 N at b 0.11; read 6.0 N/mm; softness 0.86; target 100 %
+56.7386,bite,b 0.19→0.26
+56.7386,reading,stiffness: peak 33.2 N at b 0.19; read 6.0 N/mm; softness 0.86; target 100 %
+56.7386,pause,after bite 14
+56.7386,resume,6 s
+60.8482,bite,b 0.26→0.16
+60.8482,reading,stiffness: peak 54.1 N at b 0.18; read 21.2 N/mm; hard; target 50 %
+64.9295,mix,mostly healthy_human_crushing
+65.0289,bite,b 0.16→0.14
+65.0289,reading,stiffness: peak 51.7 N at b 0.15; read 24.7 N/mm; hard; target 0 %
+69.1943,bite,b 0.14→0.04
+69.1943,reading,stiffness: peak 55.6 N at b 0.06; read 46.5 N/mm; hard; target 0 %
+73.2429,bite,b 0.04→-0.05
+73.2429,reading,stiffness: peak 57.9 N at b -0.03; read 46.5 N/mm; hard; target 0 %
+77.2779,bite,b -0.05→-0.13
+77.2779,reading,stiffness: peak 58.5 N at b -0.11; read 45.3 N/mm; hard; target 0 %
+81.2837,bite,b -0.13→-0.29
+81.2837,reading,stiffness: peak 64.4 N at b -0.26; read 50.1 N/mm; hard; target 0 %
