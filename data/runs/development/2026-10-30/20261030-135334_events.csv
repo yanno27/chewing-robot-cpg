@@ -1,0 +1,12 @@
+t_s,kind,label
+3.9800,bite,b 1.00→0.84
+7.1200,bite,b 0.84→0.65
+10.2400,bite,b 0.65→0.66
+13.3600,bite,b 0.66→0.66
+16.3600,bite,b 0.66→0.76
+19.3800,bite,b 0.76→0.83
+22.4400,bite,b 0.83→0.95
+25.5200,bite,b 0.95→1.00
+25.9800,mix,mostly grinding_ellipse
+28.6400,bite,b 1.00→1.00
+29.2400,mix,mostly crushing_updown

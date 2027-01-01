@@ -1,0 +1,12 @@
+t_s,kind,label
+4.0600,bite,b 1.00→1.00
+7.2800,bite,b 1.00→0.98
+10.5000,bite,b 0.98→0.94
+13.7200,bite,b 0.94→0.92
+16.9200,bite,b 0.92→0.91
+20.1000,bite,b 0.91→0.92
+23.1000,bite,b 0.92→1.00
+26.1200,bite,b 1.00→1.00
+26.1200,blend,crushing → grinding
+29.1200,bite,b 1.00→1.00
+29.1400,pattern,grinding
