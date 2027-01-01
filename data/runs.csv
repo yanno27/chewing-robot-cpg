@@ -1,0 +1,424 @@
+run,file,group,name,food,condition,piece,specimen,patterns,cycles,limit_N,reflex_gain,limit_checked,firmware,feedforward,friction_comp,fast_start,real_clock,loading_mm,opens_for_food,pause_every,unloading_closing_only,position_logged,probe,commands,events,development_set
+20261015-145454,runs/development/2026-10-15/20261015-145454.csv,development,,,,,,crushing,10,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1468,0,1
+20261015-145628,runs/development/2026-10-15/20261015-145628.csv,development,,,,,,crushing,10,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1536,0,1
+20261015-145826,runs/development/2026-10-15/20261015-145826.csv,development,,,,,,crushing,10,10.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1554,0,1
+20261015-150403,runs/development/2026-10-15/20261015-150403.csv,development,,,,,,crushing,10,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1536,0,1
+20261015-150721,runs/development/2026-10-15/20261015-150721.csv,development,,,,,,crushing -> grinding -> late_grinding,10,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1534,0,1
+20261015-152936,runs/development/2026-10-15/20261015-152936.csv,development,,,,,,crushing -> grinding,10,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1533,0,1
+20261015-153140,runs/development/2026-10-15/20261015-153140.csv,development,,,,,,grinding,10,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1539,0,1
+20261015-154548,runs/development/2026-10-15/20261015-154548.csv,development,,,,,,crushing -> grinding -> late_grinding,10,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1538,1,1
+20261015-155000,runs/development/2026-10-15/20261015-155000.csv,development,,,,,,crushing,10,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1468,1,1
+20261015-155056,runs/development/2026-10-15/20261015-155056.csv,development,,,,,,crushing,10,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1463,1,1
+20261015-155430,runs/development/2026-10-15/20261015-155430.csv,development,,,,,,crushing,10,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1542,1,1
+20261015-155638,runs/development/2026-10-15/20261015-155638.csv,development,,,,,,crushing,10,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1538,1,1
+20261015-161350,runs/development/2026-10-15/20261015-161350.csv,development,,,,,,crushing -> grinding,10,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1561,1,1
+20261015-161509,runs/development/2026-10-15/20261015-161509.csv,development,,,,,,crushing,10,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1498,1,1
+20261015-161915,runs/development/2026-10-15/20261015-161915.csv,development,,,,,,crushing,10,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1535,1,1
+20261015-162616,runs/development/2026-10-15/20261015-162616.csv,development,,,,,,crushing,15,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,2283,1,1
+20261015-162932,runs/development/2026-10-15/20261015-162932.csv,development,,,,,,crushing,10,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1498,1,1
+20261015-163144,runs/development/2026-10-15/20261015-163144.csv,development,,,,,,crushing -> grinding,10,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1523,1,1
+20261015-164955,runs/development/2026-10-15/20261015-164955.csv,development,,,,,,crushing -> grinding,10,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1567,1,1
+20261015-165417,runs/development/2026-10-15/20261015-165417.csv,development,,,,,,crushing -> grinding,10,3.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1536,1,1
+20261015-170533,runs/development/2026-10-15/20261015-170533.csv,development,,,,,,crushing -> grinding,10,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1534,1,1
+20261015-170645,runs/development/2026-10-15/20261015-170645.csv,development,,,,,,crushing -> grinding,10,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1547,1,1
+20261015-170822,runs/development/2026-10-15/20261015-170822.csv,development,,,,,,crushing -> grinding,15,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,2361,1,1
+20261015-171037,runs/development/2026-10-15/20261015-171037.csv,development,,,,,,crushing -> grinding,10,10.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1566,1,1
+20261015-174007,runs/development/2026-10-15/20261015-174007.csv,development,,,,,,crushing -> grinding,10,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1517,1,1
+20261015-174646,runs/development/2026-10-15/20261015-174646.csv,development,,,,,,crushing -> grinding,10,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1562,1,1
+20261015-174755,runs/development/2026-10-15/20261015-174755.csv,development,,,,,,crushing -> grinding,10,30.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1531,1,1
+20261015-174936,runs/development/2026-10-15/20261015-174936.csv,development,,,,,,crushing -> grinding,10,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1556,1,1
+20261015-175119,runs/development/2026-10-15/20261015-175119.csv,development,,,,,,crushing -> grinding,10,30.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1565,1,1
+20261015-175654,runs/development/2026-10-15/20261015-175654.csv,development,,,,,,crushing -> grinding,10,5.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1563,1,1
+20261015-175819,runs/development/2026-10-15/20261015-175819.csv,development,,,,,,crushing -> grinding,10,20.0,1.0,0,v4,0,0,0,0,0.0,0,0,0,0,0,1590,1,1
+20261015-180546,runs/development/2026-10-15/20261015-180546.csv,development,,,,,,crushing -> grinding,10,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,1682,1,1
+20261015-180738,runs/development/2026-10-15/20261015-180738.csv,development,,,,,,crushing -> grinding,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1544,1,1
+20261015-181318,runs/development/2026-10-15/20261015-181318.csv,development,,,,,,crushing -> grinding,10,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,1594,1,1
+20261015-182036,runs/development/2026-10-15/20261015-182036.csv,development,,,,,,crushing -> grinding,10,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,1586,1,1
+20261015-183718,runs/development/2026-10-15/20261015-183718.csv,development,,,,,,crushing -> grinding,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1144,1,1
+20261015-183905,runs/development/2026-10-15/20261015-183905.csv,development,,,,,,crushing -> grinding,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1515,1,1
+20261015-185057,runs/development/2026-10-15/20261015-185057.csv,development,,,,,,crushing -> grinding,10,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,620,1,1
+20261015-185207,runs/development/2026-10-15/20261015-185207.csv,development,,,,,,crushing -> grinding,10,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,1733,1,1
+20261015-185441,runs/development/2026-10-15/20261015-185441.csv,development,,,,,,crushing -> grinding,10,50.0,0.08,1,v4,0,0,0,0,0.0,0,0,0,0,0,1751,1,1
+20261019-140244,runs/development/2026-10-19/20261019-140244.csv,development,,,,,,crushing -> grinding,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1565,1,1
+20261019-140509,runs/development/2026-10-19/20261019-140509.csv,development,,,,,,grinding,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,711,1,1
+20261019-143850,runs/development/2026-10-19/20261019-143850.csv,development,,,,,,crushing -> grinding,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,298,1,1
+20261019-144715,runs/development/2026-10-19/20261019-144715.csv,development,,,,,,crushing -> grinding,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1539,1,1
+20261019-151822,runs/development/2026-10-19/20261019-151822.csv,development,,,,,,crushing -> grinding,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1520,1,1
+20261019-151928,runs/development/2026-10-19/20261019-151928.csv,development,,,,,,crushing -> grinding,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1535,1,1
+20261019-152314,runs/development/2026-10-19/20261019-152314.csv,development,,,,,,crushing -> grinding,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1499,1,1
+20261019-152411,runs/development/2026-10-19/20261019-152411.csv,development,,,,,,crushing -> grinding,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1558,1,1
+20261019-152631,runs/development/2026-10-19/20261019-152631.csv,development,,,,,,crushing -> grinding,10,10.0,0.47,1,v4,0,0,0,0,0.0,0,0,0,0,0,1551,1,1
+20261026-140334,runs/development/2026-10-26/20261026-140334.csv,development,,,,,,crushing_human -> grinding_human,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1481,1,1
+20261026-145007,runs/development/2026-10-26/20261026-145007.csv,development,,,,,,crushing_human -> grinding_human,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,371,1,1
+20261026-145714,runs/development/2026-10-26/20261026-145714.csv,development,,,,,,crushing_human -> grinding_human,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1975,1,1
+20261026-145854,runs/development/2026-10-26/20261026-145854.csv,development,,,,,,crushing_human -> grinding_human,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1549,1,1
+20261026-150049,runs/development/2026-10-26/20261026-150049.csv,development,,,,,,grinding_human,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1536,1,1
+20261026-150552,runs/development/2026-10-26/20261026-150552.csv,development,,,,,,grinding,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1521,1,1
+20261026-152303,runs/development/2026-10-26/20261026-152303.csv,development,,,,,,crushing,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1524,1,1
+20261026-152526,runs/development/2026-10-26/20261026-152526.csv,development,,,,,,grinding,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1521,1,1
+20261026-153212,runs/development/2026-10-26/20261026-153212.csv,development,,,,,,crushing_updown,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1522,1,1
+20261026-153356,runs/development/2026-10-26/20261026-153356.csv,development,,,,,,grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1519,1,1
+20261026-153604,runs/development/2026-10-26/20261026-153604.csv,development,,,,,,crushing_human -> grinding_human -> grinding,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1544,1,1
+20261026-154051,runs/development/2026-10-26/20261026-154051.csv,development,,,,,,grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1517,1,1
+20261026-154241,runs/development/2026-10-26/20261026-154241.csv,development,,,,,,grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1518,1,1
+20261026-154546,runs/development/2026-10-26/20261026-154546.csv,development,,,,,,grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1514,1,1
+20261026-155359,runs/development/2026-10-26/20261026-155359.csv,development,,,,,,grinding,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1532,1,1
+20261026-160342,runs/development/2026-10-26/20261026-160342.csv,development,,,,,,crushing_human -> grinding_human,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,425,1,1
+20261030-130545,runs/development/2026-10-30/20261030-130545.csv,development,,,,,,crushing_updown,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1529,1,1
+20261030-130725,runs/development/2026-10-30/20261030-130725.csv,development,,,,,,crushing_updown,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1015,1,1
+20261030-131130,runs/development/2026-10-30/20261030-131130.csv,development,,,,,,grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1468,1,1
+20261030-133200,runs/development/2026-10-30/20261030-133200.csv,development,,,,,,grinding_human -> crushing_updown,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,263,1,1
+20261030-133255,runs/development/2026-10-30/20261030-133255.csv,development,,,,,,grinding_human -> crushing_updown,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1537,1,1
+20261030-133410,runs/development/2026-10-30/20261030-133410.csv,development,,,,,,crushing_updown,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,819,1,1
+20261030-133525,runs/development/2026-10-30/20261030-133525.csv,development,,,,,,crushing_updown,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1522,1,1
+20261030-134303,runs/development/2026-10-30/20261030-134303.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1507,1,1
+20261030-134436,runs/development/2026-10-30/20261030-134436.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1507,1,1
+20261030-134758,runs/development/2026-10-30/20261030-134758.csv,development,,,,,,crushing_updown,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1499,1,1
+20261030-135130,runs/development/2026-10-30/20261030-135130.csv,development,,,,,,crushing_updown,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1516,1,1
+20261030-135334,runs/development/2026-10-30/20261030-135334.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1511,1,1
+20261030-135528,runs/development/2026-10-30/20261030-135528.csv,development,,,,,,crushing_human -> grinding_human,10,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,1587,1,1
+20261030-140308,runs/development/2026-10-30/20261030-140308.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1150,1,1
+20261030-140429,runs/development/2026-10-30/20261030-140429.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,1563,1,1
+20261030-140629,runs/development/2026-10-30/20261030-140629.csv,development,,,,,,crushing_human -> grinding_human,10,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,1539,1,1
+20261030-140859,runs/development/2026-10-30/20261030-140859.csv,development,,,,,,crushing_human -> grinding_human,10,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,777,1,1
+20261030-141012,runs/development/2026-10-30/20261030-141012.csv,development,,,,,,crushing_human -> grinding_human,10,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,1580,1,1
+20261030-141105,runs/development/2026-10-30/20261030-141105.csv,development,,,,,,crushing_human -> grinding_human,10,50.0,0.08,1,v4,0,0,0,0,0.0,0,0,0,0,0,263,1,1
+20261030-141216,runs/development/2026-10-30/20261030-141216.csv,development,,,,,,crushing_human -> grinding_human,10,50.0,0.08,1,v4,0,0,0,0,0.0,0,0,0,0,0,1614,1,1
+20261030-150308,runs/development/2026-10-30/20261030-150308.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1508,1,1
+20261030-150503,runs/development/2026-10-30/20261030-150503.csv,development,,,,,,crushing_human -> grinding_human,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1520,1,1
+20261030-150651,runs/development/2026-10-30/20261030-150651.csv,development,,,,,,crushing_human -> grinding_human,20,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,3041,1,1
+20261030-151015,runs/development/2026-10-30/20261030-151015.csv,development,,,,,,crushing_human -> grinding_human,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1481,1,1
+20261030-151414,runs/development/2026-10-30/20261030-151414.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1501,1,1
+20261030-151607,runs/development/2026-10-30/20261030-151607.csv,development,,,,,,crushing_human -> grinding_human,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1519,1,1
+20261030-151810,runs/development/2026-10-30/20261030-151810.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,1563,1,1
+20261030-152051,runs/development/2026-10-30/20261030-152051.csv,development,,,,,,crushing_updown -> grinding_ellipse,20,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,3123,1,1
+20261030-152358,runs/development/2026-10-30/20261030-152358.csv,development,good_switching,,,,,crushing_updown -> grinding_ellipse,20,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,3131,1,1
+20261030-154523,runs/development/2026-10-30/20261030-154523.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1504,1,1
+20261030-155409,runs/development/2026-10-30/20261030-155409.csv,development,,,,,,crushing_human -> grinding_human,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,540,1,1
+20261030-155456,runs/development/2026-10-30/20261030-155456.csv,development,,,,,,crushing_human -> grinding_human,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1284,1,1
+20261030-160507,runs/development/2026-10-30/20261030-160507.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1504,1,1
+20261030-161515,runs/development/2026-10-30/20261030-161515.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1492,1,1
+20261030-161841,runs/development/2026-10-30/20261030-161841.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1495,1,1
+20261030-163344,runs/development/2026-10-30/20261030-163344.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1454,1,1
+20261030-163453,runs/development/2026-10-30/20261030-163453.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1458,1,1
+20261030-163609,runs/development/2026-10-30/20261030-163609.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1468,1,1
+20261030-164150,runs/development/2026-10-30/20261030-164150.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1503,1,1
+20261030-164611,runs/development/2026-10-30/20261030-164611.csv,development,,,,,,crushing_human -> grinding_human,10,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,1542,1,1
+20261030-164925,runs/development/2026-10-30/20261030-164925.csv,development,,,,,,crushing_human -> grinding_human,10,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,1540,1,1
+20261030-165258,runs/development/2026-10-30/20261030-165258.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,1533,1,1
+20261030-165416,runs/development/2026-10-30/20261030-165416.csv,development,,,,,,crushing_human -> grinding_human,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1528,1,1
+20261102-135614,runs/development/2026-11-02/20261102-135614.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1498,1,1
+20261102-135808,runs/development/2026-11-02/20261102-135808.csv,development,,,,,,crushing_human -> grinding_human,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1543,1,1
+20261102-135923,runs/development/2026-11-02/20261102-135923.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1525,1,1
+20261102-140050,runs/development/2026-11-02/20261102-140050.csv,development,,,,,,crushing_human -> grinding_human,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1581,1,1
+20261102-140204,runs/development/2026-11-02/20261102-140204.csv,development,,,,,,crushing_human -> grinding_human,10,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,1579,1,1
+20261102-140542,runs/development/2026-11-02/20261102-140542.csv,development,,,,,,grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,726,1,1
+20261102-140636,runs/development/2026-11-02/20261102-140636.csv,development,,,,,,grinding_ellipse,10,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,747,1,1
+20261102-142035,runs/development/2026-11-02/20261102-142035.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,1527,1,1
+20261102-142315,runs/development/2026-11-02/20261102-142315.csv,development,,,,,,crushing_human -> grinding_human,20,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,3189,1,1
+20261102-142653,runs/development/2026-11-02/20261102-142653.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1513,1,1
+20261102-142751,runs/development/2026-11-02/20261102-142751.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1483,1,1
+20261102-142903,runs/development/2026-11-02/20261102-142903.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1502,1,1
+20261102-144501,runs/development/2026-11-02/20261102-144501.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1516,1,1
+20261102-144720,runs/development/2026-11-02/20261102-144720.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,1552,1,1
+20261102-144948,runs/development/2026-11-02/20261102-144948.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,50.0,0.08,1,v4,0,0,0,0,0.0,0,0,0,0,0,1073,1,1
+20261102-145144,runs/development/2026-11-02/20261102-145144.csv,development,,,,,,grinding_ellipse,10,50.0,0.08,1,v4,0,0,0,0,0.0,0,0,0,0,0,1652,1,1
+20261102-145358,runs/development/2026-11-02/20261102-145358.csv,development,,,,,,crushing_updown -> grinding_ellipse,10,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,1554,1,1
+20261102-145601,runs/development/2026-11-02/20261102-145601.csv,development,,,,,,crushing_updown -> grinding_ellipse,20,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,3152,1,1
+20261102-150150,runs/development/2026-11-02/20261102-150150.csv,development,,,,,,crushing_updown,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,456,1,1
+20261102-150231,runs/development/2026-11-02/20261102-150231.csv,development,,,,,,crushing_updown,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,521,1,1
+20261102-150327,runs/development/2026-11-02/20261102-150327.csv,development,,,,,,crushing_updown,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,346,1,1
+20261102-150356,runs/development/2026-11-02/20261102-150356.csv,development,,,,,,crushing_updown,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,517,1,1
+20261102-150617,runs/unloading_rule/20261102-150617.csv,unloading_rule,,,,,,crushing_updown,10,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,0,1532,1,1
+20261102-150923,runs/development/2026-11-02/20261102-150923.csv,development,,,,,,crushing_updown,10,40.0,0.1,1,v4,0,0,0,0,0.0,0,0,0,0,0,277,1,1
+20261102-151344,runs/unloading_rule/20261102-151344.csv,unloading_rule,,plain wax,,,,crushing_updown,10,50.0,0.08,1,v4,0,0,0,0,0.0,0,0,0,0,0,1579,1,1
+20261102-151816,runs/unloading_rule/20261102-151816.csv,unloading_rule,,,,,,crushing_updown,10,40.0,0.1,1,v4,0,0,0,0,0.0,0,0,0,0,0,1619,1,1
+20261102-152104,runs/unloading_rule/20261102-152104.csv,unloading_rule,,,,,,grinding_ellipse,10,50.0,0.08,1,v4,0,0,0,0,0.0,0,0,0,0,0,1599,1,1
+20261102-154450,runs/development/2026-11-02/20261102-154450.csv,development,,,,,,crushing_updown,10,25.0,0.17,1,v4,0,0,0,0,0.0,0,0,0,0,0,436,1,1
+20261102-154622,runs/development/2026-11-02/20261102-154622.csv,development,,,,,,crushing_human -> grinding_human,10,25.0,0.17,1,v4,0,0,0,0,0.0,0,0,0,0,0,1592,1,1
+20261102-155225,runs/unloading_rule/20261102-155225.csv,unloading_rule,unloading_reflex,plain wax,,,,crushing_updown,10,50.0,0.08,1,v4,0,0,0,0,0.0,0,0,0,0,0,1531,1,1
+20261109-140121,runs/development/2026-11-09/20261109-140121.csv,development,,,,,,crushing_updown,10,50.0,0.08,1,v4,0,0,0,0,0.0,0,0,0,0,0,513,1,1
+20261109-140217,runs/development/2026-11-09/20261109-140217.csv,development,,,,,,crushing_updown,10,50.0,0.08,1,v4,0,0,0,0,0.0,0,0,0,0,0,1563,1,1
+20261109-143713,runs/development/2026-11-09/20261109-143713.csv,development,,,,,,crushing_updown,10,100.0,0.04,1,v4,0,0,0,0,0.0,0,0,0,0,0,1346,1,1
+20261109-143837,runs/rigid_object/20261109-143837.csv,rigid_object,,metal object,,,,crushing_updown,10,100.0,0.04,1,v4,0,0,0,0,0.0,0,0,0,0,0,1613,1,1
+20261109-144113,runs/development/2026-11-09/20261109-144113.csv,development,,,,,,crushing_updown,10,100.0,0.04,1,v4,0,0,0,0,0.0,0,0,0,0,0,571,1,1
+20261109-144213,runs/rigid_object/20261109-144213.csv,rigid_object,,metal object,,,,crushing_updown,10,100.0,0.04,1,v4,0,0,0,0,0.0,0,0,0,0,0,1612,1,1
+20261109-145201,runs/development/2026-11-09/20261109-145201.csv,development,,,,,,crushing_updown,10,100.0,0.04,1,v4,0,0,0,0,0.0,0,0,0,0,0,1541,1,1
+20261109-145351,runs/development/2026-11-09/20261109-145351.csv,development,,,,,,crushing_updown,20,100.0,0.04,1,v4,0,0,0,0,0.0,0,0,0,0,0,3185,1,1
+20261109-145529,runs/development/2026-11-09/20261109-145529.csv,development,,,,,,crushing_updown,10,10.0,0.47,1,v4,0,0,0,0,0.0,0,0,0,0,0,1520,1,1
+20261109-150100,runs/development/2026-11-09/20261109-150100.csv,development,,,,,,crushing_updown,10,5.0,1.14,1,v4,0,0,0,0,0.0,0,0,0,0,0,1476,1,1
+20261109-152459,runs/development/2026-11-09/20261109-152459.csv,development,,,,,,crushing_updown,10,100.0,0.04,1,v4,0,0,0,0,0.0,0,0,0,0,1,1383,1,1
+20261109-152606,runs/rigid_object/20261109-152606.csv,rigid_object,,metal object,,,,crushing_updown,10,100.0,0.04,1,v4,0,0,0,0,0.0,0,0,0,0,1,1800,1,1
+20261109-153105,runs/rigid_object/20261109-153105.csv,rigid_object,,metal object,,,,crushing_updown,10,100.0,0.04,1,v4,0,0,0,0,0.0,0,0,0,0,1,1800,1,1
+20261109-153728,runs/rigid_object/20261109-153728.csv,rigid_object,,metal object,,,,crushing_updown,10,100.0,0.04,1,v4,0,0,0,0,0.0,0,0,0,0,1,1800,1,1
+20261109-154137,runs/rigid_object/20261109-154137.csv,rigid_object,,metal object,,,,crushing_updown,10,100.0,0.04,1,v4,0,0,0,0,0.0,0,0,0,0,1,1800,1,1
+20261109-154304,runs/development/2026-11-09/20261109-154304.csv,development,,,,,,crushing_updown,10,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,1,1800,1,1
+20261109-154435,runs/development/2026-11-09/20261109-154435.csv,development,,,,,,crushing_updown,10,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,1,1755,1,1
+20261109-155121,runs/development/2026-11-09/20261109-155121.csv,development,,,,,,crushing_updown,10,20.0,0.22,1,v4,0,0,0,0,0.0,0,0,0,0,1,1794,1,1
+20261109-155351,runs/development/2026-11-09/20261109-155351.csv,development,,,,,,crushing_updown,10,100.0,0.04,1,v4,0,0,0,0,0.0,0,0,0,0,1,1800,1,1
+20261116-142457,runs/development/2026-11-16/20261116-142457.csv,development,,,,,,crushing_updown,10,5.0,0.91,1,v4,0,0,0,1,0.0,0,0,0,0,0,305,0,1
+20261116-142540,runs/development/2026-11-16/20261116-142540.csv,development,,,,,,crushing_updown,10,5.0,0.91,1,v4,0,0,0,1,0.0,0,0,0,0,0,1007,1,1
+20261116-142701,runs/development/2026-11-16/20261116-142701.csv,development,,,,,,crushing_updown,10,5.0,0.91,1,v4,0,0,0,1,0.0,0,0,0,0,0,923,1,1
+20261116-142808,runs/development/2026-11-16/20261116-142808.csv,development,,,,,,crushing_updown,10,5.0,0.91,1,v4,0,0,0,1,0.0,0,0,0,0,1,1563,1,1
+20261116-143235,runs/development/2026-11-16/20261116-143235.csv,development,,,,,,crushing_updown,10,5.0,0.91,1,v4,0,0,0,1,0.0,0,0,0,0,1,1802,1,1
+20261116-143647,runs/development/2026-11-16/20261116-143647.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,5.0,0.91,1,v4,0,0,0,1,0.0,0,0,0,0,1,1735,1,1
+20261116-143911,runs/development/2026-11-16/20261116-143911.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,20,5.0,0.91,1,v4,0,0,1,1,0.0,0,0,0,0,0,2248,1,1
+20261116-144301,runs/development/2026-11-16/20261116-144301.csv,development,,,,,,healthy_human_crushing,10,5.0,0.91,1,v4,0,0,1,1,0.0,0,0,0,0,0,1468,1,1
+20261116-145452,runs/development/2026-11-16/20261116-145452.csv,development,,,,,,healthy_human_crushing,10,50.0,0.07,1,v4,0,0,1,1,0.0,0,0,0,0,0,1493,1,1
+20261116-145649,runs/real_food/marshmallow/20261116-145649.csv,real_food,Marshmallow,marshmallow,,,,healthy_human_crushing -> healthy_human_grinding,10,10.0,0.38,1,v4,0,0,1,1,0.0,0,0,0,0,0,1472,1,1
+20261116-151231,runs/real_food/candy_worm/20261116-151231.csv,real_food,,candy worm,,,,healthy_human_crushing -> healthy_human_grinding,10,10.0,0.38,1,v4,0,0,1,1,0.0,0,0,0,0,0,1500,1,1
+20261116-151919,runs/development/2026-11-16/20261116-151919.csv,development,,,,,,healthy_human_crushing,10,10.0,0.38,1,v4,0,0,1,1,0.0,0,0,0,0,0,867,1,1
+20261116-152306,runs/development/2026-11-16/20261116-152306.csv,development,,,,,,healthy_human_crushing,10,10.0,0.38,1,v4,0,0,1,1,0.0,0,0,0,0,0,538,1,1
+20261116-153029,runs/real_food/crisps/20261116-153029.csv,real_food,crispsV1,crisps,,,,healthy_human_crushing,10,10.0,0.38,1,v4,0,0,1,1,0.0,0,0,0,0,0,1476,1,1
+20261116-153230,runs/real_food/crisps/20261116-153230.csv,real_food,crispsV2,crisps,,,,healthy_human_crushing,10,10.0,0.38,1,v4,0,0,1,1,0.0,0,0,0,0,0,1494,1,1
+20261116-154157,runs/real_food/biscuit/20261116-154157.csv,real_food,biscuitV2,biscuit,,,,healthy_human_crushing,10,100.0,0.03,1,v4,0,0,1,1,0.0,0,0,0,0,0,1524,1,1
+20261116-154607,runs/real_food/carrot/20261116-154607.csv,real_food,carrot,carrot,,,,healthy_human_crushing,10,5.0,0.91,1,v4,0,0,0,1,0.0,0,0,0,0,0,1231,1,1
+20261116-154656,runs/real_food/carrot/20261116-154656.csv,real_food,carrot,carrot,,,,healthy_human_crushing,10,100.0,0.03,1,v4,0,0,1,1,0.0,0,0,0,0,0,587,1,1
+20261116-154739,runs/real_food/carrot/20261116-154739.csv,real_food,carrot,carrot,,,,healthy_human_crushing,10,100.0,0.03,1,v4,0,0,1,1,0.0,0,0,0,0,0,655,1,1
+20261116-154850,runs/real_food/carrot/20261116-154850.csv,real_food,carrot,carrot,,,,healthy_human_crushing,10,100.0,0.03,1,v4,0,0,1,1,0.0,0,0,0,0,0,1738,1,1
+20261116-155028,runs/real_food/carrot/20261116-155028.csv,real_food,carrot,carrot,,,,healthy_human_crushing,10,100.0,0.03,1,v4,0,0,1,1,0.0,0,0,0,0,0,1800,1,1
+20261116-155455,runs/real_food/carrot/20261116-155455.csv,real_food,carrot_half,carrot,,,,healthy_human_crushing,10,100.0,0.03,1,v4,0,0,1,1,0.0,0,0,0,0,0,1698,1,1
+20261116-160001,runs/real_food/cheese/20261116-160001.csv,real_food,cheese,cheese,,,,healthy_human_crushing,10,100.0,0.03,1,v4,0,0,1,1,0.0,0,0,0,0,0,1526,1,1
+20261116-160125,runs/real_food/cheese/20261116-160125.csv,real_food,cheeseV2,cheese,,,,healthy_human_crushing,10,100.0,0.03,1,v4,0,0,1,1,0.0,0,0,0,0,0,1600,1,1
+20261116-160320,runs/real_food/cheese/20261116-160320.csv,real_food,cheeseV3,cheese,,,,healthy_human_crushing,10,100.0,0.03,1,v4,0,0,1,1,0.0,0,0,0,0,0,1638,1,1
+20261116-160441,runs/real_food/cheese/20261116-160441.csv,real_food,cheeseV4,cheese,,,,healthy_human_crushing,10,100.0,0.03,1,v4,0,0,1,1,0.0,0,0,0,0,0,1648,1,1
+20261116-162323,runs/real_food/carrot/20261116-162323.csv,real_food,carrot,carrot,,,,healthy_human_crushing,10,100.0,0.03,1,v4,0,0,1,1,0.0,0,0,0,0,0,594,1,1
+20261116-162534,runs/real_food/carrot/20261116-162534.csv,real_food,carrot,carrot,,,,healthy_human_crushing,10,100.0,0.03,1,v4,0,0,1,1,0.0,0,0,0,0,0,1290,1,1
+20261116-162821,runs/real_food/carrot/20261116-162821.csv,real_food,carrot_break,carrot,,,,healthy_human_crushing,10,100.0,0.03,1,v4,0,0,1,1,0.0,0,0,0,0,0,1642,1,1
+20261116-163200,runs/real_food/carrot/20261116-163200.csv,real_food,carrot,carrot,,,,healthy_human_crushing,10,100.0,0.03,1,v4,0,0,1,1,0.0,0,0,0,0,0,583,1,1
+20261116-163247,runs/real_food/carrot/20261116-163247.csv,real_food,carrot,carrot,,,,healthy_human_crushing,10,100.0,0.03,1,v4,0,0,1,1,0.0,0,0,0,0,0,1126,1,1
+20261116-163401,runs/real_food/bone/20261116-163401.csv,real_food,bone,bone,,,,healthy_human_crushing,10,100.0,0.03,1,v4,0,0,1,1,0.0,0,0,0,0,0,288,1,1
+20261116-172928,runs/development/2026-11-16/20261116-172928.csv,development,,,,,,healthy_human_crushing,10,5.0,0.91,1,v5,0,1,1,1,0.0,0,0,0,0,0,1499,1,1
+20261116-173029,runs/development/2026-11-16/20261116-173029.csv,development,,,,,,healthy_human_crushing,10,5.0,0.91,1,v5,0,1,1,1,0.0,0,0,0,1,0,1515,1,1
+20261116-173138,runs/development/2026-11-16/20261116-173138.csv,development,,,,,,healthy_human_crushing,10,5.0,0.91,1,v5,0,1,1,1,0.0,0,0,0,1,0,1531,1,1
+20261116-173408,runs/development/2026-11-16/20261116-173408.csv,development,,,,,,healthy_human_crushing,10,5.0,0.91,1,v5,0,0,1,1,0.0,0,0,0,0,0,1539,1,1
+20261116-180746,runs/development/2026-11-16/20261116-180746.csv,development,ff_silicone,,,,,healthy_human_crushing,10,5.0,0.91,1,v5,1,1,0,1,0.0,0,0,0,1,1,1776,1,1
+20261116-181444,runs/development/2026-11-16/20261116-181444.csv,development,ff_silicone,,,,,healthy_human_crushing,10,5.0,0.91,1,v5.1,1,1,0,1,0.0,0,0,0,1,1,1783,1,1
+20261116-182908,runs/development/2026-11-16/20261116-182908.csv,development,,,,,,healthy_human_crushing,10,5.0,0.91,1,v5.1,1,0,0,1,0.0,0,0,0,1,1,1784,1,1
+20261116-183440,runs/development/2026-11-16/20261116-183440.csv,development,,,,,,healthy_human_crushing,10,5.0,0.91,1,v5.1,1,1,0,1,0.0,0,0,0,1,1,1737,1,1
+20261116-183855,runs/development/2026-11-16/20261116-183855.csv,development,,,,,,healthy_human_crushing,10,20.0,0.17,1,v5.1,1,1,0,1,0.0,0,0,0,1,1,1696,1,1
+20261116-184056,runs/development/2026-11-16/20261116-184056.csv,development,,,,,,healthy_human_crushing,10,20.0,0.17,1,v5.1,1,1,1,1,0.0,0,0,0,1,0,1572,1,1
+20261116-184314,runs/development/2026-11-16/20261116-184314.csv,development,,,,,,healthy_human_crushing,10,20.0,0.17,1,v5.1,1,1,1,1,0.0,0,0,0,1,0,1586,1,1
+20261116-184622,runs/development/2026-11-16/20261116-184622.csv,development,,,,,,healthy_human_crushing,10,20.0,0.17,1,v5.1,1,1,1,1,0.0,0,0,0,1,0,1575,1,1
+20261116-184817,runs/development/2026-11-16/20261116-184817.csv,development,,,,,,healthy_human_crushing,10,20.0,0.17,1,v5.1,1,1,1,1,0.0,0,0,0,1,0,1568,1,1
+20261116-190059,runs/development/2026-11-16/20261116-190059.csv,development,,,,,,healthy_human_crushing,10,20.0,0.32,1,v5.1,1,1,1,1,0.0,0,0,0,1,0,1540,1,1
+20261116-190459,runs/development/2026-11-16/20261116-190459.csv,development,,,,,,healthy_human_crushing,10,20.0,0.32,1,v5.1,1,1,1,1,0.0,0,0,0,1,0,1545,1,1
+20261118-184530,runs/development/2026-11-18/20261118-184530.csv,development,,,,,,crushing_human -> grinding_human,10,20.0,0.17,1,v5.2,0,0,0,1,0.0,0,0,0,0,0,349,0,1
+20261118-184630,runs/development/2026-11-18/20261118-184630.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,20.0,0.32,1,v5.2,1,1,1,1,0.0,0,0,0,0,0,286,1,1
+20261118-184725,runs/development/2026-11-18/20261118-184725.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,20.0,0.32,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1487,1,1
+20261118-184908,runs/development/2026-11-18/20261118-184908.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,20.0,0.32,1,v5.2,1,1,0,1,0.0,0,0,0,1,1,1638,1,1
+20261118-185122,runs/development/2026-11-18/20261118-185122.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,5.0,1.71,1,v5.2,1,1,0,1,0.0,0,0,0,1,1,1613,1,1
+20261118-191509,runs/development/2026-11-18/20261118-191509.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,20.0,0.32,1,v5.2,1,1,0,1,0.0,0,0,0,1,1,1676,1,1
+20261118-193249,runs/development/2026-11-18/20261118-193249.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,12.0,0.57,1,v5.2,1,1,0,1,0.0,0,0,0,1,1,1453,1,1
+20261118-193349,runs/development/2026-11-18/20261118-193349.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,0,1,0.0,0,0,0,1,0,1532,1,1
+20261118-193640,runs/development/2026-11-18/20261118-193640.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,0,1,0.0,0,0,0,1,1,1688,1,1
+20261123-140912,runs/development/2026-11-23/20261123-140912.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,0,0,334,1,1
+20261123-141010,runs/development/2026-11-23/20261123-141010.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1892,1,1
+20261123-141107,runs/development/2026-11-23/20261123-141107.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1843,1,1
+20261123-151153,runs/development/2026-11-23/20261123-151153.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,5.0,1.71,1,v5.2,1,1,0,1,0.0,0,0,0,1,0,1444,1,1
+20261123-151320,runs/development/2026-11-23/20261123-151320.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,5.0,1.71,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1476,1,1
+20261123-151344,runs/development/2026-11-23/20261123-151344.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,0,0,316,1,1
+20261123-151441,runs/development/2026-11-23/20261123-151441.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,1,1785,1,1
+20261123-151621,runs/development/2026-11-23/20261123-151621.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1574,1,1
+20261123-152012,runs/development/2026-11-23/20261123-152012.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,1.3,6.0,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,738,1,1
+20261123-152202,runs/development/2026-11-23/20261123-152202.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,26.0,0.24,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1854,1,1
+20261123-153113,runs/development/2026-11-23/20261123-153113.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,42.0,0.15,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1617,1,1
+20261123-153524,runs/development/2026-11-23/20261123-153524.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,26.0,0.24,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1865,1,1
+20261123-153853,runs/development/2026-11-23/20261123-153853.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,26.0,0.24,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1868,1,1
+20261123-154512,runs/development/2026-11-23/20261123-154512.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,26.0,0.24,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1579,1,1
+20261123-154922,runs/development/2026-11-23/20261123-154922.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,20.0,0.32,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1485,1,1
+20261123-155132,runs/development/2026-11-23/20261123-155132.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1592,1,1
+20261123-155247,runs/development/2026-11-23/20261123-155247.csv,development,,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1532,1,1
+20261123-155830,runs/development/2026-11-23/20261123-155830.csv,development,,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1546,1,1
+20261123-155956,runs/development/2026-11-23/20261123-155956.csv,development,,,,,,healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1532,1,1
+20261123-160125,runs/development/2026-11-23/20261123-160125.csv,development,,,,,,healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1588,1,1
+20261123-160244,runs/development/2026-11-23/20261123-160244.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1585,1,1
+20261123-160333,runs/development/2026-11-23/20261123-160333.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,582,1,1
+20261123-160423,runs/development/2026-11-23/20261123-160423.csv,development,,,,,,,,,,,v5.2,,,,,,,,,1,0,1596,1,1
+20261123-160531,runs/development/2026-11-23/20261123-160531.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1591,1,1
+20261123-160734,runs/development/2026-11-23/20261123-160734.csv,development,,,,,,healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1606,1,1
+20261123-160958,runs/development/2026-11-23/20261123-160958.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,26.0,0.24,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1881,1,1
+20261123-161030,runs/development/2026-11-23/20261123-161030.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,26.0,0.24,1,v5.2,1,1,1,1,0.0,0,0,0,0,0,342,1,1
+20261123-161058,runs/development/2026-11-23/20261123-161058.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,26.0,0.24,1,v5.2,1,1,1,1,0.0,0,0,0,0,0,266,0,1
+20261123-161302,runs/development/2026-11-23/20261123-161302.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,26.0,0.24,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1886,1,1
+20261123-161502,runs/development/2026-11-23/20261123-161502.csv,development,,,,,,healthy_human_grinding,10,26.0,0.24,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1940,1,1
+20261123-161859,runs/development/2026-11-23/20261123-161859.csv,development,,,,,,healthy_human_grinding,10,26.0,0.24,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1900,1,1
+20261123-162206,runs/development/2026-11-23/20261123-162206.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,26.0,0.24,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1792,1,1
+20261123-162716,runs/development/2026-11-23/20261123-162716.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,26.0,0.24,1,v5.2,1,1,1,1,0.0,0,0,0,0,0,342,1,1
+20261123-162846,runs/development/2026-11-23/20261123-162846.csv,development,elderly_stiff_grind_crush,,,,,healthy_human_crushing -> healthy_human_grinding,10,26.0,0.24,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1792,1,1
+20261123-163004,runs/development/2026-11-23/20261123-163004.csv,development,elderly_stiff_grind,,,,,healthy_human_grinding,10,26.0,0.24,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1804,1,1
+20261123-163105,runs/development/2026-11-23/20261123-163105.csv,development,elderly_stiff_crush,,,,,healthy_human_crushing,10,26.0,0.24,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1790,1,1
+20261123-163206,runs/development/2026-11-23/20261123-163206.csv,development,elderly_soft_crush,,,,,healthy_human_crushing,10,26.0,0.24,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1760,1,1
+20261123-163308,runs/development/2026-11-23/20261123-163308.csv,development,elderly_soft_grind,,,,,healthy_human_grinding,10,26.0,0.24,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1775,1,1
+20261123-163405,runs/development/2026-11-23/20261123-163405.csv,development,elderly_soft_grind_crush,,,,,healthy_human_crushing -> healthy_human_grinding,10,26.0,0.24,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1757,1,1
+20261123-163552,runs/development/2026-11-23/20261123-163552.csv,development,tmd_soft_grind_crush,,,,,healthy_human_crushing -> healthy_human_grinding,10,42.0,0.15,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1479,1,1
+20261123-163952,runs/development/2026-11-23/20261123-163952.csv,development,tmd_soft_grind,,,,,healthy_human_grinding,10,42.0,0.15,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1506,1,1
+20261123-164045,runs/development/2026-11-23/20261123-164045.csv,development,tmd_soft_crush,,,,,healthy_human_crushing,10,42.0,0.15,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1483,1,1
+20261123-170001,runs/development/2026-11-23/20261123-170001.csv,development,healthy_stiff_crushing,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1575,1,1
+20261127-151105,runs/development/2026-11-27/20261127-151105.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,5.0,1.71,1,v5.2,1,1,1,1,0.0,0,0,0,0,0,305,1,1
+20261127-151604,runs/real_food/carrot/20261127-151604.csv,real_food,,carrot,,,,healthy_human_crushing -> healthy_human_grinding,10,20.0,0.32,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1535,1,1
+20261127-151738,runs/real_food/carrot/20261127-151738.csv,real_food,,carrot,,,,healthy_human_crushing -> healthy_human_grinding,20,20.0,0.32,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,3149,1,1
+20261127-151910,runs/real_food/carrot/20261127-151910.csv,real_food,,carrot,,,,healthy_human_crushing -> healthy_human_grinding,20,20.0,0.32,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,3146,1,1
+20261127-152114,runs/real_food/carrot/20261127-152114.csv,real_food,,carrot,,,,healthy_human_crushing -> healthy_human_grinding,10,20.0,0.32,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1547,1,1
+20261127-152441,runs/real_food/carrot/20261127-152441.csv,real_food,,carrot,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1606,1,1
+20261127-152957,runs/real_food/carrot/20261127-152957.csv,real_food,,carrot,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,696,1,1
+20261127-153052,runs/real_food/carrot/20261127-153052.csv,real_food,,carrot,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1298,1,1
+20261127-153141,runs/real_food/carrot/20261127-153141.csv,real_food,,carrot,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1575,1,1
+20261127-153348,runs/real_food/carrot/20261127-153348.csv,real_food,,carrot,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1587,1,1
+20261127-153558,runs/real_food/carrot/20261127-153558.csv,real_food,,carrot,,,,healthy_human_crushing -> healthy_human_grinding,30,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,4854,1,1
+20261127-154814,runs/development/2026-11-27/20261127-154814.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,30,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,4896,1,1
+20261127-165959,runs/development/2026-11-27/20261127-165959.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,15,50.0,0.12,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,2356,1,1
+20261127-170208,runs/development/2026-11-27/20261127-170208.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,15,50.0,0.12,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,2362,1,1
+20261127-170438,runs/development/2026-11-27/20261127-170438.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,15,50.0,0.12,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,2494,1,1
+20261127-171406,runs/development/2026-11-27/20261127-171406.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,20.0,0.32,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1420,1,1
+20261130-143719,runs/development/2026-11-30/20261130-143719.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,26.0,0.24,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1871,1,1
+20261130-143959,runs/development/2026-11-30/20261130-143959.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,26.0,0.24,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1868,1,1
+20261130-144450,runs/development/2026-11-30/20261130-144450.csv,development,baseline_elderly,,,,,healthy_human_crushing,10,26.0,0.24,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1814,1,1
+20261130-144636,runs/development/2026-11-30/20261130-144636.csv,development,baseline_elderly,,,,,healthy_human_crushing,10,26.0,0.24,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1841,1,1
+20261130-145358,runs/development/2026-11-30/20261130-145358.csv,development,baseline_elderly,,,,,healthy_human_crushing,10,100.0,0.03,1,v5.2,0,1,1,1,0.0,0,0,0,1,0,1742,1,1
+20261130-145933,runs/development/2026-11-30/20261130-145933.csv,development,baseline_elderly,,,,,healthy_human_crushing,10,100.0,0.03,1,v5.2,0,1,1,1,0.0,0,0,0,1,0,1847,1,1
+20261130-150353,runs/development/2026-11-30/20261130-150353.csv,development,baseline_elderly,,,,,healthy_human_crushing,10,100.0,0.03,1,v5.2,0,1,1,1,0.0,0,0,0,1,0,1869,1,1
+20261130-151106,runs/development/2026-11-30/20261130-151106.csv,development,baseline_elderly,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1761,1,1
+20261130-152539,runs/development/2026-11-30/20261130-152539.csv,development,baseline_elderly,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1857,1,1
+20261130-152659,runs/development/2026-11-30/20261130-152659.csv,development,baseline_elderly,,,,,healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1940,1,1
+20261130-154013,runs/development/2026-11-30/20261130-154013.csv,development,baseline_elderly,,,,,healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,0,0,314,1,1
+20261130-154732,runs/development/2026-11-30/20261130-154732.csv,development,grinding_elderly,,,,,healthy_human_grinding,20,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,4149,1,1
+20261130-155625,runs/development/2026-11-30/20261130-155625.csv,development,,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,44.0,0,0,0,0,0,402,1,1
+20261130-155737,runs/development/2026-11-30/20261130-155737.csv,development,,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,44.0,0,0,0,0,0,325,1,1
+20261130-161641,runs/development/2026-11-30/20261130-161641.csv,development,baseline_elderly_teeth,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,44.0,1,0,0,1,0,3097,1,1
+20261130-162450,runs/development/2026-11-30/20261130-162450.csv,development,,,,,,healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,44.0,1,0,0,1,0,4007,1,1
+20261130-163452,runs/development/2026-11-30/20261130-163452.csv,development,,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,44.0,1,0,0,1,0,2402,1,1
+20261207-140458,runs/development/2026-12-07/20261207-140458.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,20.0,0.32,1,v5.2,1,1,1,1,55.0,0,0,0,1,0,1522,1,1
+20261207-142538,runs/real_food/play-dough/20261207-142538.csv,real_food,,play-dough,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,33.0,0,0,0,1,0,1459,1,1
+20261207-142727,runs/development/2026-12-07/20261207-142727.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,33.0,0,0,0,1,0,1436,1,1
+20261207-142939,runs/development/2026-12-07/20261207-142939.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,33.0,0,0,0,1,0,825,1,1
+20261207-143032,runs/development/2026-12-07/20261207-143032.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,33.0,0,0,0,0,0,479,1,1
+20261207-143058,runs/development/2026-12-07/20261207-143058.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,33.0,0,0,0,1,0,552,1,1
+20261207-143145,runs/development/2026-12-07/20261207-143145.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,33.0,0,0,0,1,0,1404,1,1
+20261207-144010,runs/development/2026-12-07/20261207-144010.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,33.0,0,0,0,1,0,1439,1,1
+20261207-144100,runs/development/2026-12-07/20261207-144100.csv,development,,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,33.0,0,0,0,1,0,1433,1,1
+20261207-144211,runs/development/2026-12-07/20261207-144211.csv,development,,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,33.0,0,0,0,1,0,558,1,1
+20261207-144257,runs/development/2026-12-07/20261207-144257.csv,development,,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,33.0,0,0,0,1,0,710,1,1
+20261207-144750,runs/development/2026-12-07/20261207-144750.csv,development,,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,33.0,0,0,0,1,0,635,1,1
+20261207-144835,runs/development/2026-12-07/20261207-144835.csv,development,,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,33.0,0,0,0,1,0,994,1,1
+20261207-145451,runs/development/2026-12-07/20261207-145451.csv,development,,,,,,healthy_human_crushing,10,2.1,6.0,1,v5.2,1,1,1,1,33.0,0,0,0,1,0,1392,1,1
+20261207-145829,runs/development/2026-12-07/20261207-145829.csv,development,,,,,,healthy_human_crushing,10,2.1,6.0,1,v5.2,1,1,1,1,33.0,0,0,0,1,0,623,1,1
+20261207-145910,runs/development/2026-12-07/20261207-145910.csv,development,,,,,,healthy_human_crushing,10,2.1,6.0,1,v5.2,1,1,1,1,33.0,0,0,0,1,0,921,1,1
+20261207-150738,runs/development/2026-12-07/20261207-150738.csv,development,,,,,,healthy_human_crushing,10,20.0,0.32,1,v5.2,1,1,1,1,33.0,0,0,0,1,0,765,1,1
+20261207-150909,runs/development/2026-12-07/20261207-150909.csv,development,,,,,,healthy_human_crushing,10,20.0,0.32,1,v5.2,1,1,1,1,33.0,0,0,0,1,0,1490,1,1
+20261207-153549,runs/development/2026-12-07/20261207-153549.csv,development,,,,,,crushing_human -> grinding_human,10,5.0,0.91,1,v5.2,0,0,0,1,0.0,0,0,0,0,1,608,1,1
+20261207-153803,runs/development/2026-12-07/20261207-153803.csv,development,,,,,,crushing_human -> grinding_human,10,5.0,0.91,1,v5.2,0,0,0,1,0.0,0,0,0,0,0,2160,1,1
+20261207-153959,runs/development/2026-12-07/20261207-153959.csv,development,,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,30.0,0,0,0,1,0,1491,1,1
+20261207-154711,runs/development/2026-12-07/20261207-154711.csv,development,,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,55.0,0,0,0,1,0,1472,1,1
+20261207-154848,runs/development/2026-12-07/20261207-154848.csv,development,TMD_soft,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1544,1,1
+20261207-155141,runs/development/2026-12-07/20261207-155141.csv,development,healthy_food,,,,,healthy_human_crushing,10,150.0,0.04,1,v5.2,1,1,1,1,55.0,1,0,0,1,0,1694,1,1
+20261207-155850,runs/development/2026-12-07/20261207-155850.csv,development,healthy_food_grinding,,,,,healthy_human_grinding,10,150.0,0.04,1,v5.2,1,1,1,1,55.0,1,0,0,1,0,1620,1,1
+20261207-160116,runs/development/2026-12-07/20261207-160116.csv,development,TMD_stiff,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1648,1,1
+20261207-164152,runs/development/2026-12-07/20261207-164152.csv,development,healthy_soft,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,55.0,0,0,0,1,0,1539,1,1
+20261207-164437,runs/development/2026-12-07/20261207-164437.csv,development,healthy_soft_mouth,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,20.0,0,0,0,1,0,1533,1,1
+20261207-164646,runs/development/2026-12-07/20261207-164646.csv,development,healthy_food_mouth,,,,,healthy_human_crushing,10,150.0,0.04,1,v5.2,1,1,1,1,25.0,1,0,0,1,0,1644,1,1
+20261207-170930,runs/development/2026-12-07/20261207-170930.csv,development,elderly_stiff_no_teeth,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,44.0,1,0,0,1,0,2106,1,1
+20261207-171654,runs/development/2026-12-07/20261207-171654.csv,development,elderly_soft_no_teeth,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,10.0,1,0,0,1,0,1704,1,1
+20261207-172127,runs/real_food/play-dough/20261207-172127.csv,real_food,elderly_playdough_no_teeth,play-dough,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,10.0,1,0,0,1,0,1622,1,1
+20261207-180523,runs/development/2026-12-07/20261207-180523.csv,development,elderly_baseline_stiff,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,25.0,1,0,0,1,0,2271,1,1
+20261207-181142,runs/development/2026-12-07/20261207-181142.csv,development,elderly_improved_stiff,,,,,healthy_human_grinding,20,100.0,0.06,1,v5.2,1,1,1,1,25.0,1,0,0,1,0,4191,1,1
+20261207-182010,runs/development/2026-12-07/20261207-182010.csv,development,elderly_baseline_mouth_stiff,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,25.0,1,0,0,1,0,2153,1,1
+20261210-135916,runs/development/2026-12-10/20261210-135916.csv,development,,,,,,healthy_human_crushing -> healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,0,0,1,0,1697,1,1
+20261210-140140,runs/development/2026-12-10/20261210-140140.csv,development,,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,0,0,0,0,463,1,1
+20261210-140304,runs/development/2026-12-10/20261210-140304.csv,development,,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,0,0,1,0,1587,1,1
+20261210-140626,runs/development/2026-12-10/20261210-140626.csv,development,,,,,,healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,0,0,1,0,1654,1,1
+20261210-142105,runs/development/2026-12-10/20261210-142105.csv,development,,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1572,1,1
+20261210-142515,runs/development/2026-12-10/20261210-142515.csv,development,,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1514,1,1
+20261210-142813,runs/development/2026-12-10/20261210-142813.csv,development,healthy_human_small,,,,,healthy_human_crushing,10,150.0,0.04,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1508,1,1
+20261210-143116,runs/development/2026-12-10/20261210-143116.csv,development,TMD_small,,,,,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,0.0,0,0,0,1,0,1520,1,1
+20261210-152601,runs/development/2026-12-10/20261210-152601.csv,development,dual_colour_healthy_soft,,,,,healthy_human_crushing,10,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,0,1,0,775,1,1
+20261210-153130,runs/development/2026-12-10/20261210-153130.csv,development,dual_colour_healthy_soft,,,,,healthy_human_crushing,10,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,0,1,0,1489,1,1
+20261210-153634,runs/development/2026-12-10/20261210-153634.csv,development,dual_colour_healthy_soft,,,,,healthy_human_crushing,10,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,0,0,0,283,1,1
+20261210-154419,runs/development/2026-12-10/20261210-154419.csv,development,dual_colour_healthy_soft,,,,,healthy_human_crushing,10,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,0,1,0,1469,1,1
+20261210-160115,runs/development/2026-12-10/20261210-160115.csv,development,dual_colour_healthy_soft_V1,,,,,healthy_human_crushing,10,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,0,1,0,1462,1,1
+20261210-161322,runs/development/2026-12-10/20261210-161322.csv,development,dual_colour_healthy_soft_V2,,,,,healthy_human_crushing,10,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,0,1,0,1454,1,1
+20261210-161759,runs/development/2026-12-10/20261210-161759.csv,development,dual_colour_healthy_soft_V2,,,,,healthy_human_crushing,20,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,0,1,0,3009,1,1
+20261210-162100,runs/development/2026-12-10/20261210-162100.csv,development,dual_colour_healthy_soft_V2,,,,,healthy_human_grinding,20,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,0,1,0,3036,1,1
+20261210-162449,runs/development/2026-12-10/20261210-162449.csv,development,dual_colour_healthy_soft_V3,,,,,healthy_human_crushing,20,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,0,1,0,2946,1,1
+20261210-163728,runs/development/2026-12-10/20261210-163728.csv,development,dual_colour_healthy_soft_vert,,,,,healthy_human_crushing,20,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,0,1,0,789,1,1
+20261210-165411,runs/mixing_test/earlier_pieces/healthy_human-based-path_soft_5mm/piece1_20261210-165411.csv,mixing_test,dual_colour_healthy_soft_grinding,play-dough,healthy_human-based-path_soft_5mm,1,seq5,healthy_human_grinding,30,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,0,1,0,4557,1,1
+20261210-165818,runs/mixing_test/earlier_pieces/healthy_human-based-path_soft_5mm/piece1_20261210-165818.csv,mixing_test,dual_colour_healthy_soft_grinding,play-dough,healthy_human-based-path_soft_5mm,1,seq5,healthy_human_grinding,20,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,0,1,0,3012,1,1
+20261210-171551,runs/development/2026-12-10/20261210-171551.csv,development,dual_colour_tmd_soft_grinding,,,,,healthy_human_grinding,50,100.0,0.06,1,v5.2,1,1,1,1,33.0,1,5,0,1,0,7798,1,1
+20261210-172901,runs/development/2026-12-10/20261210-172901.csv,development,dual_colour_tmd_soft_crushing,,,,,healthy_human_crushing,50,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,0,1,0,7679,1,1
+20261210-175519,runs/development/2026-12-10/20261210-175519.csv,development,dual_colour_healthy_soft_crushing_20,,,,,healthy_human_crushing,50,150.0,0.04,1,v5.2,1,1,1,1,30.0,1,5,0,1,0,7654,1,1
+20261210-182122,runs/development/2026-12-10/20261210-182122.csv,development,dual_colour_elderly_soft_crushing,,,,,healthy_human_crushing,50,100.0,0.06,1,v5.2,1,1,1,1,25.0,1,5,0,1,0,9946,1,1
+20261211-152339,runs/development/2026-12-11/20261211-152339.csv,development,,,,,,healthy_human_crushing,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,0,1,0,7500,1,1
+20261211-161904,runs/development/2026-12-11/20261211-161904.csv,development,,,,,,healthy_human_crushing,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,0,1,0,757,1,1
+20261211-162806,runs/development/2026-12-11/20261211-162806.csv,development,,,,,,healthy_human_crushing,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,0,1,0,7415,1,1
+20261211-165106,runs/development/2026-12-11/20261211-165106.csv,development,,,,,,healthy_human_grinding,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,0,1,0,7456,1,1
+20261215-171430,runs/food_switch/20261215-171430.csv,food_switch,,"wax bar, silicone bar, wax bar",,,,healthy_human_crushing -> healthy_human_grinding,21,50.0,0.12,1,v5.2,1,0,1,1,20.0,1,7,1,1,0,3254,1,0
+20261216-203117,runs/mixing_test/earlier_pieces/healthy_crushing_soft_5mm/piece1_20261216-203117.csv,mixing_test,dual_colour_healthy_soft_crushing_5mm,play-dough,healthy_crushing_soft_5mm,1,healthy-crush-5mm,healthy_human_crushing,50,150.0,0.04,1,v5.2,1,0,1,1,20.0,1,5,1,1,0,7848,1,0
+20261217-152704,runs/mixing_test/earlier_pieces/healthy_crushing_soft_5mm/piece2_20261217-152704.csv,mixing_test,healthy_soft_crushing_R1,play-dough,healthy_crushing_soft_5mm,2,healthy-crush-5mm-R1,healthy_human_crushing,50,150.0,0.04,1,v5.2,1,0,1,1,20.0,1,5,1,1,0,7881,1,0
+20261217-154912,runs/mixing_test/earlier_pieces/healthy_crushing_soft_5mm/piece3_20261217-154912.csv,mixing_test,healthy_soft_crushing_R3,play-dough,healthy_crushing_soft_5mm,3,healthy-crush-5mm-R3,healthy_human_crushing,50,150.0,0.04,1,v5.2,1,0,1,1,20.0,1,5,1,1,0,7650,1,0
+20261217-160426,runs/mixing_test/earlier_pieces/healthy_crushing_soft_5mm/piece4_20261217-160426.csv,mixing_test,healthy_soft_crushing_R4,play-dough,healthy_crushing_soft_5mm,4,healthy-crush-5mm-R4,healthy_human_crushing,50,150.0,0.04,1,v5.2,1,0,1,1,20.0,1,5,1,1,0,7565,1,0
+20261217-161604,runs/mixing_test/earlier_pieces/healthy_crushing_soft_5mm/piece5_20261217-161604.csv,mixing_test,HCS_R5,play-dough,healthy_crushing_soft_5mm,5,healthy-crush-5mm-R5,healthy_human_crushing,50,150.0,0.04,1,v5.2,1,0,1,1,20.0,1,5,1,1,0,7559,1,0
+20261217-162833,runs/mixing_test/earlier_pieces/healthy_human-based-path_soft_5mm/piece5_20261217-162833.csv,mixing_test,HGS_R5,play-dough,healthy_human-based-path_soft_5mm,5,healthy-grind-5mm-R5,healthy_human_grinding,50,150.0,0.04,1,v5.2,1,0,1,1,20.0,1,5,1,1,0,7398,1,0
+20261217-163921,runs/mixing_test/earlier_pieces/healthy_human-based-path_soft_5mm/piece4_20261217-163921.csv,mixing_test,HGS_R4,play-dough,healthy_human-based-path_soft_5mm,4,healthy-grind-5mm-R4,healthy_human_grinding,50,150.0,0.04,1,v5.2,1,0,1,1,20.0,1,5,1,1,0,7387,1,0
+20261217-165039,runs/mixing_test/earlier_pieces/healthy_human-based-path_soft_5mm/piece3_20261217-165039.csv,mixing_test,HGS_R3,play-dough,healthy_human-based-path_soft_5mm,3,healthy-grind-5mm-R3,healthy_human_grinding,50,150.0,0.04,1,v5.2,1,0,1,1,20.0,1,5,1,1,0,7426,1,0
+20261217-172739,runs/mixing_test/earlier_pieces/healthy_human-based-path_soft_5mm/piece2_20261217-172739.csv,mixing_test,HGS_R1,play-dough,healthy_human-based-path_soft_5mm,2,healthy-grind-5mm-R1,healthy_human_grinding,50,150.0,0.04,1,v5.2,1,0,1,1,20.0,1,5,1,1,0,7417,1,0
+20261217-174024,runs/mixing_test/earlier_pieces/tmd_crushing_soft_5mm_first-series/piece1_20261217-174024.csv,mixing_test,TCS_R1,play-dough,tmd_crushing_soft_5mm_first-series,1,tmd-crush-5mm-R1,healthy_human_crushing,50,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,7350,1,0
+20261217-175249,runs/mixing_test/earlier_pieces/tmd_crushing_soft_5mm_first-series/piece2_20261217-175249.csv,mixing_test,TCS_R2,play-dough,tmd_crushing_soft_5mm_first-series,2,tmd-crush-5mm-R2,healthy_human_crushing,50,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,7403,1,0
+20261217-182132,runs/mixing_test/earlier_pieces/tmd_crushing_soft_5mm_first-series/piece3_20261217-182132.csv,mixing_test,TCS_R3,play-dough,tmd_crushing_soft_5mm_first-series,3,tmd-crush-5mm-R3,healthy_human_crushing,50,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,7364,1,0
+20261217-182820,runs/mixing_test/earlier_pieces/tmd_crushing_soft_5mm_first-series/piece4_20261217-182820.csv,mixing_test,TCS_R4,play-dough,tmd_crushing_soft_5mm_first-series,4,tmd-crush-5mm-R4,healthy_human_crushing,50,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,7439,1,0
+20261217-184620,runs/mixing_test/earlier_pieces/tmd_crushing_soft_5mm_first-series/piece5_20261217-184620.csv,mixing_test,TCS_R5,play-dough,tmd_crushing_soft_5mm_first-series,5,tmd-crush-5mm-R5,healthy_human_crushing,50,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,7343,1,0
+20261218-200911,runs/sideways_force/20261218-200911.csv,sideways_force,,silicone bar,,,,grinding_glide,10,100.0,0.06,1,v5.2,1,1,1,1,44.0,1,0,1,1,0,2329,1,0
+20261218-201850,runs/sideways_force/20261218-201850.csv,sideways_force,,silicone bar,,,,grinding_glide,10,100.0,0.06,1,v5.2,1,1,1,1,44.0,1,0,1,0,0,219,0,0
+20261218-202005,runs/sideways_force/20261218-202005.csv,sideways_force,,silicone bar,,,,grinding_glide,10,100.0,0.06,1,v5.2,1,1,1,1,44.0,1,0,1,1,0,1101,1,0
+20261218-202219,runs/sideways_force/20261218-202219.csv,sideways_force,,softer silicone bar,,,,grinding_glide,10,100.0,0.06,1,v5.2,1,0,1,1,44.0,1,0,1,1,0,1805,1,0
+20261218-202619,runs/sideways_force/20261218-202619.csv,sideways_force,,silicone bar,,,,healthy_human_grinding,10,100.0,0.06,1,v5.2,1,1,1,1,44.0,1,0,1,1,0,1977,1,0
+20261218-210247,runs/mixing_test/main_test/elderly_crushing-on-ridge_stiff_15mm/piece1_20261218-210247.csv,mixing_test,EBCB,plasticine,elderly_crushing-on-ridge_stiff_15mm,1,elderly-crush-stiff-15mm-R1,healthy_human_crushing,50,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,9319,1,0
+20261218-211755,runs/mixing_test/main_test/elderly_crushing-on-ridge_stiff_15mm/piece2_20261218-211755.csv,mixing_test,EBCB_2,plasticine,elderly_crushing-on-ridge_stiff_15mm,2,elderly-crush-stiff-15mm-R2,healthy_human_crushing,50,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,9405,1,0
+20261218-212918,runs/mixing_test/main_test/elderly_crushing-on-ridge_stiff_15mm/piece3_20261218-212918.csv,mixing_test,EBCB_3,plasticine,elderly_crushing-on-ridge_stiff_15mm,3,elderly-crush-stiff-15mm-R3,healthy_human_crushing,50,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,9439,1,0
+20261218-220253,runs/mixing_test/main_test/elderly_redesigned-path_stiff_15mm/piece1_20261218-220253.csv,mixing_test,ECGB_1,plasticine,elderly_redesigned-path_stiff_15mm,1,elderly-control-grind-stiff-15mm-R1,grinding_glide,100,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,20152,1,0
+20261218-223530,runs/mixing_test/main_test/elderly_redesigned-path_stiff_15mm/piece2_20261218-223530.csv,mixing_test,ECGB_2,plasticine,elderly_redesigned-path_stiff_15mm,2,elderly-control-grind-stiff-15mm-R2,grinding_glide,100,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,19927,1,0
+20261218-230144,runs/mixing_test/main_test/elderly_redesigned-path_stiff_15mm/piece3_20261218-230144.csv,mixing_test,ECGB_3,plasticine,elderly_redesigned-path_stiff_15mm,3,elderly-control-grind-stiff-15mm-R3,grinding_glide,100,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,20061,1,0
+20261218-233727,runs/mixing_test/main_test/elderly_redesigned-path_soft_5mm/piece1_20261218-233727.csv,mixing_test,ECFG_1,play-dough,elderly_redesigned-path_soft_5mm,1,elderly-control-food-grind-soft-5mm-R1,grinding_glide,100,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,18477,1,0
+20261218-235659,runs/mixing_test/main_test/elderly_redesigned-path_soft_5mm/piece2_20261218-235659.csv,mixing_test,ECFG_2,play-dough,elderly_redesigned-path_soft_5mm,2,elderly-control-food-grind-soft-5mm-R2,grinding_glide,100,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,18001,1,0
+20261219-001436,runs/mixing_test/main_test/elderly_redesigned-path_soft_5mm/piece3_20261219-001436.csv,mixing_test,ECFG_3,play-dough,elderly_redesigned-path_soft_5mm,3,elderly-control-food-grind-soft-5mm-R3,grinding_glide,100,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,18107,1,0
+20261219-002822,runs/mixing_test/main_test/tmd_crushing_stiff_5mm/piece1_20261219-002822.csv,mixing_test,TFST_1,plasticine,tmd_crushing_stiff_5mm,1,tmd-food-crush-stiff-5mm-R1,healthy_human_crushing,50,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,7781,1,0
+20261219-003953,runs/mixing_test/main_test/tmd_crushing_stiff_5mm/piece2_20261219-003953.csv,mixing_test,TFST_2,plasticine,tmd_crushing_stiff_5mm,2,tmd-food-crush-stiff-5mm-R2,healthy_human_crushing,50,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,7833,1,0
+20261219-004816,runs/mixing_test/main_test/tmd_crushing_stiff_5mm/piece3_20261219-004816.csv,mixing_test,TFST_3,plasticine,tmd_crushing_stiff_5mm,3,tmd-food-crush-stiff-5mm-R3,healthy_human_crushing,50,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,7861,1,0
+20261219-010125,runs/mixing_test/main_test/tmd_crushing_soft_5mm/piece1_20261219-010125.csv,mixing_test,TFSO_1,play-dough,tmd_crushing_soft_5mm,1,tmd-food-crush-soft-5mm-R1,healthy_human_crushing,50,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,7354,1,0
+20261219-010529,runs/mixing_test/main_test/tmd_crushing_soft_5mm/piece1_20261219-010529.csv,mixing_test,TFSO_1_C,play-dough,tmd_crushing_soft_5mm,1,tmd-control-food-crush-soft-5mm-R1,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,1410,1,0
+20261219-011330,runs/mixing_test/main_test/tmd_crushing_stiff_5mm/piece1_20261219-011330.csv,mixing_test,TFST_1_C,plasticine,tmd_crushing_stiff_5mm,1,tmd-control-food-crush-stiff-5mm-R1,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,1493,1,0
+20261219-011459,runs/mixing_test/main_test/tmd_crushing_stiff_5mm/piece2_20261219-011459.csv,mixing_test,TFST_2_C,plasticine,tmd_crushing_stiff_5mm,2,tmd-control-food-crush-stiff-5mm-R2,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,1683,1,0
+20261219-011621,runs/mixing_test/main_test/tmd_crushing_stiff_5mm/piece3_20261219-011621.csv,mixing_test,TFST_3_C,plasticine,tmd_crushing_stiff_5mm,3,tmd-control-food-crush-stiff-5mm-R3,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,1497,1,0
+20261219-011832,runs/mixing_test/main_test/tmd_crushing_soft_5mm/piece2_20261219-011832.csv,mixing_test,TFSO_2,play-dough,tmd_crushing_soft_5mm,2,tmd-food-crush-soft-5mm-R2,healthy_human_crushing,10,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,1427,1,0
+20261219-012719,runs/mixing_test/main_test/tmd_crushing_soft_5mm/piece2_20261219-012719.csv,mixing_test,TFSO_2,play-dough,tmd_crushing_soft_5mm,2,tmd-control-food-crush-soft-5mm-R2,healthy_human_crushing,50,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,7412,1,0
+20261219-014059,runs/mixing_test/main_test/tmd_crushing_soft_5mm/piece3_20261219-014059.csv,mixing_test,TFSO_3,play-dough,tmd_crushing_soft_5mm,3,tmd-control-food-crush-soft-5mm-R3,healthy_human_crushing,60,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,8840,1,0
+20261219-150504,runs/mixing_test/main_test/elderly_redesigned-path_stiff_15mm/piece4_20261219-150504.csv,mixing_test,ECGB_4,plasticine,elderly_redesigned-path_stiff_15mm,4,elderly-control-grind-stiff-15mm-R4,grinding_glide,100,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,1000,1,0
+20261219-152404,runs/mixing_test/main_test/elderly_redesigned-path_stiff_15mm/piece4_20261219-152404.csv,mixing_test,ECGB_4,plasticine,elderly_redesigned-path_stiff_15mm,4,elderly-control-grind-stiff-15mm-R4,grinding_glide,100,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,19496,1,0
+20261219-154715,runs/mixing_test/main_test/elderly_redesigned-path_stiff_15mm/piece5_20261219-154715.csv,mixing_test,ECGB_5,plasticine,elderly_redesigned-path_stiff_15mm,5,elderly-control-grind-stiff-15mm-R5,grinding_glide,100,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,19437,1,0
+20261219-160809,runs/mixing_test/main_test/elderly_redesigned-path_soft_5mm/piece4_20261219-160809.csv,mixing_test,ECFG_4,play-dough,elderly_redesigned-path_soft_5mm,4,elderly-control-food-grind-soft-5mm-R4,grinding_glide,100,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,18181,1,0
+20261219-162614,runs/mixing_test/main_test/elderly_redesigned-path_soft_5mm/piece5_20261219-162614.csv,mixing_test,ECFG_5,play-dough,elderly_redesigned-path_soft_5mm,5,elderly-control-food-grind-soft-5mm-R5,grinding_glide,100,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,17798,1,0
+20261219-164322,runs/mixing_test/main_test/elderly_crushing-on-ridge_stiff_15mm/piece4_20261219-164322.csv,mixing_test,EBCB_4,plasticine,elderly_crushing-on-ridge_stiff_15mm,4,elderly-crush-stiff-15mm-R4,healthy_human_crushing,100,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,9341,1,0
+20261219-165420,runs/mixing_test/main_test/elderly_crushing-on-ridge_stiff_15mm/piece5_20261219-165420.csv,mixing_test,EBCB_5,plasticine,elderly_crushing-on-ridge_stiff_15mm,5,elderly-crush-stiff-15mm-R5,healthy_human_crushing,50,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,9251,1,0
+20261219-171259,runs/mixing_test/main_test/tmd_crushing_stiff_5mm/piece4_20261219-171259.csv,mixing_test,TFST_4,plasticine,tmd_crushing_stiff_5mm,4,tmd-control-food-crush-stiff-5mm-R4,healthy_human_crushing,60,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,9081,1,0
+20261219-172404,runs/mixing_test/main_test/tmd_crushing_stiff_5mm/piece5_20261219-172404.csv,mixing_test,TFST_5,plasticine,tmd_crushing_stiff_5mm,5,tmd-control-food-crush-stiff-5mm-R5,healthy_human_crushing,60,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,9311,1,0
+20261219-173625,runs/mixing_test/main_test/tmd_crushing_soft_5mm/piece4_20261219-173625.csv,mixing_test,TFSO_4,play-dough,tmd_crushing_soft_5mm,4,tmd-control-food-crush-soft-5mm-R4,healthy_human_crushing,60,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,8868,1,0
+20261219-174549,runs/mixing_test/main_test/tmd_crushing_soft_5mm/piece5_20261219-174549.csv,mixing_test,TFSO_5,play-dough,tmd_crushing_soft_5mm,5,tmd-control-food-crush-soft-5mm-R5,healthy_human_crushing,60,100.0,0.06,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,8825,1,0
+20261219-180910,runs/mixing_test/main_test/healthy_crushing_stiff_5mm/piece1_20261219-180910.csv,mixing_test,HCSTS_1,plasticine,healthy_crushing_stiff_5mm,1,healthy-crush-stiff-5mm-R1,healthy_human_crushing,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,7639,1,0
+20261219-181714,runs/mixing_test/main_test/healthy_crushing_stiff_5mm/piece2_20261219-181714.csv,mixing_test,HCSTS_2,plasticine,healthy_crushing_stiff_5mm,2,healthy-crush-stiff-5mm-R2,healthy_human_crushing,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,7642,1,0
+20261219-182951,runs/mixing_test/main_test/healthy_crushing_stiff_5mm/piece3_20261219-182951.csv,mixing_test,HCSTS_3,plasticine,healthy_crushing_stiff_5mm,3,healthy-crush-stiff-5mm-R3,healthy_human_crushing,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,7783,1,0
+20261219-184046,runs/mixing_test/main_test/healthy_crushing_stiff_5mm/piece4_20261219-184046.csv,mixing_test,HCSTS_4,plasticine,healthy_crushing_stiff_5mm,4,healthy-crush-stiff-5mm-R4,healthy_human_crushing,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,7651,1,0
+20261219-185045,runs/mixing_test/main_test/healthy_crushing_stiff_5mm/piece5_20261219-185045.csv,mixing_test,HCSTS_5,plasticine,healthy_crushing_stiff_5mm,5,healthy-crush-stiff-5mm-R5,healthy_human_crushing,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,7622,1,0
+20261219-185917,runs/mixing_test/main_test/healthy_crushing_stiff_15mm/piece1_20261219-185917.csv,mixing_test,HCSTB_1,plasticine,healthy_crushing_stiff_15mm,1,healthy-crush-stiff-15mm-R1,healthy_human_crushing,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,7829,1,0
+20261219-190737,runs/mixing_test/main_test/healthy_crushing_stiff_15mm/piece2_20261219-190737.csv,mixing_test,HCSTB_2,plasticine,healthy_crushing_stiff_15mm,2,healthy-crush-stiff-15mm-R2,healthy_human_crushing,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,7756,1,0
+20261219-191937,runs/mixing_test/main_test/healthy_crushing_stiff_15mm/piece3_20261219-191937.csv,mixing_test,HCSTB_3,plasticine,healthy_crushing_stiff_15mm,3,healthy-crush-stiff-15mm-R3,healthy_human_crushing,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,7889,1,0
+20261219-193337,runs/mixing_test/main_test/healthy_crushing_stiff_15mm/piece4_20261219-193337.csv,mixing_test,HCSTB_4,plasticine,healthy_crushing_stiff_15mm,4,healthy-crush-stiff-15mm-R4,healthy_human_crushing,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,7813,1,0
+20261219-194256,runs/mixing_test/main_test/healthy_crushing_stiff_15mm/piece5_20261219-194256.csv,mixing_test,HCSTB_5,plasticine,healthy_crushing_stiff_15mm,5,healthy-crush-stiff-15mm-R5,healthy_human_crushing,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,1,1,0,7807,1,0
+20261219-195629,runs/mixing_test/main_test/healthy_redesigned-path_soft_15mm/piece1_20261219-195629.csv,mixing_test,HGSOB_1,play-dough,healthy_redesigned-path_soft_15mm,1,healthy-grind-soft-15mm-R1,grinding_glide,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,0,5,1,1,0,7351,1,0
+20261219-201039,runs/mixing_test/main_test/healthy_redesigned-path_soft_15mm/piece2_20261219-201039.csv,mixing_test,HGSOB_2,play-dough,healthy_redesigned-path_soft_15mm,2,healthy-grind-soft-15mm-R2,grinding_glide,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,0,5,1,1,0,7515,1,0
+20261219-205456,runs/mixing_test/main_test/healthy_redesigned-path_soft_15mm/piece3_20261219-205456.csv,mixing_test,HGSOB_3,play-dough,healthy_redesigned-path_soft_15mm,3,healthy-grind-soft-15mm-R3,grinding_glide,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,0,5,1,1,0,7480,1,0
+20261219-210806,runs/mixing_test/main_test/healthy_redesigned-path_soft_15mm/piece4_20261219-210806.csv,mixing_test,HGSOB_4,play-dough,healthy_redesigned-path_soft_15mm,4,healthy-grind-soft-15mm-R4,grinding_glide,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,0,1,0,7572,1,0
+20261219-212238,runs/mixing_test/main_test/healthy_redesigned-path_soft_15mm/piece5_20261219-212238.csv,mixing_test,HGSOB_5,play-dough,healthy_redesigned-path_soft_15mm,5,healthy-grind-soft-15mm-R5,grinding_glide,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,0,1,0,7568,1,0
+20261219-213240,runs/mixing_test/main_test/healthy_redesigned-path_soft_5mm/piece1_20261219-213240.csv,mixing_test,HGSOS_1,play-dough,healthy_redesigned-path_soft_5mm,1,healthy-grind-soft-5mm-R1,grinding_glide,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,0,1,0,7449,1,0
+20261219-214221,runs/mixing_test/main_test/healthy_redesigned-path_soft_5mm/piece2_20261219-214221.csv,mixing_test,HGSOS_2,play-dough,healthy_redesigned-path_soft_5mm,2,healthy-grind-soft-5mm-R2,grinding_glide,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,0,1,0,7485,1,0
+20261219-215911,runs/mixing_test/main_test/healthy_redesigned-path_soft_5mm/piece3_20261219-215911.csv,mixing_test,HGSOS_3,play-dough,healthy_redesigned-path_soft_5mm,3,healthy-grind-soft-5mm-R3,grinding_glide,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,0,1,0,7381,1,0
+20261219-220806,runs/mixing_test/main_test/healthy_redesigned-path_soft_5mm/piece4_20261219-220806.csv,mixing_test,HGSOS_4,play-dough,healthy_redesigned-path_soft_5mm,4,healthy-grind-soft-5mm-R4,grinding_glide,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,0,1,0,7436,1,0
+20261219-221652,runs/mixing_test/main_test/healthy_redesigned-path_soft_5mm/piece5_20261219-221652.csv,mixing_test,HGSOS_5,play-dough,healthy_redesigned-path_soft_5mm,5,healthy-grind-soft-5mm-R5,grinding_glide,50,150.0,0.04,1,v5.2,1,1,1,1,20.0,1,5,0,1,0,7416,1,0

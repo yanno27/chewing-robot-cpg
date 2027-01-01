@@ -1,0 +1,817 @@
+file,specimen,cycles,side,viewgum_sd,viewgum_avg,spread_deg,mean_hue_deg,R,sd_balanced,yellow_share,pixels,wb_gains,warnings
+IMG_2671.HEIC,seq5,5,A,0.80558,0.81788,82.9,114.4,0.35105,0.80593,0.511,142135,0.953/1.022/1.029,
+IMG_2672.HEIC,seq5,10,A,0.78953,0.78351,80.1,102.1,0.37664,0.79778,0.553,110954,0.945/1.017/1.043,
+IMG_2673.HEIC,seq5,15,A,0.77829,0.78259,78.2,101.7,0.39426,0.78662,0.556,116836,0.939/1.017/1.051,
+IMG_2674.HEIC,seq5,20,A,0.72485,0.7325,70.0,83.7,0.47459,0.77656,0.644,115932,0.945/1.017/1.044,
+IMG_2675.HEIC,seq5,25,A,0.62497,0.68528,57.0,66.7,0.60941,0.77349,0.751,115354,0.945/1.017/1.043,
+IMG_2676.HEIC,seq5,30,A,0.72826,0.78339,70.4,102.0,0.46963,0.7431,0.585,112380,0.944/1.021/1.040,
+IMG_2677.HEIC,seq5,35,A,0.58348,0.71168,52.3,76.2,0.65955,0.70877,0.759,119258,0.946/1.017/1.043,
+IMG_2678.HEIC,seq5,40,A,0.57272,0.7278,51.1,82.0,0.672,0.68048,0.757,109139,0.947/1.019/1.038,
+IMG_2679.HEIC,seq5,45,A,0.56438,0.72092,50.2,79.5,0.68148,0.67147,0.749,104326,0.946/1.017/1.042,
+IMG_2680.HEIC,seq5,50,A,0.4318,0.69475,36.8,70.1,0.81355,0.65586,0.866,118742,0.946/1.016/1.042,
+IMG_2820.HEIC,healthy-crush-5mm,5,A,0.80852,0.77601,83.4,99.4,0.34629,0.82205,0.565,32728,0.962/1.026/1.015,
+IMG_2821.HEIC,healthy-crush-5mm,10,A,0.80675,0.80785,83.1,110.8,0.34915,0.80964,0.53,26768,0.962/1.020/1.020,
+IMG_2822.HEIC,healthy-crush-5mm,15,A,0.80908,0.86389,83.5,131.0,0.3454,0.81266,0.466,24444,0.960/1.024/1.018,
+IMG_2823.HEIC,healthy-crush-5mm,20,A,0.70598,0.73104,67.3,83.2,0.50159,0.77203,0.664,26781,0.963/1.022/1.017,
+IMG_2824.HEIC,healthy-crush-5mm,25,A,0.75442,0.84977,74.4,125.9,0.43085,0.75462,0.492,27486,0.958/1.022/1.022,
+IMG_2825.HEIC,healthy-crush-5mm,30,A,0.74078,0.75465,72.3,91.7,0.45124,0.77767,0.619,24675,0.960/1.024/1.019,
+IMG_2826.HEIC,healthy-crush-5mm,35,A,0.70119,0.9247,66.7,152.9,0.50833,0.75078,0.35,30006,0.961/1.024/1.018,
+IMG_2827.HEIC,healthy-crush-5mm,40,A,0.67676,0.83018,63.4,118.9,0.542,0.67745,0.518,28031,0.961/1.026/1.015,
+IMG_2828.HEIC,healthy-crush-5mm,45,A,0.53479,0.89288,47.0,141.4,0.714,0.57789,0.311,24965,0.959/1.024/1.019,
+IMG_2829.HEIC,healthy-crush-5mm,50,A,0.4969,0.91211,43.1,148.4,0.75309,0.53588,0.297,28010,0.959/1.019/1.025,
+IMG_2830.HEIC,healthy-crush-5mm,50,B,0.36184,0.72086,30.4,79.5,0.86907,0.52875,0.87,28725,0.958/1.022/1.022,
+IMG_2831.HEIC,healthy-crush-5mm-R1,5,A,0.8079,0.87764,83.3,135.9,0.3473,0.81545,0.451,41734,0.971/1.023/1.007,
+IMG_2832.HEIC,healthy-crush-5mm-R1,10,A,0.7954,0.80271,81.1,109.0,0.36735,0.7993,0.537,36831,0.960/1.018/1.024,
+IMG_2833.HEIC,healthy-crush-5mm-R1,15,A,0.80373,0.83101,82.6,119.2,0.35402,0.80381,0.506,31860,0.969/1.022/1.011,
+IMG_2834.HEIC,healthy-crush-5mm-R1,20,A,0.81249,0.85131,84.2,126.5,0.33986,0.81384,0.479,35418,0.971/1.023/1.007,
+IMG_2835.HEIC,healthy-crush-5mm-R1,25,A,0.69819,0.74065,66.2,86.6,0.51253,0.75644,0.66,35580,0.969/1.022/1.011,
+IMG_2836.HEIC,healthy-crush-5mm-R1,30,A,0.71637,0.88783,68.7,139.6,0.48681,0.73082,0.414,32901,0.969/1.022/1.011,
+IMG_2837.HEIC,healthy-crush-5mm-R1,35,A,0.55446,0.88933,49.1,140.2,0.69257,0.57019,0.365,33580,0.958/1.022/1.022,
+IMG_2838.HEIC,healthy-crush-5mm-R1,40,A,0.53127,0.73676,46.7,85.2,0.71776,0.61433,0.737,30358,0.965/1.024/1.013,
+IMG_2839.HEIC,healthy-crush-5mm-R1,45,A,0.54763,0.78363,48.4,102.1,0.7001,0.58155,0.657,35158,0.953/1.023/1.028,
+IMG_2840.HEIC,healthy-crush-5mm-R1,50,A,0.23267,0.74906,19.1,89.7,0.94587,0.30839,0.926,33790,0.958/1.023/1.023,
+IMG_2841.HEIC,healthy-crush-5mm-R1,50,B,0.28958,0.70083,24.0,72.3,0.91615,0.51451,0.945,34382,0.953/1.022/1.028,
+IMG_2853.HEIC,healthy-crush-5mm-R4,5,A,0.81085,0.84098,83.9,122.8,0.34253,0.81098,0.493,35751,0.960/1.018/1.024,
+IMG_2854.HEIC,healthy-crush-5mm-R4,10,A,0.80053,0.80182,82.0,108.7,0.35915,0.80494,0.539,32005,0.955/1.019/1.030,
+IMG_2855.HEIC,healthy-crush-5mm-R4,15,A,0.77546,0.86458,77.7,131.2,0.39866,0.78054,0.456,30446,0.950/1.019/1.036,
+IMG_2856.HEIC,healthy-crush-5mm-R4,20,A,0.76673,0.81736,76.3,114.3,0.41212,0.76795,0.52,32148,0.959/1.016/1.027,
+IMG_2857.HEIC,healthy-crush-5mm-R4,25,A,0.66174,0.72979,61.5,82.7,0.5621,0.72813,0.673,31931,0.946/1.020/1.038,
+IMG_2858.HEIC,healthy-crush-5mm-R4,30,A,0.71437,0.9079,68.5,146.8,0.48968,0.74781,0.38,32189,0.949/1.019/1.036,
+IMG_2859.HEIC,healthy-crush-5mm-R4,35,A,0.50748,0.87843,44.2,136.2,0.74246,0.52945,0.359,34290,0.949/1.016/1.039,
+IMG_2860.HEIC,healthy-crush-5mm-R4,40,A,0.47663,0.84765,41.1,125.2,0.77282,0.47784,0.472,32443,0.954/1.016/1.033,
+IMG_2861.HEIC,healthy-crush-5mm-R4,45,A,0.3882,0.81113,32.7,112.0,0.8493,0.40285,0.651,36430,0.954/1.022/1.028,
+IMG_2862.HEIC,healthy-crush-5mm-R4,50,A,0.36469,0.78731,30.6,103.4,0.867,0.3978,0.733,30648,0.956/1.018/1.029,
+IMG_2863.HEIC,healthy-crush-5mm-R4,50,B,0.26949,0.78606,22.2,103.0,0.92738,0.33633,0.816,31279,0.953/1.022/1.028,
+IMG_2842.HEIC,healthy-crush-5mm-R3,5,A,0.82458,0.86684,86.5,132.1,0.32006,0.82804,0.468,34056,0.963/1.025/1.014,
+IMG_2843.HEIC,healthy-crush-5mm-R3,10,A,0.81531,0.82945,84.7,118.6,0.33527,0.81538,0.505,31147,0.959/1.022/1.022,
+IMG_2844.HEIC,healthy-crush-5mm-R3,15,A,0.79456,0.86027,80.9,129.7,0.36867,0.79788,0.467,32856,0.944/1.017/1.045,
+IMG_2845.HEIC,healthy-crush-5mm-R3,20,A,0.76634,0.78936,76.2,104.2,0.41273,0.77762,0.565,30408,0.964/1.022/1.016,
+IMG_2846.HEIC,healthy-crush-5mm-R3,25,A,0.74477,0.88993,72.9,140.4,0.44531,0.75839,0.424,28269,0.961/1.026/1.015,
+IMG_2847.HEIC,healthy-crush-5mm-R3,30,A,0.57199,0.95239,51.0,162.9,0.67283,0.66694,0.262,29994,0.960/1.019/1.024,
+IMG_2848.HEIC,healthy-crush-5mm-R3,35,A,0.64325,0.80687,59.2,110.5,0.58623,0.65772,0.587,36189,0.953/1.022/1.028,
+IMG_2849.HEIC,healthy-crush-5mm-R3,40,A,0.60504,0.86237,54.7,130.5,0.63393,0.60805,0.448,30972,0.953/1.022/1.028,
+IMG_2850.HEIC,healthy-crush-5mm-R3,45,A,0.5167,0.8028,45.2,109.0,0.73303,0.52878,0.612,34023,0.952/1.023/1.029,
+IMG_2851.HEIC,healthy-crush-5mm-R3,50,A,0.45537,0.8305,39.1,119.0,0.79264,0.45631,0.537,33308,0.957/1.020/1.026,
+IMG_2852.HEIC,healthy-crush-5mm-R3,50,B,0.4809,0.77137,41.6,97.7,0.76874,0.54012,0.723,34113,0.949/1.024/1.030,
+IMG_2864.HEIC,healthy-crush-5mm-R5,5,A,0.81634,0.80887,84.9,111.2,0.33358,0.81874,0.527,34690,0.957/1.020/1.026,
+IMG_2865.HEIC,healthy-crush-5mm-R5,10,A,0.81929,0.86739,85.5,132.3,0.32877,0.82418,0.463,36213,0.952/1.029/1.023,
+IMG_2866.HEIC,healthy-crush-5mm-R5,15,A,0.78877,0.87796,79.9,136.1,0.37784,0.79755,0.443,32585,0.954/1.027/1.021,
+IMG_2867.HEIC,healthy-crush-5mm-R5,20,A,0.7669,0.86993,76.3,133.2,0.41186,0.77193,0.456,31881,0.962/1.026/1.015,
+IMG_2868.HEIC,healthy-crush-5mm-R5,25,A,0.62401,0.93238,56.9,155.7,0.61061,0.69423,0.308,35743,0.946/1.023/1.035,
+IMG_2869.HEIC,healthy-crush-5mm-R5,30,A,0.6482,0.76316,59.8,94.7,0.57984,0.68899,0.648,32477,0.965/1.024/1.013,
+IMG_2870.HEIC,healthy-crush-5mm-R5,35,A,0.61146,0.75125,55.4,90.4,0.62611,0.67185,0.687,31512,0.952/1.029/1.023,
+IMG_2871.HEIC,healthy-crush-5mm-R5,40,A,0.51971,0.77382,45.5,98.6,0.7299,0.58573,0.725,32271,0.954/1.025/1.025,
+IMG_2872.HEIC,healthy-crush-5mm-R5,45,A,0.49209,0.93924,42.7,158.1,0.75784,0.58702,0.225,32537,0.957/1.023/1.023,
+IMG_2873.HEIC,healthy-crush-5mm-R5,50,A,0.49448,0.86432,42.9,131.2,0.75549,0.4954,0.449,32020,0.958/1.022/1.022,
+IMG_2874.HEIC,healthy-crush-5mm-R5,50,B,0.44531,0.83401,38.1,120.2,0.8017,0.46012,0.598,32178,0.954/1.025/1.025,
+IMG_2875.HEIC,healthy-grind-5mm-R5,5,A,0.81466,0.80575,84.6,110.1,0.33633,0.8173,0.528,36133,0.946/1.026/1.032,
+IMG_2876.HEIC,healthy-grind-5mm-R5,10,A,0.81359,0.86111,84.4,130.0,0.33808,0.8169,0.468,33550,0.950/1.024/1.030,
+IMG_2877.HEIC,healthy-grind-5mm-R5,15,A,0.80324,0.82834,82.5,118.2,0.3548,0.80334,0.505,29025,0.958/1.022/1.022,
+IMG_2878.HEIC,healthy-grind-5mm-R5,20,A,0.80324,0.8632,82.5,130.8,0.35481,0.80688,0.466,34920,0.960/1.024/1.018,
+IMG_2879.HEIC,healthy-grind-5mm-R5,25,A,0.78497,0.85084,79.3,126.3,0.38382,0.7861,0.481,32691,0.961/1.024/1.018,
+IMG_2880.HEIC,healthy-grind-5mm-R5,30,A,0.5475,0.97346,48.4,170.4,0.70025,0.69463,0.216,30778,0.952/1.023/1.029,
+IMG_2881.HEIC,healthy-grind-5mm-R5,35,A,0.74627,0.83776,73.1,121.6,0.44308,0.74635,0.491,32251,0.958/1.022/1.022,
+IMG_2882.HEIC,healthy-grind-5mm-R5,40,A,0.50645,0.96915,44.1,168.9,0.74351,0.705,0.164,32978,0.955/1.024/1.024,
+IMG_2883.HEIC,healthy-grind-5mm-R5,45,A,0.57214,0.93399,51.0,156.2,0.67265,0.65855,0.268,31570,0.955/1.024/1.024,
+IMG_2884.HEIC,healthy-grind-5mm-R5,50,A,0.48375,0.91928,41.8,150.9,0.76599,0.55128,0.247,36082,0.962/1.020/1.020,
+IMG_2885.HEIC,healthy-grind-5mm-R5,50,B,0.56759,0.82487,50.5,117.0,0.67784,0.56993,0.543,36694,0.959/1.022/1.022,
+IMG_2886.HEIC,healthy-grind-5mm-R4,5,A,0.81457,0.83305,84.6,119.9,0.33648,0.81457,0.5,35784,0.957/1.026/1.020,
+IMG_2887.HEIC,healthy-grind-5mm-R4,10,A,0.80975,0.79531,83.7,106.3,0.3443,0.81524,0.542,34049,0.961/1.024/1.018,
+IMG_2888.HEIC,healthy-grind-5mm-R4,15,A,0.81005,0.87144,83.7,133.7,0.34381,0.818,0.45,32268,0.948/1.025/1.031,
+IMG_2889.HEIC,healthy-grind-5mm-R4,20,A,0.62012,0.69775,56.5,71.2,0.61545,0.76705,0.755,36547,0.958/1.028/1.017,
+IMG_2890.HEIC,healthy-grind-5mm-R4,25,A,0.68873,0.72474,65.0,80.9,0.52565,0.75538,0.67,36293,0.930/1.020/1.059,1 other coloured patch(es) ignored
+IMG_2891.HEIC,healthy-grind-5mm-R4,30,A,0.46495,0.67737,40.0,63.9,0.78382,0.73923,0.867,33249,0.953/1.023/1.028,1 other coloured patch(es) ignored
+IMG_2892.HEIC,healthy-grind-5mm-R4,35,A,0.63078,0.72001,57.7,79.2,0.60211,0.75449,0.744,34667,0.958/1.023/1.023,1 other coloured patch(es) ignored
+IMG_2893.HEIC,healthy-grind-5mm-R4,40,A,0.59235,0.75406,53.3,91.5,0.64913,0.68427,0.732,31220,0.959/1.019/1.024,1 other coloured patch(es) ignored
+IMG_2894.HEIC,healthy-grind-5mm-R4,45,A,0.57929,0.7327,51.8,83.8,0.66442,0.69944,0.761,32547,0.962/1.023/1.017,1 other coloured patch(es) ignored
+IMG_2895.HEIC,healthy-grind-5mm-R4,50,A,0.19744,0.73104,16.2,83.2,0.96102,0.37052,0.964,37400,0.965/1.024/1.013,1 other coloured patch(es) ignored
+IMG_2896.HEIC,healthy-grind-5mm-R4,50,B,0.58821,0.80933,52.8,111.4,0.654,0.60284,0.592,36679,0.961/1.021/1.021,1 other coloured patch(es) ignored
+IMG_2897.HEIC,healthy-grind-5mm-R3,5,A,0.79101,0.7541,80.3,91.5,0.3743,0.8152,0.588,35252,0.951/1.021/1.032,1 other coloured patch(es) ignored
+IMG_2898.HEIC,healthy-grind-5mm-R3,10,A,0.81137,0.80805,84.0,110.9,0.34167,0.81299,0.522,31353,0.938/1.021/1.048,1 other coloured patch(es) ignored
+IMG_2899.HEIC,healthy-grind-5mm-R3,15,A,0.78576,0.74719,79.4,89.0,0.38258,0.81624,0.599,28902,0.943/1.018/1.045,1 other coloured patch(es) ignored
+IMG_2900.HEIC,healthy-grind-5mm-R3,20,A,0.73055,0.80503,70.8,109.8,0.46629,0.73333,0.54,29855,0.934/1.018/1.057,1 other coloured patch(es) ignored
+IMG_2901.HEIC,healthy-grind-5mm-R3,25,A,0.75467,0.77992,74.4,100.8,0.43047,0.76905,0.575,31324,0.950/1.025/1.030,1 other coloured patch(es) ignored
+IMG_2902.HEIC,healthy-grind-5mm-R3,30,A,0.63963,0.82577,58.8,117.3,0.59088,0.6397,0.498,30273,0.943/1.018/1.046,1 other coloured patch(es) ignored
+IMG_2903.HEIC,healthy-grind-5mm-R3,35,A,0.65817,0.82017,61.1,115.3,0.56681,0.664,0.559,33087,0.933/1.018/1.057,1 other coloured patch(es) ignored
+IMG_2904.HEIC,healthy-grind-5mm-R3,40,A,0.48149,0.75,41.6,90.0,0.76817,0.5635,0.768,32352,0.942/1.021/1.043,1 other coloured patch(es) ignored
+IMG_2905.HEIC,healthy-grind-5mm-R3,45,A,0.54922,0.80798,48.6,110.9,0.69835,0.55917,0.582,31479,0.942/1.016/1.049,1 other coloured patch(es) ignored
+IMG_2906.HEIC,healthy-grind-5mm-R3,50,A,0.36682,0.73348,30.8,84.1,0.86544,0.50666,0.863,30474,0.934/1.017/1.056,1 other coloured patch(es) ignored
+IMG_2907.HEIC,healthy-grind-5mm-R3,50,B,0.62128,0.80371,56.6,109.3,0.61402,0.63036,0.581,32797,0.943/1.018/1.045,1 other coloured patch(es) ignored
+IMG_2908.HEIC,healthy-grind-5mm-R2,5,A,0.82561,0.81905,86.7,114.9,0.31837,0.82635,0.514,38247,0.968/1.025/1.009,1 other coloured patch(es) ignored
+IMG_2909.HEIC,healthy-grind-5mm-R2,10,A,0.81988,0.83782,85.6,121.6,0.3278,0.81999,0.494,34792,0.962/1.023/1.017,1 other coloured patch(es) ignored
+IMG_2910.HEIC,healthy-grind-5mm-R2,15,A,0.81426,0.83975,84.5,122.3,0.33697,0.81452,0.491,30962,0.962/1.023/1.018,1 other coloured patch(es) ignored
+IMG_2911.HEIC,healthy-grind-5mm-R2,20,A,0.76063,0.80785,75.3,110.8,0.42144,0.7659,0.55,34734,0.960/1.021/1.021,1 other coloured patch(es) ignored
+IMG_2912.HEIC,healthy-grind-5mm-R2,25,A,0.75768,0.916,74.9,149.8,0.42592,0.79373,0.385,35845,0.957/1.023/1.023,1 other coloured patch(es) ignored
+IMG_2913.HEIC,healthy-grind-5mm-R2,30,A,0.61857,0.69547,56.3,70.4,0.61738,0.77346,0.757,33339,0.965/1.021/1.016,1 other coloured patch(es) ignored
+IMG_2914.HEIC,healthy-grind-5mm-R2,35,A,0.65311,0.92331,60.4,152.4,0.57345,0.70467,0.334,35592,0.963/1.019/1.019,1 other coloured patch(es) ignored
+IMG_2915.HEIC,healthy-grind-5mm-R2,40,A,0.71283,0.77849,68.3,100.3,0.49188,0.7374,0.606,35387,0.962/1.023/1.018,1 other coloured patch(es) ignored
+IMG_2916.HEIC,healthy-grind-5mm-R2,45,A,0.68186,0.82692,64.1,117.7,0.53507,0.68397,0.53,36129,0.962/1.023/1.018,1 other coloured patch(es) ignored
+IMG_2917.HEIC,healthy-grind-5mm-R2,50,A,0.5756,0.75003,51.4,90.0,0.66869,0.64799,0.711,34458,0.965/1.021/1.016,1 other coloured patch(es) ignored
+IMG_2918.HEIC,healthy-grind-5mm-R2,50,B,0.63684,0.88942,58.4,140.2,0.59443,0.64386,0.43,33404,0.954/1.025/1.025,1 other coloured patch(es) ignored
+IMG_2919.HEIC,healthy-grind-5mm-R1,5,A,0.82208,0.80167,86.0,108.6,0.32418,0.82521,0.531,40668,0.953/1.023/1.028,1 other coloured patch(es) ignored
+IMG_2920.HEIC,healthy-grind-5mm-R1,10,A,0.79348,0.8855,80.8,138.8,0.37039,0.80611,0.435,34589,0.957/1.023/1.023,1 other coloured patch(es) ignored
+IMG_2921.HEIC,healthy-grind-5mm-R1,15,A,0.77403,0.75917,77.5,93.3,0.40088,0.80053,0.595,32178,0.960/1.021/1.021,1 other coloured patch(es) ignored
+IMG_2922.HEIC,healthy-grind-5mm-R1,20,A,0.68544,0.95066,64.5,162.2,0.53017,0.77358,0.309,35769,0.962/1.023/1.018,1 other coloured patch(es) ignored
+IMG_2923.HEIC,healthy-grind-5mm-R1,25,A,0.68514,0.90815,64.5,146.9,0.53059,0.71982,0.368,35777,0.959/1.025/1.019,1 other coloured patch(es) ignored
+IMG_2924.HEIC,healthy-grind-5mm-R1,30,A,0.70165,0.77431,66.7,98.8,0.50769,0.72931,0.614,34433,0.960/1.021/1.021,1 other coloured patch(es) ignored
+IMG_2925.HEIC,healthy-grind-5mm-R1,35,A,0.59499,0.83712,53.6,121.4,0.64598,0.59496,0.492,32183,0.960/1.021/1.021,1 other coloured patch(es) ignored
+IMG_2926.HEIC,healthy-grind-5mm-R1,40,A,0.56641,0.8659,50.4,131.7,0.67918,0.58393,0.38,33128,0.960/1.021/1.021,1 other coloured patch(es) ignored
+IMG_2927.HEIC,healthy-grind-5mm-R1,45,A,0.51583,0.87748,45.1,135.9,0.73392,0.53721,0.355,34370,0.960/1.021/1.021,1 other coloured patch(es) ignored
+IMG_2928.HEIC,healthy-grind-5mm-R1,50,A,0.44034,0.89881,37.6,143.6,0.8061,0.47385,0.283,33978,0.960/1.021/1.021,1 other coloured patch(es) ignored
+IMG_2929.HEIC,healthy-grind-5mm-R1,50,B,0.4632,0.81061,39.8,111.8,0.78544,0.4715,0.603,33485,0.960/1.021/1.021,1 other coloured patch(es) ignored
+IMG_2930.HEIC,tmd-crush-5mm-R1,5,A,0.8216,0.80921,85.9,111.3,0.32497,0.82353,0.524,36286,0.959/1.019/1.025,1 other coloured patch(es) ignored
+IMG_2931.HEIC,tmd-crush-5mm-R1,10,A,0.79634,0.78419,81.3,102.3,0.36584,0.8056,0.556,33294,0.953/1.023/1.028,1 other coloured patch(es) ignored
+IMG_2932.HEIC,tmd-crush-5mm-R1,15,A,0.76613,0.76168,76.2,94.2,0.41305,0.78881,0.593,33981,0.946/1.021/1.037,1 other coloured patch(es) ignored
+IMG_2933.HEIC,tmd-crush-5mm-R1,20,A,0.73913,0.71673,72.0,78.0,0.45369,0.8083,0.658,33558,0.941/1.021/1.043,1 other coloured patch(es) ignored
+IMG_2934.HEIC,tmd-crush-5mm-R1,25,A,0.73918,0.81686,72.0,114.1,0.45362,0.74038,0.524,34310,0.957/1.023/1.023,1 other coloured patch(es) ignored
+IMG_2935.HEIC,tmd-crush-5mm-R1,30,A,0.66388,0.89195,61.8,141.1,0.55927,0.69291,0.367,32951,0.949/1.020/1.036,1 other coloured patch(es) ignored
+IMG_2936.HEIC,tmd-crush-5mm-R1,35,A,0.71162,0.80387,68.1,109.4,0.4936,0.71618,0.543,31520,0.955/1.021/1.027,1 other coloured patch(es) ignored
+IMG_2937.HEIC,tmd-crush-5mm-R1,40,A,0.66762,0.90385,62.2,145.4,0.55428,0.70373,0.363,36136,0.955/1.022/1.027,1 other coloured patch(es) ignored
+IMG_2938.HEIC,tmd-crush-5mm-R1,45,A,0.45365,0.73909,38.9,86.1,0.7942,0.56224,0.792,35687,0.955/1.021/1.027,1 other coloured patch(es) ignored
+IMG_2939.HEIC,tmd-crush-5mm-R1,50,A,0.39389,0.72953,33.3,82.6,0.84485,0.5096,0.837,33774,0.957/1.018/1.029,1 other coloured patch(es) ignored
+IMG_2940.HEIC,tmd-crush-5mm-R1,50,B,0.51611,0.76978,45.1,97.1,0.73363,0.56512,0.694,34096,0.957/1.018/1.029,1 other coloured patch(es) ignored
+IMG_2941.HEIC,tmd-crush-5mm-R2,5,A,0.82423,0.84155,86.4,123.0,0.32064,0.82437,0.494,38277,0.959/1.025/1.019,1 other coloured patch(es) ignored
+IMG_2942.HEIC,tmd-crush-5mm-R2,10,A,0.8121,0.78721,84.1,103.4,0.34049,0.82033,0.55,38554,0.954/1.025/1.025,1 other coloured patch(es) ignored
+IMG_2943.HEIC,tmd-crush-5mm-R2,15,A,0.80587,0.82305,83.0,116.3,0.35058,0.80635,0.512,31429,0.955/1.021/1.027,1 other coloured patch(es) ignored
+IMG_2944.HEIC,tmd-crush-5mm-R2,20,A,0.77104,0.87123,77.0,133.6,0.40549,0.77807,0.449,34835,0.955/1.021/1.027,1 other coloured patch(es) ignored
+IMG_2945.HEIC,tmd-crush-5mm-R2,25,A,0.77481,0.83748,77.6,121.5,0.39967,0.77484,0.497,36551,0.960/1.021/1.021,1 other coloured patch(es) ignored
+IMG_2946.HEIC,tmd-crush-5mm-R2,30,A,0.76789,0.87178,76.5,133.8,0.41035,0.77615,0.444,35285,0.960/1.021/1.021,1 other coloured patch(es) ignored
+IMG_2947.HEIC,tmd-crush-5mm-R2,35,A,0.68954,0.91365,65.1,148.9,0.52454,0.72643,0.37,37172,0.960/1.021/1.021,1 other coloured patch(es) ignored
+IMG_2948.HEIC,tmd-crush-5mm-R2,40,A,0.58109,0.88944,52.0,140.2,0.66234,0.60178,0.377,39000,0.962/1.023/1.017,1 other coloured patch(es) ignored
+IMG_2949.HEIC,tmd-crush-5mm-R2,45,A,0.54399,0.82911,48.0,118.5,0.70407,0.54847,0.565,37256,0.957/1.023/1.023,1 other coloured patch(es) ignored
+IMG_2950.HEIC,tmd-crush-5mm-R2,50,A,0.52397,0.76531,45.9,95.5,0.72545,0.58196,0.724,39099,0.959/1.022/1.022,1 other coloured patch(es) ignored
+IMG_2951.HEIC,tmd-crush-5mm-R2,50,B,0.49726,0.8424,43.2,123.3,0.75273,0.49732,0.502,40150,0.960/1.021/1.021,1 other coloured patch(es) ignored
+IMG_2952.HEIC,tmd-crush-5mm-R3,5,A,0.81846,0.82474,85.3,116.9,0.33012,0.81867,0.507,36057,0.956/1.018/1.029,2 other coloured patch(es) ignored
+IMG_2953.HEIC,tmd-crush-5mm-R3,10,A,0.8057,0.85008,82.9,126.0,0.35085,0.80703,0.479,33581,0.951/1.019/1.035,1 other coloured patch(es) ignored
+IMG_2954.HEIC,tmd-crush-5mm-R3,15,A,0.80319,0.81662,82.5,114.0,0.35489,0.80431,0.519,31814,0.951/1.019/1.035,1 other coloured patch(es) ignored
+IMG_2955.HEIC,tmd-crush-5mm-R3,20,A,0.70785,0.74429,67.6,87.9,0.49895,0.75474,0.642,30690,0.957/1.017/1.028,1 other coloured patch(es) ignored
+IMG_2956.HEIC,tmd-crush-5mm-R3,25,A,0.7429,0.83042,72.6,119.0,0.4481,0.74292,0.493,29885,0.944/1.017/1.044,1 other coloured patch(es) ignored
+IMG_2957.HEIC,tmd-crush-5mm-R3,30,A,0.70592,0.85674,67.3,128.4,0.50168,0.70903,0.46,31910,0.955/1.019/1.030,1 other coloured patch(es) ignored
+IMG_2958.HEIC,tmd-crush-5mm-R3,35,A,0.63208,0.74059,57.9,86.6,0.60047,0.71526,0.71,31063,0.961/1.021/1.021,2 other coloured patch(es) ignored
+IMG_2959.HEIC,tmd-crush-5mm-R3,40,A,0.60388,0.85815,54.6,128.9,0.63533,0.60441,0.48,32325,0.954/1.022/1.028,1 other coloured patch(es) ignored
+IMG_2960.HEIC,tmd-crush-5mm-R3,45,A,0.5669,0.77425,50.5,98.7,0.67862,0.63013,0.702,32317,0.951/1.021/1.032,2 other coloured patch(es) ignored
+IMG_2961.HEIC,tmd-crush-5mm-R3,50,A,0.58596,0.81667,52.5,114.0,0.65665,0.59641,0.584,31513,0.954/1.022/1.028,1 other coloured patch(es) ignored
+IMG_2962.HEIC,tmd-crush-5mm-R3,50,B,0.45901,0.77,39.4,97.2,0.78931,0.55645,0.786,31324,0.954/1.022/1.028,1 other coloured patch(es) ignored
+IMG_2963.HEIC,tmd-crush-5mm-R4,5,A,0.81135,0.78457,84.0,102.4,0.3417,0.81996,0.551,41207,0.949/1.022/1.033,1 other coloured patch(es) ignored
+IMG_2964.HEIC,tmd-crush-5mm-R4,10,A,0.8154,0.81086,84.7,111.9,0.33512,0.81678,0.52,35481,0.933/1.021/1.054,1 other coloured patch(es) ignored
+IMG_2965.HEIC,tmd-crush-5mm-R4,15,A,0.7892,0.78552,80.0,102.8,0.37716,0.79769,0.554,33987,0.942/1.021/1.043,1 other coloured patch(es) ignored
+IMG_2966.HEIC,tmd-crush-5mm-R4,20,A,0.76376,0.82313,75.8,116.3,0.41667,0.76392,0.509,34555,0.934/1.018/1.057,1 other coloured patch(es) ignored
+IMG_2967.HEIC,tmd-crush-5mm-R4,25,A,0.64295,0.92156,59.2,151.8,0.58661,0.71933,0.308,34485,0.921/1.015/1.076,1 other coloured patch(es) ignored
+IMG_2968.HEIC,tmd-crush-5mm-R4,30,A,0.66251,0.81416,61.6,113.1,0.56108,0.66436,0.542,33883,0.935/1.017/1.056,1 other coloured patch(es) ignored
+IMG_2969.HEIC,tmd-crush-5mm-R4,35,A,0.63594,0.77333,58.3,98.4,0.59558,0.65868,0.629,37314,0.931/1.019/1.058,1 other coloured patch(es) ignored
+IMG_2970.HEIC,tmd-crush-5mm-R4,40,A,0.53771,0.75288,47.3,91.0,0.71087,0.58191,0.711,35008,0.931/1.019/1.058,1 other coloured patch(es) ignored
+IMG_2971.HEIC,tmd-crush-5mm-R4,45,A,0.54405,0.80923,48.0,111.3,0.70401,0.55827,0.602,34269,0.939/1.017/1.050,1 other coloured patch(es) ignored
+IMG_2972.HEIC,tmd-crush-5mm-R4,50,A,0.60351,0.80565,54.5,110.0,0.63577,0.61072,0.584,33129,0.935/1.017/1.056,1 other coloured patch(es) ignored
+IMG_2973.HEIC,tmd-crush-5mm-R4,50,B,0.46373,0.77453,39.9,98.8,0.78495,0.53705,0.75,35040,0.945/1.019/1.041,1 other coloured patch(es) ignored
+IMG_2974.HEIC,tmd-crush-5mm-R5,5,A,0.79312,0.7863,80.7,103.1,0.37096,0.80091,0.551,39339,0.941/1.016/1.050,1 other coloured patch(es) ignored
+IMG_2975.HEIC,tmd-crush-5mm-R5,10,A,0.80468,0.79842,82.7,107.4,0.35249,0.8091,0.538,31029,0.946/1.021/1.038,1 other coloured patch(es) ignored
+IMG_2976.HEIC,tmd-crush-5mm-R5,15,A,0.75834,0.73355,75.0,84.1,0.42492,0.80499,0.627,31629,0.950/1.021/1.032,1 other coloured patch(es) ignored
+IMG_2977.HEIC,tmd-crush-5mm-R5,20,A,0.67971,0.70776,63.8,74.8,0.538,0.77711,0.699,34357,0.949/1.020/1.036,1 other coloured patch(es) ignored
+IMG_2978.HEIC,tmd-crush-5mm-R5,25,A,0.65865,0.71156,61.1,76.2,0.56618,0.76284,0.711,31657,0.950/1.021/1.032,1 other coloured patch(es) ignored
+IMG_2979.HEIC,tmd-crush-5mm-R5,30,A,0.70171,0.86312,66.7,130.7,0.50761,0.70696,0.455,32356,0.949/1.020/1.036,1 other coloured patch(es) ignored
+IMG_2980.HEIC,tmd-crush-5mm-R5,35,A,0.53685,0.73017,47.2,82.9,0.71179,0.68944,0.802,31743,0.952/1.023/1.029,1 other coloured patch(es) ignored
+IMG_2981.HEIC,tmd-crush-5mm-R5,40,A,0.43301,0.75029,36.9,90.1,0.8125,0.53401,0.801,33361,0.958/1.020/1.025,1 other coloured patch(es) ignored
+IMG_2982.HEIC,tmd-crush-5mm-R5,45,A,0.56804,0.7623,50.6,94.4,0.67733,0.63364,0.711,33246,0.952/1.023/1.028,1 other coloured patch(es) ignored
+IMG_2983.HEIC,tmd-crush-5mm-R5,50,A,0.64592,0.78735,59.5,103.4,0.58279,0.67138,0.62,31508,0.960/1.021/1.021,1 other coloured patch(es) ignored
+IMG_2984.HEIC,tmd-crush-5mm-R5,50,B,0.27946,0.77627,23.1,99.5,0.9219,0.37311,0.852,32736,0.952/1.023/1.028,1 other coloured patch(es) ignored
+IMG_3087.HEIC,elderly-crush-stiff-15mm-R1,5,A,0.85764,0.84345,93.4,123.6,0.26446,0.85786,0.506,29532,0.953/1.014/1.037,1 other coloured patch(es) ignored
+IMG_3088.HEIC,elderly-crush-stiff-15mm-R1,10,A,0.84365,0.79085,90.4,104.7,0.28825,0.85617,0.556,30662,0.950/1.016/1.038,1 other coloured patch(es) ignored
+IMG_3089.HEIC,elderly-crush-stiff-15mm-R1,15,A,0.80981,0.74123,83.7,86.8,0.34421,0.85608,0.611,31062,0.946/1.013/1.046,1 other coloured patch(es) ignored
+IMG_3090.HEIC,elderly-crush-stiff-15mm-R1,20,A,0.82785,0.75004,87.1,90.0,0.31466,0.86288,0.594,38449,0.951/1.018/1.035,1 other coloured patch(es) ignored
+IMG_3091.HEIC,elderly-crush-stiff-15mm-R1,25,A,0.59082,0.65973,53.1,57.5,0.65093,0.86613,0.81,35714,0.954/1.016/1.033,1 other coloured patch(es) ignored
+IMG_3092.HEIC,elderly-crush-stiff-15mm-R1,30,A,0.52673,0.04334,46.2,195.6,0.72256,0.85689,0.15,34489,0.930/1.016/1.062,1 other coloured patch(es) ignored
+IMG_3093.HEIC,elderly-crush-stiff-15mm-R1,35,A,0.87192,0.81846,96.8,114.6,0.23976,0.87418,0.521,33769,0.931/1.022/1.056,1 other coloured patch(es) ignored
+IMG_3094.HEIC,elderly-crush-stiff-15mm-R1,40,A,0.79697,0.71423,81.4,77.1,0.36484,0.87176,0.641,35556,0.951/1.018/1.035,1 other coloured patch(es) ignored
+IMG_3095.HEIC,elderly-crush-stiff-15mm-R1,45,A,0.70452,0.01309,67.1,184.7,0.50365,0.85212,0.278,35671,0.947/1.018/1.040,1 other coloured patch(es) ignored
+IMG_3096.HEIC,elderly-crush-stiff-15mm-R1,50,A,0.82691,0.89106,86.9,140.8,0.31622,0.83209,0.457,34664,0.947/1.018/1.040,1 other coloured patch(es) ignored
+IMG_3097.HEIC,elderly-crush-stiff-15mm-R1,50,B,0.73974,0.69053,72.1,68.6,0.45278,0.85802,0.691,34177,0.919/1.015/1.080,1 other coloured patch(es) ignored
+IMG_3098.HEIC,elderly-crush-stiff-15mm-R2,5,A,0.88364,0.80461,99.8,109.7,0.21918,0.88804,0.528,36358,0.955/1.022/1.027,1 other coloured patch(es) ignored
+IMG_3099.HEIC,elderly-crush-stiff-15mm-R2,10,A,0.85788,0.75585,93.5,92.1,0.26404,0.88222,0.572,40953,0.961/1.018/1.023,1 other coloured patch(es) ignored
+IMG_3100.HEIC,elderly-crush-stiff-15mm-R2,15,A,0.87336,0.90997,97.2,147.6,0.23724,0.8839,0.451,38469,0.955/1.021/1.027,1 other coloured patch(es) ignored
+IMG_3101.HEIC,elderly-crush-stiff-15mm-R2,20,A,0.87912,0.8343,98.6,120.3,0.22716,0.87959,0.508,37605,0.960/1.016/1.027,1 other coloured patch(es) ignored
+IMG_3102.HEIC,elderly-crush-stiff-15mm-R2,25,A,0.83237,0.73022,88.0,82.9,0.30715,0.87488,0.601,41227,0.928/1.018/1.064,1 other coloured patch(es) ignored
+IMG_3103.HEIC,elderly-crush-stiff-15mm-R2,30,A,0.83622,0.74197,88.8,87.1,0.30073,0.86982,0.59,38909,0.936/1.016/1.056,1 other coloured patch(es) ignored
+IMG_3104.HEIC,elderly-crush-stiff-15mm-R2,35,A,0.8031,0.71377,82.5,77.0,0.35503,0.8697,0.632,39699,0.955/1.022/1.027,1 other coloured patch(es) ignored
+IMG_3105.HEIC,elderly-crush-stiff-15mm-R2,40,A,0.77304,0.70159,77.3,72.6,0.4024,0.86311,0.66,37877,0.945/1.016/1.044,1 other coloured patch(es) ignored
+IMG_3106.HEIC,elderly-crush-stiff-15mm-R2,45,A,0.83431,0.94653,88.4,160.8,0.30393,0.8781,0.397,38503,0.869/1.020/1.151,2 other coloured patch(es) ignored
+IMG_3107.HEIC,elderly-crush-stiff-15mm-R2,50,A,0.86503,0.80803,95.2,110.9,0.25172,0.86831,0.527,37654,0.926/1.014/1.071,1 other coloured patch(es) ignored
+IMG_3108.HEIC,elderly-crush-stiff-15mm-R2,50,B,0.8551,0.78211,92.9,101.6,0.26881,0.86581,0.549,41840,0.925/1.018/1.069,1 other coloured patch(es) ignored
+IMG_3109.HEIC,elderly-crush-stiff-15mm-R3,5,A,0.79871,0.70121,81.7,72.4,0.36206,0.87485,0.641,37449,0.927/1.013/1.071,1 other coloured patch(es) ignored
+IMG_3110.HEIC,elderly-crush-stiff-15mm-R3,10,A,0.80701,0.71407,83.2,77.1,0.34873,0.86307,0.622,37900,0.912/1.026/1.076,2 other coloured patch(es) ignored
+IMG_3111.HEIC,elderly-crush-stiff-15mm-R3,15,A,0.84227,0.76241,90.1,94.5,0.29059,0.85795,0.561,35316,0.898/1.006/1.120,1 other coloured patch(es) ignored
+IMG_3112.HEIC,elderly-crush-stiff-15mm-R3,20,A,0.8395,0.77689,89.5,99.7,0.29524,0.84937,0.55,36608,0.898/1.008/1.119,2 other coloured patch(es) ignored
+IMG_3113.HEIC,elderly-crush-stiff-15mm-R3,25,A,0.84474,0.77889,90.6,100.4,0.28641,0.85447,0.548,35109,0.907/1.018/1.093,1 other coloured patch(es) ignored
+IMG_3114.HEIC,elderly-crush-stiff-15mm-R3,30,A,0.85088,0.80011,91.9,108.0,0.276,0.85535,0.533,34844,0.917/1.013/1.084,1 other coloured patch(es) ignored
+IMG_3115.HEIC,elderly-crush-stiff-15mm-R3,35,A,0.7582,0.69351,74.9,69.7,0.42514,0.86083,0.674,33720,0.929/1.011/1.070,1 other coloured patch(es) ignored
+IMG_3116.HEIC,elderly-crush-stiff-15mm-R3,40,A,0.81645,0.89788,84.9,143.2,0.33341,0.82755,0.44,34005,0.933/1.014/1.061,1 other coloured patch(es) ignored
+IMG_3117.HEIC,elderly-crush-stiff-15mm-R3,45,A,0.78086,0.73764,78.6,85.5,0.39027,0.82928,0.621,35036,0.939/1.014/1.054,1 other coloured patch(es) ignored
+IMG_3118.HEIC,elderly-crush-stiff-15mm-R3,50,A,0.81023,0.73781,83.8,85.6,0.34353,0.85688,0.612,32399,0.952/1.014/1.037,1 other coloured patch(es) ignored
+IMG_3119.HEIC,elderly-crush-stiff-15mm-R3,50,B,0.81854,0.77784,85.3,100.0,0.32998,0.83623,0.57,35107,0.945/1.016/1.044,1 other coloured patch(es) ignored
+IMG_3142.HEIC,unchewed-plan-batch-5mm,0,A,0.88878,0.82002,101.2,115.2,0.21006,0.88997,0.514,29531,0.937/1.009/1.062,3 other coloured patch(es) ignored
+IMG_3143.HEIC,unchewed-plan-batch-5mm,0,B,0.87718,0.8271,98.2,117.8,0.23055,0.87768,0.509,29120,0.930/1.016/1.063,3 other coloured patch(es) ignored
+IMG_3120.HEIC,elderly-control-grind-stiff-15mm-R1,5,A,0.87082,0.81867,96.6,114.7,0.24167,0.87254,0.519,51575,0.937/1.016/1.055,1 other coloured patch(es) ignored
+IMG_3121.HEIC,elderly-control-grind-stiff-15mm-R1,10,A,0.815,0.86416,84.6,131.1,0.33578,0.81705,0.472,47699,0.927/1.013/1.071,3 other coloured patch(es) ignored
+IMG_3122.HEIC,elderly-control-grind-stiff-15mm-R1,15,A,0.81705,0.8492,85.0,125.7,0.33243,0.81705,0.493,76957,0.933/1.014/1.061,1 other coloured patch(es) ignored
+IMG_3123.HEIC,elderly-control-grind-stiff-15mm-R1,20,A,0.76404,0.77587,75.9,99.3,0.41624,0.78623,0.588,73053,0.926/1.016/1.069,1 other coloured patch(es) ignored
+IMG_3124.HEIC,elderly-control-grind-stiff-15mm-R1,25,A,0.66904,0.79067,62.4,104.6,0.55238,0.6821,0.577,54920,0.952/1.021/1.031,1 other coloured patch(es) ignored
+IMG_3125.HEIC,elderly-control-grind-stiff-15mm-R1,30,A,0.71386,0.82002,68.4,115.2,0.49041,0.71624,0.528,72900,0.947/1.018/1.040,2 other coloured patch(es) ignored
+IMG_3126.HEIC,elderly-control-grind-stiff-15mm-R1,35,A,0.58938,0.89106,52.9,140.8,0.65263,0.60868,0.368,69073,0.944/1.027/1.034,1 other coloured patch(es) ignored
+IMG_3127.HEIC,elderly-control-grind-stiff-15mm-R1,40,A,0.64435,0.86565,59.3,131.6,0.58482,0.64811,0.435,55108,0.936/1.025/1.046,1 other coloured patch(es) ignored
+IMG_3128.HEIC,elderly-control-grind-stiff-15mm-R1,45,A,0.53622,0.8599,47.2,129.6,0.71247,0.54198,0.417,60481,0.941/1.029/1.036,1 other coloured patch(es) ignored
+IMG_3129.HEIC,elderly-control-grind-stiff-15mm-R1,50,A,0.44332,0.90248,37.9,144.9,0.80346,0.51078,0.236,56045,0.936/1.025/1.046,2 other coloured patch(es) ignored
+IMG_3130.HEIC,elderly-control-grind-stiff-15mm-R1,50,B,0.52538,0.83696,46.1,121.3,0.72397,0.52547,0.48,56244,0.928/1.023/1.058,2 other coloured patch(es) ignored
+IMG_3131.HEIC,elderly-control-grind-stiff-15mm-R1,55,A,0.32421,0.93201,27.0,155.5,0.89489,0.51136,0.105,51390,0.950/1.011/1.044,1 other coloured patch(es) ignored
+IMG_3132.HEIC,elderly-control-grind-stiff-15mm-R1,60,A,0.41915,0.90651,35.6,146.3,0.82431,0.51122,0.212,54099,0.928/1.023/1.059,1 other coloured patch(es) ignored
+IMG_3133.HEIC,elderly-control-grind-stiff-15mm-R1,65,A,0.43525,0.88735,37.1,139.4,0.81055,0.48492,0.279,45552,0.942/1.009/1.055,4 other coloured patch(es) ignored
+IMG_3134.HEIC,elderly-control-grind-stiff-15mm-R1,70,A,0.24389,0.91143,20.1,148.1,0.94052,0.38056,0.089,47106,0.939/1.011/1.057,1 other coloured patch(es) ignored
+IMG_3135.HEIC,elderly-control-grind-stiff-15mm-R1,75,A,0.30411,0.90405,25.2,145.5,0.90752,0.42446,0.135,49871,0.929/1.022/1.058,1 other coloured patch(es) ignored
+IMG_3136.HEIC,elderly-control-grind-stiff-15mm-R1,80,A,0.2572,0.90533,21.2,145.9,0.93385,0.37934,0.106,59014,0.931/1.013/1.066,1 other coloured patch(es) ignored
+IMG_3137.HEIC,elderly-control-grind-stiff-15mm-R1,85,A,0.26638,0.90936,22.0,147.4,0.92904,0.40786,0.105,52857,0.926/1.020/1.064,2 other coloured patch(es) ignored
+IMG_3138.HEIC,elderly-control-grind-stiff-15mm-R1,90,A,0.24527,0.89665,20.2,142.8,0.93984,0.37864,0.115,42123,0.923/1.015/1.074,1 other coloured patch(es) ignored
+IMG_3139.HEIC,elderly-control-grind-stiff-15mm-R1,95,A,0.17923,0.92597,14.6,153.4,0.96788,0.34752,0.043,43557,0.935/1.011/1.063,2 other coloured patch(es) ignored
+IMG_3140.HEIC,elderly-control-grind-stiff-15mm-R1,100,A,0.1601,0.90917,13.1,147.3,0.97437,0.32895,0.038,52067,0.934/1.011/1.063,
+IMG_3141.HEIC,elderly-control-grind-stiff-15mm-R1,100,B,0.2042,0.92468,16.7,152.9,0.9583,0.41121,0.052,51858,0.937/1.009/1.062,
+IMG_3166.HEIC,mixed-plan-batch,0,A,0.03142,0.92357,2.5,152.5,0.99901,,0.0,30621,0.936/1.016/1.055,
+IMG_3167.HEIC,mixed-plan-batch,0,B,0.02425,0.94663,2.0,160.8,0.99941,,0.0,31164,0.960/1.016/1.027,
+IMG_3144.HEIC,elderly-control-grind-stiff-15mm-R2,5,A,0.86522,0.87853,95.2,136.3,0.2514,0.8684,0.472,50499,0.939/1.014/1.054,1 other coloured patch(es) ignored
+IMG_3145.HEIC,elderly-control-grind-stiff-15mm-R2,10,A,0.78982,0.7262,80.1,81.4,0.37619,0.84933,0.63,51457,0.943/1.014/1.048,1 other coloured patch(es) ignored
+IMG_3146.HEIC,elderly-control-grind-stiff-15mm-R2,15,A,0.8217,0.79174,85.9,105.0,0.32482,0.83434,0.559,60825,0.957/1.014/1.031,1 other coloured patch(es) ignored
+IMG_3147.HEIC,elderly-control-grind-stiff-15mm-R2,20,A,0.81618,0.85742,84.9,128.7,0.33385,0.81688,0.482,59891,0.926/1.016/1.069,1 other coloured patch(es) ignored
+IMG_3148.HEIC,elderly-control-grind-stiff-15mm-R2,25,A,0.75693,0.84731,74.7,125.0,0.42705,0.75672,0.492,63830,0.949/1.020/1.036,1 other coloured patch(es) ignored
+IMG_3149.HEIC,elderly-control-grind-stiff-15mm-R2,30,A,0.76356,0.81189,75.8,112.3,0.41698,0.76969,0.543,57123,0.949/1.020/1.036,1 other coloured patch(es) ignored
+IMG_3150.HEIC,elderly-control-grind-stiff-15mm-R2,35,A,0.67499,0.80406,63.2,109.5,0.54439,0.68847,0.576,52353,0.960/1.022/1.022,1 other coloured patch(es) ignored
+IMG_3151.HEIC,elderly-control-grind-stiff-15mm-R2,40,A,0.72247,0.87235,69.6,134.0,0.47804,0.72624,0.452,53286,0.934/1.014/1.060,1 other coloured patch(es) ignored
+IMG_3152.HEIC,elderly-control-grind-stiff-15mm-R2,45,A,0.65462,0.89079,60.6,140.7,0.57148,0.6733,0.375,49598,0.938/1.014/1.054,1 other coloured patch(es) ignored
+IMG_3153.HEIC,elderly-control-grind-stiff-15mm-R2,50,A,0.60327,0.90402,54.5,145.4,0.63606,0.63424,0.339,48567,0.940/1.029/1.037,1 other coloured patch(es) ignored
+IMG_3154.HEIC,elderly-control-grind-stiff-15mm-R2,50,B,0.69735,0.8148,66.1,113.3,0.51371,0.70309,0.548,54067,0.942/1.018/1.046,1 other coloured patch(es) ignored
+IMG_3155.HEIC,elderly-control-grind-stiff-15mm-R2,55,A,0.61499,0.83327,55.9,120.0,0.62179,0.61486,0.495,51747,0.950/1.011/1.044,1 other coloured patch(es) ignored
+IMG_3156.HEIC,elderly-control-grind-stiff-15mm-R2,60,A,0.55574,0.83009,49.2,118.8,0.69115,0.55714,0.472,62744,0.954/1.020/1.030,1 other coloured patch(es) ignored
+IMG_3157.HEIC,elderly-control-grind-stiff-15mm-R2,65,A,0.58181,0.84324,52.1,123.6,0.6615,0.5833,0.461,53321,0.944/1.014/1.047,1 other coloured patch(es) ignored
+IMG_3158.HEIC,elderly-control-grind-stiff-15mm-R2,70,A,0.54238,0.85197,47.8,126.7,0.70583,0.54394,0.451,50341,0.958/1.020/1.025,
+IMG_3159.HEIC,elderly-control-grind-stiff-15mm-R2,75,A,0.46949,0.91261,40.4,148.5,0.77958,0.5397,0.231,47342,0.938/1.030/1.038,1 other coloured patch(es) ignored
+IMG_3160.HEIC,elderly-control-grind-stiff-15mm-R2,80,A,0.27136,0.92956,22.4,154.6,0.92636,0.42361,0.08,53125,0.942/1.028/1.036,1 other coloured patch(es) ignored
+IMG_3161.HEIC,elderly-control-grind-stiff-15mm-R2,85,A,0.43436,0.93292,37.1,155.9,0.81133,0.53321,0.182,53117,0.936/1.028/1.043,1 other coloured patch(es) ignored
+IMG_3162.HEIC,elderly-control-grind-stiff-15mm-R2,90,A,0.40201,0.93469,34.0,156.5,0.83839,0.52305,0.141,51699,0.932/1.026/1.050,1 other coloured patch(es) ignored
+IMG_3163.HEIC,elderly-control-grind-stiff-15mm-R2,95,A,0.39274,0.90791,33.2,146.8,0.84576,0.47365,0.201,52657,0.954/1.016/1.033,
+IMG_3164.HEIC,elderly-control-grind-stiff-15mm-R2,100,A,0.30936,0.92802,25.7,154.1,0.9043,0.44415,0.104,47483,0.934/1.026/1.048,1 other coloured patch(es) ignored
+IMG_3165.HEIC,elderly-control-grind-stiff-15mm-R2,100,B,0.37275,0.91473,31.3,149.3,0.86105,0.44136,0.185,47539,0.934/1.026/1.048,1 other coloured patch(es) ignored
+IMG_3168.HEIC,elderly-control-grind-stiff-15mm-R3,5,A,0.80903,0.91786,83.5,150.4,0.34546,0.82928,0.42,45269,0.927/1.016/1.067,1 other coloured patch(es) ignored
+IMG_3169.HEIC,elderly-control-grind-stiff-15mm-R3,10,A,0.81587,0.89008,84.8,140.4,0.33436,0.82512,0.444,54657,0.927/1.016/1.067,1 other coloured patch(es) ignored
+IMG_3170.HEIC,elderly-control-grind-stiff-15mm-R3,15,A,0.8028,0.88222,82.4,137.6,0.35551,0.80882,0.453,47345,0.939/1.011/1.057,1 other coloured patch(es) ignored
+IMG_3171.HEIC,elderly-control-grind-stiff-15mm-R3,20,A,0.77646,0.82638,77.9,117.5,0.39711,0.7779,0.523,49211,0.928/1.015/1.067,1 other coloured patch(es) ignored
+IMG_3172.HEIC,elderly-control-grind-stiff-15mm-R3,25,A,0.69863,0.85816,66.3,128.9,0.51191,0.69901,0.471,50821,0.939/1.016/1.051,1 other coloured patch(es) ignored
+IMG_3173.HEIC,elderly-control-grind-stiff-15mm-R3,30,A,0.71857,0.88414,69.1,138.3,0.48366,0.7288,0.421,52022,0.952/1.018/1.034,1 other coloured patch(es) ignored
+IMG_3174.HEIC,elderly-control-grind-stiff-15mm-R3,35,A,0.5964,0.93579,53.7,156.9,0.6443,0.6662,0.285,52135,0.943/1.009/1.055,1 other coloured patch(es) ignored
+IMG_3175.HEIC,elderly-control-grind-stiff-15mm-R3,40,A,0.67832,0.88636,63.6,139.1,0.53988,0.69501,0.393,52611,0.934/1.014/1.060,1 other coloured patch(es) ignored
+IMG_3176.HEIC,elderly-control-grind-stiff-15mm-R3,45,A,0.64672,0.86248,59.6,130.5,0.58175,0.64983,0.451,52451,0.936/1.013/1.059,1 other coloured patch(es) ignored
+IMG_3177.HEIC,elderly-control-grind-stiff-15mm-R3,50,A,0.58185,0.87259,52.1,134.1,0.66145,0.5946,0.397,47265,0.920/1.014/1.079,
+IMG_3178.HEIC,elderly-control-grind-stiff-15mm-R3,50,B,0.72209,0.84018,69.6,122.5,0.47859,0.72223,0.504,50286,0.934/1.017/1.056,1 other coloured patch(es) ignored
+IMG_3179.HEIC,elderly-control-grind-stiff-15mm-R3,55,A,0.49348,0.87566,42.8,135.2,0.75648,0.50217,0.383,49855,0.942/1.013/1.052,
+IMG_3180.HEIC,elderly-control-grind-stiff-15mm-R3,60,A,0.53229,0.88872,46.8,139.9,0.71667,0.55141,0.352,51281,0.932/1.027/1.049,1 other coloured patch(es) ignored
+IMG_3181.HEIC,elderly-control-grind-stiff-15mm-R3,65,A,0.45276,0.89201,38.8,141.1,0.79501,0.48197,0.304,53390,0.932/1.027/1.049,1 other coloured patch(es) ignored
+IMG_3182.HEIC,elderly-control-grind-stiff-15mm-R3,70,A,0.39211,0.89746,33.1,143.1,0.84625,0.43584,0.238,45677,0.928/1.023/1.059,1 other coloured patch(es) ignored
+IMG_3183.HEIC,elderly-control-grind-stiff-15mm-R3,75,A,0.40211,0.88662,34.0,139.2,0.83831,0.43043,0.29,53223,0.938/1.018/1.052,
+IMG_3184.HEIC,elderly-control-grind-stiff-15mm-R3,80,A,0.36955,0.88495,31.0,138.6,0.86343,0.40934,0.256,51552,0.938/1.012/1.057,
+IMG_3185.HEIC,elderly-control-grind-stiff-15mm-R3,85,A,0.41914,0.88332,35.6,138.0,0.82432,0.45365,0.285,51740,0.945/1.016/1.044,
+IMG_3186.HEIC,elderly-control-grind-stiff-15mm-R3,90,A,0.37457,0.89296,31.5,141.5,0.8597,0.44334,0.213,52065,0.940/1.011/1.056,1 other coloured patch(es) ignored
+IMG_3187.HEIC,elderly-control-grind-stiff-15mm-R3,95,A,0.39852,0.86718,33.7,132.2,0.84118,0.42673,0.317,48533,0.927/1.013/1.071,
+IMG_3188.HEIC,elderly-control-grind-stiff-15mm-R3,100,A,0.26618,0.9275,22.0,153.9,0.92915,0.42552,0.086,50204,0.943/1.014/1.048,
+IMG_3189.HEIC,elderly-control-grind-stiff-15mm-R3,100,B,0.34186,0.89487,28.6,142.2,0.88313,0.40063,0.212,48596,0.940/1.011/1.056,
+IMG_3191.HEIC,unchewed-soft-plan,0,A,0.8127,0.77934,84.2,100.6,0.33952,0.82376,0.558,30612,0.960/1.019/1.024,1 other coloured patch(es) ignored
+IMG_3192.HEIC,unchewed-soft-plan,0,B,0.82588,0.80767,86.7,110.8,0.31793,0.82806,0.525,30385,0.963/1.017/1.022,1 other coloured patch(es) ignored
+IMG_3193.HEIC,elderly-control-food-grind-soft-5mm-R1,5,A,0.78597,0.80006,79.5,108.0,0.38226,0.79002,0.538,41071,0.956/1.021/1.026,1 other coloured patch(es) ignored
+IMG_3194.HEIC,elderly-control-food-grind-soft-5mm-R1,10,A,0.72886,0.77526,70.5,99.1,0.46877,0.74762,0.593,44463,0.965/1.019/1.019,1 other coloured patch(es) ignored
+IMG_3195.HEIC,elderly-control-food-grind-soft-5mm-R1,15,A,0.63448,0.72556,58.2,81.2,0.59743,0.71463,0.709,39125,0.952/1.018/1.034,1 other coloured patch(es) ignored
+IMG_3196.HEIC,elderly-control-food-grind-soft-5mm-R1,20,A,0.67735,0.7413,63.5,86.9,0.5412,0.73568,0.671,35320,0.955/1.016/1.032,1 other coloured patch(es) ignored
+IMG_3197.HEIC,elderly-control-food-grind-soft-5mm-R1,25,A,0.46663,0.69769,40.2,71.2,0.78225,0.65635,0.841,36349,0.949/1.017/1.038,1 other coloured patch(es) ignored
+IMG_3198.HEIC,elderly-control-food-grind-soft-5mm-R1,30,A,0.44659,0.70438,38.2,73.6,0.80056,0.65412,0.851,37489,0.950/1.019/1.035,1 other coloured patch(es) ignored
+IMG_3199.HEIC,elderly-control-food-grind-soft-5mm-R1,35,A,0.35213,0.71372,29.5,76.9,0.87601,0.52647,0.886,39386,0.954/1.019/1.030,1 other coloured patch(es) ignored
+IMG_3200.HEIC,elderly-control-food-grind-soft-5mm-R1,40,A,0.34049,0.72001,28.4,79.2,0.88407,0.53632,0.897,31648,0.960/1.016/1.027,1 other coloured patch(es) ignored
+IMG_3201.HEIC,elderly-control-food-grind-soft-5mm-R1,45,A,0.31794,0.73382,26.5,84.2,0.89892,0.46722,0.894,34467,0.948/1.012/1.045,1 other coloured patch(es) ignored
+IMG_3202.HEIC,elderly-control-food-grind-soft-5mm-R1,50,A,0.25839,0.75413,21.3,91.5,0.93324,0.40269,0.906,33490,0.954/1.014/1.036,1 other coloured patch(es) ignored
+IMG_3203.HEIC,elderly-control-food-grind-soft-5mm-R1,50,B,0.32375,0.73581,27.0,84.9,0.89519,0.48062,0.893,33331,0.956/1.016/1.032,1 other coloured patch(es) ignored
+IMG_3204.HEIC,elderly-control-food-grind-soft-5mm-R1,55,A,0.1985,0.74441,16.2,88.0,0.9606,0.34717,0.955,30930,0.961/1.012/1.029,1 other coloured patch(es) ignored
+IMG_3205.HEIC,elderly-control-food-grind-soft-5mm-R1,60,A,0.27337,0.75016,22.6,90.1,0.92527,0.40998,0.9,34881,0.949/1.019/1.036,1 other coloured patch(es) ignored
+IMG_3206.HEIC,elderly-control-food-grind-soft-5mm-R1,65,A,0.30791,0.76968,25.6,97.1,0.90519,0.41147,0.842,35147,0.963/1.017/1.022,1 other coloured patch(es) ignored
+IMG_3207.HEIC,elderly-control-food-grind-soft-5mm-R1,70,A,0.21948,0.75356,18.0,91.3,0.95183,0.38209,0.925,47051,0.955/1.019/1.029,1 other coloured patch(es) ignored
+IMG_3208.HEIC,elderly-control-food-grind-soft-5mm-R1,75,A,0.2616,0.76497,21.6,95.4,0.93156,0.36971,0.864,34229,0.962/1.017/1.023,1 other coloured patch(es) ignored
+IMG_3209.HEIC,elderly-control-food-grind-soft-5mm-R1,80,A,0.1935,0.76771,15.8,96.4,0.96256,0.29083,0.904,41271,0.952/1.012/1.040,1 other coloured patch(es) ignored
+IMG_3210.HEIC,elderly-control-food-grind-soft-5mm-R1,85,A,0.11735,0.75503,9.5,91.8,0.98623,0.25804,0.976,36184,0.968/1.014/1.019,1 other coloured patch(es) ignored
+IMG_3211.HEIC,elderly-control-food-grind-soft-5mm-R1,90,A,0.07902,0.75187,6.4,90.7,0.99376,0.2387,0.997,38631,0.950/1.027/1.027,1 other coloured patch(es) ignored
+IMG_3212.HEIC,elderly-control-food-grind-soft-5mm-R1,95,A,0.09757,0.75146,7.9,90.5,0.99048,0.28773,0.985,32149,0.959/1.014/1.030,
+IMG_3213.HEIC,elderly-control-food-grind-soft-5mm-R1,100,A,0.05347,0.74689,4.3,88.9,0.99714,,1.0,33950,0.950/1.011/1.044,
+IMG_3214.HEIC,elderly-control-food-grind-soft-5mm-R1,100,B,0.08277,0.74524,6.7,88.3,0.99315,0.26577,0.989,35731,0.953/1.009/1.043,
+IMG_3215.HEIC,elderly-control-food-grind-soft-5mm-R2,5,A,0.78251,0.82946,78.9,118.6,0.38768,0.78304,0.487,37127,0.926/1.016/1.069,1 other coloured patch(es) ignored
+IMG_3216.HEIC,elderly-control-food-grind-soft-5mm-R2,10,A,0.75867,0.81434,75.0,113.2,0.42442,0.75879,0.51,36970,0.925/1.011/1.076,1 other coloured patch(es) ignored
+IMG_3217.HEIC,elderly-control-food-grind-soft-5mm-R2,15,A,0.71049,0.78336,67.9,102.0,0.4952,0.71971,0.569,38654,0.931/1.016/1.062,1 other coloured patch(es) ignored
+IMG_3218.HEIC,elderly-control-food-grind-soft-5mm-R2,20,A,0.63434,0.79184,58.1,105.1,0.59761,0.64388,0.585,33690,0.929/1.018/1.063,1 other coloured patch(es) ignored
+IMG_3219.HEIC,elderly-control-food-grind-soft-5mm-R2,25,A,0.54956,0.71907,48.6,78.9,0.69799,0.64854,0.751,32017,0.920/1.011/1.082,2 other coloured patch(es) ignored
+IMG_3220.HEIC,elderly-control-food-grind-soft-5mm-R2,30,A,0.56788,0.79052,50.6,104.6,0.67752,0.58703,0.625,37244,0.919/1.015/1.080,1 other coloured patch(es) ignored
+IMG_3221.HEIC,elderly-control-food-grind-soft-5mm-R2,35,A,0.55915,0.81434,49.6,113.2,0.68736,0.56589,0.569,32934,0.925/1.011/1.076,1 other coloured patch(es) ignored
+IMG_3222.HEIC,elderly-control-food-grind-soft-5mm-R2,40,A,0.5038,0.75071,43.8,90.3,0.74619,0.5606,0.717,36362,0.926/1.011/1.074,1 other coloured patch(es) ignored
+IMG_3223.HEIC,elderly-control-food-grind-soft-5mm-R2,45,A,0.41905,0.75696,35.6,92.5,0.82439,0.4914,0.76,40414,0.930/1.014/1.066,1 other coloured patch(es) ignored
+IMG_3224.HEIC,elderly-control-food-grind-soft-5mm-R2,50,A,0.39112,0.78116,33.0,101.2,0.84703,0.43396,0.723,26652,0.941/1.016/1.050,1 other coloured patch(es) ignored
+IMG_3225.HEIC,elderly-control-food-grind-soft-5mm-R2,50,B,0.42439,0.75688,36.1,92.5,0.81989,0.52653,0.788,27999,0.935/1.014/1.059,1 other coloured patch(es) ignored
+IMG_3226.HEIC,elderly-control-food-grind-soft-5mm-R2,55,A,0.31357,0.77775,26.1,100.0,0.90168,0.39427,0.826,30086,0.948/1.011/1.045,1 other coloured patch(es) ignored
+IMG_3227.HEIC,elderly-control-food-grind-soft-5mm-R2,60,A,0.3088,0.75926,25.7,93.3,0.90464,0.42786,0.847,30964,0.927/1.011/1.073,1 other coloured patch(es) ignored
+IMG_3228.HEIC,elderly-control-food-grind-soft-5mm-R2,65,A,0.09843,0.733,8.0,83.9,0.99031,,1.0,33059,0.925/1.014/1.072,1 other coloured patch(es) ignored
+IMG_3229.HEIC,elderly-control-food-grind-soft-5mm-R2,70,A,0.15675,0.74508,12.8,88.2,0.97543,0.31455,0.976,30689,0.931/1.007/1.072,1 other coloured patch(es) ignored
+IMG_3230.HEIC,elderly-control-food-grind-soft-5mm-R2,75,A,0.18815,0.75714,15.4,92.6,0.9646,0.34848,0.94,40503,0.941/1.007/1.059,1 other coloured patch(es) ignored
+IMG_3231.HEIC,elderly-control-food-grind-soft-5mm-R2,80,A,0.16763,0.75423,13.7,91.5,0.9719,0.33394,0.95,31662,0.926/1.009/1.077,1 other coloured patch(es) ignored
+IMG_3232.HEIC,elderly-control-food-grind-soft-5mm-R2,85,A,0.06389,0.73171,5.2,83.4,0.99592,,1.0,31388,0.928/1.019/1.063,1 other coloured patch(es) ignored
+IMG_3233.HEIC,elderly-control-food-grind-soft-5mm-R2,90,A,0.07195,0.72807,5.8,82.1,0.99482,0.24778,0.999,32364,0.933/1.009/1.067,
+IMG_3234.HEIC,elderly-control-food-grind-soft-5mm-R2,95,A,0.07214,0.72864,5.9,82.3,0.9948,0.25185,1.0,31791,0.933/1.009/1.067,
+IMG_3235.HEIC,elderly-control-food-grind-soft-5mm-R2,100,A,0.08596,0.74654,7.0,88.8,0.99261,0.22296,0.989,33176,0.940/1.011/1.056,
+IMG_3236.HEIC,elderly-control-food-grind-soft-5mm-R2,100,B,0.06903,0.73377,5.6,84.2,0.99523,0.23803,0.999,33089,0.933/1.025/1.049,1 other coloured patch(es) ignored
+IMG_3237.HEIC,elderly-control-food-grind-soft-5mm-R3,5,A,0.75363,0.79541,74.2,106.3,0.43204,0.75709,0.538,35731,0.924/1.012/1.076,1 other coloured patch(es) ignored
+IMG_3238.HEIC,elderly-control-food-grind-soft-5mm-R3,10,A,0.63634,0.72591,58.4,81.3,0.59507,0.70965,0.695,31459,0.922/1.013/1.077,1 other coloured patch(es) ignored
+IMG_3239.HEIC,elderly-control-food-grind-soft-5mm-R3,15,A,0.61427,0.74354,55.8,87.7,0.62267,0.67373,0.69,31411,0.939/1.011/1.057,1 other coloured patch(es) ignored
+IMG_3240.HEIC,elderly-control-food-grind-soft-5mm-R3,20,A,0.55261,0.7561,48.9,92.2,0.69463,0.60578,0.704,32176,0.946/1.016/1.043,1 other coloured patch(es) ignored
+IMG_3241.HEIC,elderly-control-food-grind-soft-5mm-R3,25,A,0.53241,0.77681,46.8,99.7,0.71654,0.56346,0.664,26967,0.949/1.019/1.036,1 other coloured patch(es) ignored
+IMG_3242.HEIC,elderly-control-food-grind-soft-5mm-R3,30,A,0.42343,0.76004,36.0,93.6,0.82071,0.46131,0.75,28863,0.939/1.011/1.057,1 other coloured patch(es) ignored
+IMG_3243.HEIC,elderly-control-food-grind-soft-5mm-R3,35,A,0.3298,0.74796,27.5,89.3,0.89123,0.46134,0.884,33706,0.933/1.009/1.067,1 other coloured patch(es) ignored
+IMG_3244.HEIC,elderly-control-food-grind-soft-5mm-R3,40,A,0.17209,0.73462,14.0,84.5,0.97039,0.34539,0.983,32025,0.946/1.013/1.047,1 other coloured patch(es) ignored
+IMG_3245.HEIC,elderly-control-food-grind-soft-5mm-R3,45,A,0.28618,0.73357,23.7,84.1,0.9181,0.41041,0.907,33867,0.934/1.012/1.062,1 other coloured patch(es) ignored
+IMG_3246.HEIC,elderly-control-food-grind-soft-5mm-R3,50,A,0.25642,0.73735,21.1,85.4,0.93425,0.35542,0.944,31442,0.929/1.014/1.067,2 other coloured patch(es) ignored
+IMG_3247.HEIC,elderly-control-food-grind-soft-5mm-R3,50,B,0.25088,0.72857,20.7,82.3,0.93706,0.45278,0.953,32205,0.940/1.014/1.053,1 other coloured patch(es) ignored
+IMG_3248.HEIC,elderly-control-food-grind-soft-5mm-R3,55,A,0.28136,0.73463,23.3,84.5,0.92084,0.44289,0.927,31047,0.934/1.014/1.060,1 other coloured patch(es) ignored
+IMG_3249.HEIC,elderly-control-food-grind-soft-5mm-R3,60,A,0.27479,0.7306,22.7,83.0,0.92449,0.48229,0.945,32300,0.940/1.014/1.052,1 other coloured patch(es) ignored
+IMG_3250.HEIC,elderly-control-food-grind-soft-5mm-R3,65,A,0.17395,0.7151,14.2,77.4,0.96974,0.29511,0.999,30395,0.942/1.009/1.056,1 other coloured patch(es) ignored
+IMG_3251.HEIC,elderly-control-food-grind-soft-5mm-R3,70,A,0.09526,0.7269,7.7,81.7,0.99093,,1.0,30481,0.940/1.014/1.053,1 other coloured patch(es) ignored
+IMG_3252.HEIC,elderly-control-food-grind-soft-5mm-R3,75,A,0.21636,0.74591,17.7,88.5,0.95319,0.42701,0.951,28973,0.946/1.016/1.043,1 other coloured patch(es) ignored
+IMG_3253.HEIC,elderly-control-food-grind-soft-5mm-R3,80,A,0.09651,0.73066,7.8,83.0,0.99069,,1.0,31676,0.941/1.016/1.049,1 other coloured patch(es) ignored
+IMG_3254.HEIC,elderly-control-food-grind-soft-5mm-R3,85,A,0.07503,0.72647,6.1,81.5,0.99437,,1.0,29793,0.919/1.015/1.079,1 other coloured patch(es) ignored
+IMG_3255.HEIC,elderly-control-food-grind-soft-5mm-R3,90,A,0.07165,0.73722,5.8,85.4,0.99487,,1.0,32039,0.941/1.007/1.059,
+IMG_3256.HEIC,elderly-control-food-grind-soft-5mm-R3,95,A,0.0937,0.74,7.6,86.4,0.99122,0.24986,0.994,25316,0.943/1.012/1.051,1 other coloured patch(es) ignored
+IMG_3257.HEIC,elderly-control-food-grind-soft-5mm-R3,100,A,0.07833,0.72384,6.4,80.6,0.99386,,1.0,30006,0.912/1.019/1.085,1 other coloured patch(es) ignored
+IMG_3258.HEIC,elderly-control-food-grind-soft-5mm-R3,100,B,0.06619,0.73121,5.4,83.2,0.99562,,1.0,30344,0.928/1.013/1.070,
+IMG_3269.HEIC,mixed-soft-plan,0,A,0.02025,0.73702,1.6,85.3,0.99959,,1.0,20979,0.940/1.012/1.055,
+IMG_3270.HEIC,mixed-soft-plan,0,B,0.01815,0.74366,1.5,87.7,0.99967,,1.0,21258,0.941/1.014/1.052,
+IMG_3259.HEIC,tmd-food-crush-stiff-5mm-R1,5,A,0.86902,0.81458,96.1,113.2,0.24481,0.87084,0.52,36300,0.919/1.012/1.082,1 other coloured patch(es) ignored
+IMG_3260.HEIC,tmd-food-crush-stiff-5mm-R1,10,A,0.82542,0.76315,86.6,94.7,0.31868,0.84771,0.578,33528,0.919/1.012/1.081,1 other coloured patch(es) ignored
+IMG_3261.HEIC,tmd-food-crush-stiff-5mm-R1,15,A,0.83175,0.76514,87.9,95.5,0.3082,0.85207,0.572,37524,0.917/1.016/1.081,2 other coloured patch(es) ignored
+IMG_3262.HEIC,tmd-food-crush-stiff-5mm-R1,20,A,0.81454,0.74315,84.6,87.5,0.33652,0.8505,0.6,43843,0.910/1.020/1.086,1 other coloured patch(es) ignored
+IMG_3263.HEIC,tmd-food-crush-stiff-5mm-R1,25,A,0.81804,0.7449,85.2,88.2,0.33081,0.85052,0.595,45023,0.903/1.009/1.109,2 other coloured patch(es) ignored
+IMG_3264.HEIC,tmd-food-crush-stiff-5mm-R1,30,A,0.8307,0.78105,87.7,101.2,0.30993,0.84496,0.562,39203,0.929/1.014/1.067,1 other coloured patch(es) ignored
+IMG_3265.HEIC,tmd-food-crush-stiff-5mm-R1,35,A,0.82505,0.76468,86.6,95.3,0.31928,0.84742,0.578,46786,0.925/1.014/1.072,1 other coloured patch(es) ignored
+IMG_3266.HEIC,tmd-food-crush-stiff-5mm-R1,45,A,0.78579,0.73471,79.4,84.5,0.38253,0.83374,0.623,48471,0.910/1.027/1.078,1 other coloured patch(es) ignored
+IMG_3267.HEIC,tmd-food-crush-stiff-5mm-R1,50,A,0.82649,0.79379,86.9,105.8,0.31692,0.83367,0.545,52279,0.907/1.011/1.101,1 other coloured patch(es) ignored
+IMG_3268.HEIC,tmd-food-crush-stiff-5mm-R1,50,B,0.79476,0.75172,81.0,90.6,0.36835,0.82749,0.603,52197,0.909/1.019/1.089,1 other coloured patch(es) ignored
+IMG_3271.HEIC,tmd-food-crush-stiff-5mm-R2,5,A,0.85588,0.79523,93.1,106.3,0.26746,0.86248,0.539,32263,0.924/1.009/1.079,1 other coloured patch(es) ignored
+IMG_3272.HEIC,tmd-food-crush-stiff-5mm-R2,10,A,0.83826,0.78682,89.2,103.3,0.29733,0.84863,0.552,34039,0.922/1.011/1.080,1 other coloured patch(es) ignored
+IMG_3273.HEIC,tmd-food-crush-stiff-5mm-R2,15,A,0.84407,0.81829,90.5,114.6,0.28754,0.84544,0.518,38853,0.916/1.016/1.081,1 other coloured patch(es) ignored
+IMG_3274.HEIC,tmd-food-crush-stiff-5mm-R2,20,A,0.84763,0.81233,91.2,112.4,0.28152,0.85076,0.528,42111,0.924/1.012/1.076,1 other coloured patch(es) ignored
+IMG_3275.HEIC,tmd-food-crush-stiff-5mm-R2,25,A,0.84095,0.79534,89.8,106.3,0.2928,0.8481,0.543,38230,0.917/1.016/1.080,1 other coloured patch(es) ignored
+IMG_3276.HEIC,tmd-food-crush-stiff-5mm-R2,30,A,0.84245,0.80493,90.1,109.8,0.29028,0.84745,0.537,44107,0.926/1.011/1.074,1 other coloured patch(es) ignored
+IMG_3277.HEIC,tmd-food-crush-stiff-5mm-R2,35,A,0.84142,0.79617,89.9,106.6,0.29201,0.84891,0.545,49202,0.926/1.014/1.071,1 other coloured patch(es) ignored
+IMG_3278.HEIC,tmd-food-crush-stiff-5mm-R2,40,A,0.82829,0.82012,87.2,115.2,0.31394,0.83066,0.526,37754,0.924/1.012/1.076,1 other coloured patch(es) ignored
+IMG_3279.HEIC,tmd-food-crush-stiff-5mm-R2,45,A,0.84282,0.75057,90.2,90.2,0.28966,0.86515,0.575,42135,0.875/1.021/1.139,2 other coloured patch(es) ignored
+IMG_3280.HEIC,tmd-food-crush-stiff-5mm-R2,50,A,0.26935,0.6453,22.2,52.3,0.92745,0.72844,0.956,30667,0.912/1.026/1.076,1 other coloured patch(es) ignored
+IMG_3281.HEIC,tmd-food-crush-stiff-5mm-R2,50,B,0.63719,0.00888,58.5,183.2,0.59399,0.82808,0.232,30491,0.905/1.022/1.092,1 other coloured patch(es) ignored
+IMG_3284.HEIC,tmd-food-crush-stiff-5mm-R3,5,A,0.87153,0.81084,96.7,111.9,0.24043,0.87401,0.522,36086,0.932/1.016/1.061,1 other coloured patch(es) ignored
+IMG_3285.HEIC,tmd-food-crush-stiff-5mm-R3,10,A,0.86442,0.81053,95.0,111.8,0.25278,0.86714,0.524,39802,0.937/1.013/1.058,1 other coloured patch(es) ignored
+IMG_3286.HEIC,tmd-food-crush-stiff-5mm-R3,15,A,0.85596,0.79772,93.1,107.2,0.26733,0.86153,0.536,45182,0.923/1.013/1.077,2 other coloured patch(es) ignored
+IMG_3287.HEIC,tmd-food-crush-stiff-5mm-R3,20,A,0.8664,0.81932,95.5,115.0,0.24935,0.86789,0.518,49570,0.932/1.013/1.065,2 other coloured patch(es) ignored
+IMG_3288.HEIC,tmd-food-crush-stiff-5mm-R3,25,A,0.84777,0.76621,91.3,95.8,0.28129,0.86757,0.569,43136,0.943/1.017/1.045,1 other coloured patch(es) ignored
+IMG_3289.HEIC,tmd-food-crush-stiff-5mm-R3,30,A,0.84301,0.78178,90.2,101.4,0.28933,0.85409,0.553,50897,0.917/1.013/1.084,1 other coloured patch(es) ignored
+IMG_3290.HEIC,tmd-food-crush-stiff-5mm-R3,35,A,0.84345,0.79322,90.3,105.6,0.28858,0.85066,0.543,55138,0.920/1.011/1.083,1 other coloured patch(es) ignored
+IMG_3291.HEIC,tmd-food-crush-stiff-5mm-R3,40,A,0.82317,0.75486,86.2,91.7,0.32239,0.85181,0.588,44529,0.934/1.014/1.060,1 other coloured patch(es) ignored
+IMG_3292.HEIC,tmd-food-crush-stiff-5mm-R3,45,A,0.7882,0.73275,79.8,83.8,0.37874,0.83574,0.622,49640,0.910/1.024/1.082,3 other coloured patch(es) ignored
+IMG_3293.HEIC,tmd-food-crush-stiff-5mm-R3,50,A,0.70784,0.99244,67.6,177.3,0.49896,0.84005,0.287,43501,0.910/1.022/1.083,1 other coloured patch(es) ignored
+IMG_3294.HEIC,tmd-food-crush-stiff-5mm-R3,50,B,0.36954,0.65269,31.0,55.0,0.86344,0.73285,0.917,42621,0.935/1.017/1.056,1 other coloured patch(es) ignored
+IMG_3295.HEIC,tmd-food-crush-soft-5mm-R1,5,A,0.78569,0.77535,79.4,99.1,0.38269,0.79796,0.565,33514,0.953/1.017/1.034,1 other coloured patch(es) ignored
+IMG_3296.HEIC,tmd-food-crush-soft-5mm-R1,10,A,0.76806,0.75261,76.5,90.9,0.41008,0.79576,0.599,29133,0.953/1.017/1.034,1 other coloured patch(es) ignored
+IMG_3297.HEIC,tmd-food-crush-soft-5mm-R1,15,A,0.79377,0.83265,80.8,119.8,0.36993,0.79378,0.499,30024,0.953/1.017/1.033,1 other coloured patch(es) ignored
+IMG_3298.HEIC,tmd-food-crush-soft-5mm-R1,20,A,0.77166,0.77722,77.1,99.8,0.40454,0.7852,0.571,33955,0.960/1.019/1.024,1 other coloured patch(es) ignored
+IMG_3299.HEIC,tmd-food-crush-soft-5mm-R1,25,A,0.75977,0.79503,75.2,106.2,0.42275,0.76624,0.55,30570,0.952/1.018/1.034,1 other coloured patch(es) ignored
+IMG_3300.HEIC,tmd-food-crush-soft-5mm-R1,30,A,0.72937,0.88409,70.6,138.3,0.46801,0.74512,0.412,32042,0.959/1.019/1.024,1 other coloured patch(es) ignored
+IMG_3301.HEIC,tmd-food-crush-soft-5mm-R1,35,A,0.73963,0.8071,72.1,110.6,0.45295,0.74469,0.545,27802,0.964/1.019/1.019,1 other coloured patch(es) ignored
+IMG_3302.HEIC,tmd-food-crush-soft-5mm-R1,40,A,0.38037,0.69721,32.0,71.0,0.85532,0.64537,0.898,29427,0.963/1.017/1.022,1 other coloured patch(es) ignored
+IMG_3303.HEIC,tmd-food-crush-soft-5mm-R1,45,A,0.49803,0.72951,43.3,82.6,0.75196,0.63474,0.796,33200,0.957/1.017/1.028,1 other coloured patch(es) ignored
+IMG_3304.HEIC,tmd-food-crush-soft-5mm-R1,50,A,0.45582,0.76096,39.1,93.9,0.79223,0.52063,0.739,38529,0.960/1.016/1.026,1 other coloured patch(es) ignored
+IMG_3305.HEIC,tmd-food-crush-soft-5mm-R1,50,B,0.46851,0.73069,40.3,83.0,0.7805,0.6125,0.816,38407,0.962/1.017/1.023,1 other coloured patch(es) ignored
+IMG_3306.HEIC,tmd-control-food-crush-soft-5mm-R1,55,A,0.45182,0.72521,38.7,81.1,0.79586,0.60384,0.823,30866,0.952/1.018/1.034,1 other coloured patch(es) ignored
+IMG_3307.HEIC,tmd-control-food-crush-soft-5mm-R1,60,A,0.29178,0.77157,24.2,97.8,0.91487,0.35737,0.841,31708,0.950/1.016/1.038,1 other coloured patch(es) ignored
+IMG_3308.HEIC,tmd-control-food-crush-soft-5mm-R1,60,B,0.48936,0.76753,42.4,96.3,0.76052,0.53794,0.701,31730,0.960/1.016/1.027,1 other coloured patch(es) ignored
+IMG_3309.HEIC,tmd-control-food-crush-stiff-5mm-R1,55,A,0.72714,0.69581,70.3,70.5,0.47127,0.83859,0.693,38040,0.928/1.018/1.063,1 other coloured patch(es) ignored
+IMG_3310.HEIC,tmd-control-food-crush-stiff-5mm-R1,60,A,0.71257,0.69132,68.2,68.9,0.49225,0.84288,0.709,44197,0.935/1.020/1.053,1 other coloured patch(es) ignored
+IMG_3311.HEIC,tmd-control-food-crush-stiff-5mm-R1,60,B,0.82612,0.81386,86.8,113.0,0.31753,0.82982,0.531,45207,0.930/1.014/1.065,1 other coloured patch(es) ignored
+IMG_3312.HEIC,tmd-control-food-crush-stiff-5mm-R2,55,A,0.64877,0.99836,59.9,179.4,0.5791,0.8164,0.247,37834,0.903/1.006/1.113,1 other coloured patch(es) ignored
+IMG_3313.HEIC,tmd-control-food-crush-stiff-5mm-R2,60,A,0.68105,0.99786,64.0,179.2,0.53617,0.82257,0.271,42321,0.924/1.014/1.073,1 other coloured patch(es) ignored
+IMG_3314.HEIC,tmd-control-food-crush-stiff-5mm-R2,60,B,0.36156,0.65689,30.3,56.5,0.86927,0.74928,0.924,44657,0.928/1.026/1.055,1 other coloured patch(es) ignored
+IMG_3315.HEIC,tmd-control-food-crush-stiff-5mm-R3,55,A,0.67724,0.00482,63.5,181.7,0.54134,0.83997,0.259,50547,0.923/1.015/1.074,1 other coloured patch(es) ignored
+IMG_3318.HEIC,tmd-food-crush-soft-5mm-R2,5,A,0.82432,0.82237,86.4,116.1,0.3205,0.82444,0.506,36780,0.950/1.019/1.035,1 other coloured patch(es) ignored
+IMG_3319.HEIC,tmd-food-crush-soft-5mm-R2,10,A,0.81619,0.82062,84.9,115.4,0.33384,0.81642,0.508,37233,0.947/1.021/1.037,1 other coloured patch(es) ignored
+IMG_3320.HEIC,tmd-food-crush-soft-5mm-R2,15,A,0.67492,0.70691,63.2,74.5,0.54448,0.76738,0.697,34207,0.934/1.011/1.063,1 other coloured patch(es) ignored
+IMG_3321.HEIC,tmd-food-crush-soft-5mm-R2,20,A,0.47861,0.67588,41.3,63.3,0.77093,0.70803,0.843,37249,0.936/1.018/1.053,1 other coloured patch(es) ignored
+IMG_3322.HEIC,tmd-food-crush-soft-5mm-R2,25,A,0.53963,0.71342,47.5,76.8,0.7088,0.67968,0.785,36753,0.936/1.013/1.059,1 other coloured patch(es) ignored
+IMG_3323.HEIC,tmd-food-crush-soft-5mm-R2,30,A,0.41347,0.70539,35.1,73.9,0.82904,0.67566,0.888,37052,0.931/1.013/1.066,2 other coloured patch(es) ignored
+IMG_3324.HEIC,tmd-food-crush-soft-5mm-R2,35,A,0.57664,0.83984,51.5,122.3,0.66749,0.58003,0.554,34890,0.953/1.017/1.034,1 other coloured patch(es) ignored
+IMG_3325.HEIC,tmd-food-crush-soft-5mm-R2,40,A,0.52387,0.78675,45.9,103.2,0.72556,0.56148,0.681,32441,0.950/1.016/1.038,1 other coloured patch(es) ignored
+IMG_3326.HEIC,tmd-food-crush-soft-5mm-R2,45,A,0.46412,0.80753,39.9,110.7,0.78459,0.48121,0.624,44064,0.947/1.021/1.037,1 other coloured patch(es) ignored
+IMG_3327.HEIC,tmd-food-crush-soft-5mm-R2,50,A,0.41013,0.80557,34.8,110.0,0.83179,0.42417,0.629,31746,0.944/1.014/1.047,1 other coloured patch(es) ignored
+IMG_3328.HEIC,tmd-food-crush-soft-5mm-R2,50,B,0.46463,0.80035,40.0,108.1,0.78412,0.47936,0.614,32614,0.944/1.014/1.048,1 other coloured patch(es) ignored
+IMG_3329.HEIC,tmd-control-food-crush-soft-5mm-R2,55,A,0.18493,0.73402,15.1,84.2,0.9658,0.38973,0.965,33732,0.931/1.016/1.062,1 other coloured patch(es) ignored
+IMG_3330.HEIC,tmd-control-food-crush-soft-5mm-R2,60,A,0.32731,0.7597,27.3,93.5,0.89287,0.39479,0.806,36770,0.937/1.013/1.058,1 other coloured patch(es) ignored
+IMG_3331.HEIC,tmd-control-food-crush-soft-5mm-R2,60,B,0.23904,0.79682,19.7,106.9,0.94286,0.27204,0.786,35365,0.909/1.023/1.083,1 other coloured patch(es) ignored
+IMG_3334.HEIC,tmd-food-crush-soft-5mm-R3,5,A,0.80956,0.78624,83.6,103.0,0.34461,0.8169,0.547,35210,0.950/1.021/1.032,1 other coloured patch(es) ignored
+IMG_3335.HEIC,tmd-food-crush-soft-5mm-R3,10,A,0.76276,0.74068,75.7,86.6,0.41819,0.79843,0.613,31977,0.941/1.016/1.049,1 other coloured patch(es) ignored
+IMG_3336.HEIC,tmd-food-crush-soft-5mm-R3,15,A,0.76526,0.76476,76.1,95.3,0.41437,0.78299,0.582,33005,0.933/1.018/1.057,1 other coloured patch(es) ignored
+IMG_3337.HEIC,tmd-food-crush-soft-5mm-R3,20,A,0.77195,0.7974,77.1,107.1,0.4041,0.77678,0.543,29603,0.946/1.019/1.040,1 other coloured patch(es) ignored
+IMG_3338.HEIC,tmd-food-crush-soft-5mm-R3,25,A,0.57208,0.94773,51.0,161.2,0.67273,0.69065,0.247,32274,0.941/1.013/1.052,1 other coloured patch(es) ignored
+IMG_3339.HEIC,tmd-food-crush-soft-5mm-R3,30,A,0.40691,0.67295,34.5,62.3,0.83442,0.70363,0.896,31300,0.940/1.014/1.053,1 other coloured patch(es) ignored
+IMG_3340.HEIC,tmd-food-crush-soft-5mm-R3,35,A,0.29473,0.67243,24.4,62.1,0.91313,0.63297,0.949,34683,0.936/1.016/1.055,1 other coloured patch(es) ignored
+IMG_3341.HEIC,tmd-food-crush-soft-5mm-R3,40,A,0.41224,0.68312,35.0,65.9,0.83006,0.6836,0.884,28937,0.943/1.009/1.054,1 other coloured patch(es) ignored
+IMG_3342.HEIC,tmd-food-crush-soft-5mm-R3,45,A,0.41141,0.72482,34.9,80.9,0.83074,0.54738,0.835,33271,0.935/1.011/1.062,1 other coloured patch(es) ignored
+IMG_3343.HEIC,tmd-food-crush-soft-5mm-R3,50,A,0.48613,0.78308,42.1,101.9,0.76368,0.51625,0.677,31850,0.942/1.012/1.052,1 other coloured patch(es) ignored
+IMG_3344.HEIC,tmd-food-crush-soft-5mm-R3,50,B,0.36536,0.71818,30.7,78.5,0.86651,0.57388,0.901,31423,0.933/1.016/1.060,1 other coloured patch(es) ignored
+IMG_3345.HEIC,tmd-control-food-crush-soft-5mm-R3,55,A,0.34721,0.71595,29.0,77.7,0.87944,0.53634,0.906,27724,0.931/1.016/1.061,1 other coloured patch(es) ignored
+IMG_3346.HEIC,tmd-control-food-crush-soft-5mm-R3,60,A,0.25161,0.73705,20.7,85.3,0.93669,0.33574,0.939,31612,0.932/1.016/1.060,1 other coloured patch(es) ignored
+IMG_3347.HEIC,tmd-control-food-crush-soft-5mm-R3,60,B,0.24664,0.71458,20.3,77.2,0.93917,0.40863,0.973,31245,0.933/1.016/1.060,1 other coloured patch(es) ignored
+IMG_3348.HEIC,tmd-control-food-crush-stiff-5mm-R3,60,A,0.80853,0.7993,83.4,107.7,0.34628,0.8176,0.551,49447,0.931/1.016/1.061,1 other coloured patch(es) ignored
+IMG_3349.HEIC,tmd-control-food-crush-stiff-5mm-R3,60,B,0.16552,0.63036,13.5,46.9,0.9726,0.72349,0.984,49795,0.919/1.021/1.072,1 other coloured patch(es) ignored
+IMG_3350.HEIC,elderly-control-grind-stiff-15mm-R4,5,A,0.85536,0.81475,92.9,113.3,0.26837,0.85856,0.525,46468,0.957/1.018/1.029,1 other coloured patch(es) ignored
+IMG_3351.HEIC,elderly-control-grind-stiff-15mm-R4,10,A,0.84654,0.87291,91.0,134.2,0.28338,0.84851,0.476,58296,0.941/1.011/1.055,1 other coloured patch(es) ignored
+IMG_3352.HEIC,elderly-control-grind-stiff-15mm-R4,15,A,0.81936,0.82407,85.5,116.7,0.32865,0.82061,0.515,57248,0.937/1.016/1.055,1 other coloured patch(es) ignored
+IMG_3353.HEIC,elderly-control-grind-stiff-15mm-R4,20,A,0.82306,0.87458,86.2,134.8,0.32257,0.8264,0.464,59781,0.935/1.014/1.059,1 other coloured patch(es) ignored
+IMG_3354.HEIC,elderly-control-grind-stiff-15mm-R4,25,A,0.7306,0.90145,70.8,144.5,0.46623,0.74688,0.403,47677,0.942/1.012/1.052,1 other coloured patch(es) ignored
+IMG_3355.HEIC,elderly-control-grind-stiff-15mm-R4,30,A,0.75104,0.82384,73.8,116.6,0.43594,0.75255,0.519,64141,0.926/1.014/1.070,1 other coloured patch(es) ignored
+IMG_3356.HEIC,elderly-control-grind-stiff-15mm-R4,35,A,0.78167,0.90157,78.7,144.6,0.389,0.79617,0.424,64253,0.938/1.012/1.057,1 other coloured patch(es) ignored
+IMG_3357.HEIC,elderly-control-grind-stiff-15mm-R4,40,A,0.77727,0.82294,78.0,116.3,0.39585,0.77914,0.523,53064,0.930/1.014/1.065,1 other coloured patch(es) ignored
+IMG_3358.HEIC,elderly-control-grind-stiff-15mm-R4,45,A,0.59837,0.73476,53.9,84.5,0.64195,0.69128,0.725,54790,0.940/1.011/1.056,1 other coloured patch(es) ignored
+IMG_3359.HEIC,elderly-control-grind-stiff-15mm-R4,50,A,0.64452,0.90697,59.4,146.5,0.58459,0.66016,0.388,54317,0.936/1.013/1.059,1 other coloured patch(es) ignored
+IMG_3360.HEIC,elderly-control-grind-stiff-15mm-R4,50,B,0.69906,0.85798,66.4,128.9,0.51132,0.7011,0.459,57061,0.941/1.011/1.055,1 other coloured patch(es) ignored
+IMG_3361.HEIC,elderly-control-grind-stiff-15mm-R4,55,A,0.61656,0.8708,56.0,133.5,0.61986,0.61697,0.447,56406,0.929/1.011/1.070,1 other coloured patch(es) ignored
+IMG_3362.HEIC,elderly-control-grind-stiff-15mm-R4,60,A,0.59747,0.8713,53.8,133.7,0.64303,0.60035,0.439,59274,0.933/1.012/1.063,1 other coloured patch(es) ignored
+IMG_3363.HEIC,elderly-control-grind-stiff-15mm-R4,65,A,0.55423,0.8877,49.1,139.6,0.69283,0.56796,0.364,53426,0.929/1.022/1.058,1 other coloured patch(es) ignored
+IMG_3364.HEIC,elderly-control-grind-stiff-15mm-R4,70,A,0.52643,0.87651,46.2,135.5,0.72287,0.53294,0.391,53030,0.938/1.027/1.041,1 other coloured patch(es) ignored
+IMG_3365.HEIC,elderly-control-grind-stiff-15mm-R4,75,A,0.56884,0.88289,50.7,137.8,0.67643,0.57489,0.406,58850,0.938/1.012/1.057,1 other coloured patch(es) ignored
+IMG_3366.HEIC,elderly-control-grind-stiff-15mm-R4,80,A,0.51932,0.90273,45.4,145.0,0.73031,0.53832,0.333,58236,0.945/1.011/1.050,1 other coloured patch(es) ignored
+IMG_3367.HEIC,elderly-control-grind-stiff-15mm-R4,85,A,0.45275,0.91505,38.8,149.4,0.79501,0.49381,0.251,55637,0.960/1.016/1.027,1 other coloured patch(es) ignored
+IMG_3368.HEIC,elderly-control-grind-stiff-15mm-R4,90,A,0.41993,0.92373,35.7,152.5,0.82366,0.47308,0.207,42949,0.922/1.023/1.066,1 other coloured patch(es) ignored
+IMG_3369.HEIC,elderly-control-grind-stiff-15mm-R4,95,A,0.34805,0.92314,29.1,152.3,0.87886,0.42729,0.149,53448,0.921/1.020/1.071,1 other coloured patch(es) ignored
+IMG_3371.HEIC,elderly-control-grind-stiff-15mm-R4,100,A,0.32696,0.91201,27.2,148.3,0.8931,0.39112,0.158,51665,0.928/1.023/1.059,1 other coloured patch(es) ignored
+IMG_3372.HEIC,elderly-control-grind-stiff-15mm-R4,100,B,0.36868,0.93094,31.0,155.1,0.86408,0.49649,0.126,52481,0.913/1.021/1.081,2 other coloured patch(es) ignored
+IMG_3373.HEIC,elderly-control-grind-stiff-15mm-R5,5,A,0.843,0.85853,90.2,129.1,0.28934,0.84349,0.491,45571,0.924/1.009/1.079,1 other coloured patch(es) ignored
+IMG_3374.HEIC,elderly-control-grind-stiff-15mm-R5,10,A,0.82231,0.79981,86.0,107.9,0.3238,0.82874,0.543,48429,0.918/1.016/1.079,1 other coloured patch(es) ignored
+IMG_3375.HEIC,elderly-control-grind-stiff-15mm-R5,15,A,0.77327,0.89905,77.3,143.7,0.40206,0.78825,0.419,57015,0.922/1.007/1.084,1 other coloured patch(es) ignored
+IMG_3376.HEIC,elderly-control-grind-stiff-15mm-R5,20,A,0.76664,0.81721,76.3,114.2,0.41226,0.77052,0.536,53722,0.925/1.014/1.072,1 other coloured patch(es) ignored
+IMG_3377.HEIC,elderly-control-grind-stiff-15mm-R5,25,A,0.70813,0.82564,67.6,117.2,0.49855,0.70927,0.518,52953,0.928/1.012/1.069,1 other coloured patch(es) ignored
+IMG_3378.HEIC,elderly-control-grind-stiff-15mm-R5,30,A,0.73705,0.86069,71.7,129.8,0.45675,0.73796,0.475,49023,0.927/1.013/1.071,1 other coloured patch(es) ignored
+IMG_3379.HEIC,elderly-control-grind-stiff-15mm-R5,35,A,0.75019,0.82472,73.7,116.9,0.43722,0.75146,0.518,52830,0.932/1.016/1.061,1 other coloured patch(es) ignored
+IMG_3380.HEIC,elderly-control-grind-stiff-15mm-R5,40,A,0.73493,0.7616,71.4,94.2,0.45987,0.77805,0.628,51724,0.942/1.016/1.048,1 other coloured patch(es) ignored
+IMG_3381.HEIC,elderly-control-grind-stiff-15mm-R5,45,A,0.69544,0.83821,65.9,121.8,0.51637,0.69542,0.492,53434,0.942/1.016/1.048,1 other coloured patch(es) ignored
+IMG_3383.HEIC,elderly-control-grind-stiff-15mm-R5,50,A,0.63714,0.84702,58.5,124.9,0.59406,0.63765,0.481,52422,0.930/1.014/1.066,1 other coloured patch(es) ignored
+IMG_3384.HEIC,elderly-control-grind-stiff-15mm-R5,50,B,0.69393,0.77563,65.7,99.2,0.51846,0.72315,0.617,52647,0.917/1.016/1.081,1 other coloured patch(es) ignored
+IMG_3385.HEIC,elderly-control-grind-stiff-15mm-R5,55,A,0.5662,0.84387,50.4,123.8,0.67942,0.56631,0.481,52330,0.923/1.009/1.080,1 other coloured patch(es) ignored
+IMG_3386.HEIC,elderly-control-grind-stiff-15mm-R5,60,A,0.53313,0.87494,46.9,135.0,0.71577,0.54571,0.378,47801,0.920/1.018/1.075,1 other coloured patch(es) ignored
+IMG_3387.HEIC,elderly-control-grind-stiff-15mm-R5,65,A,0.51923,0.89742,45.4,143.1,0.7304,0.55211,0.314,47487,0.933/1.020/1.055,1 other coloured patch(es) ignored
+IMG_3388.HEIC,elderly-control-grind-stiff-15mm-R5,70,A,0.47918,0.90578,41.4,146.1,0.77039,0.53416,0.264,50432,0.921/1.020/1.070,1 other coloured patch(es) ignored
+IMG_3389.HEIC,elderly-control-grind-stiff-15mm-R5,75,A,0.56042,0.89346,49.8,141.6,0.68593,0.59058,0.339,37626,0.954/1.011/1.039,"scored on a lossless crop (x 0.20-0.80, y 0.25-0.95 of the frame): on the full photo the outline took the light box's blue tab"
+IMG_3390.HEIC,elderly-control-grind-stiff-15mm-R5,80,A,0.4547,0.90739,39.0,146.7,0.79325,0.51653,0.243,50071,0.926/1.018/1.067,1 other coloured patch(es) ignored
+IMG_3391.HEIC,elderly-control-grind-stiff-15mm-R5,85,A,0.41446,0.9046,35.2,145.7,0.82822,0.45637,0.256,48684,0.920/1.018/1.075,1 other coloured patch(es) ignored
+IMG_3392.HEIC,elderly-control-grind-stiff-15mm-R5,90,A,0.36952,0.9254,31.0,153.1,0.86346,0.46704,0.161,52900,0.933/1.020/1.055,1 other coloured patch(es) ignored
+IMG_3393.HEIC,elderly-control-grind-stiff-15mm-R5,95,A,0.40917,0.898,34.7,143.3,0.83258,0.45087,0.261,49597,0.922/1.020/1.070,1 other coloured patch(es) ignored
+IMG_3394.HEIC,elderly-control-grind-stiff-15mm-R5,100,A,0.43049,0.9042,36.7,145.5,0.81468,0.49612,0.242,45976,0.945/1.011/1.050,"scored on a lossless crop (x 0.20-0.80, y 0.25-0.95 of the frame): on the full photo the outline took the light box's blue tab"
+IMG_3395.HEIC,elderly-control-grind-stiff-15mm-R5,100,B,0.30664,0.93393,25.5,156.2,0.90597,0.50553,0.084,45441,0.924/1.022/1.064,1 other coloured patch(es) ignored
+IMG_3396.HEIC,elderly-control-food-grind-soft-5mm-R4,5,A,0.75984,0.85703,75.2,128.5,0.42264,0.76578,0.452,39667,0.938/1.012/1.057,1 other coloured patch(es) ignored
+IMG_3397.HEIC,elderly-control-food-grind-soft-5mm-R4,10,A,0.6492,0.77857,59.9,100.3,0.57854,0.67174,0.619,37704,0.950/1.016/1.038,1 other coloured patch(es) ignored
+IMG_3398.HEIC,elderly-control-food-grind-soft-5mm-R4,15,A,0.67389,0.81762,63.0,114.3,0.54588,0.67531,0.532,37999,0.941/1.016/1.049,1 other coloured patch(es) ignored
+IMG_3399.HEIC,elderly-control-food-grind-soft-5mm-R4,20,A,0.63868,0.83445,58.7,120.4,0.59209,0.6387,0.504,34723,0.935/1.014/1.059,1 other coloured patch(es) ignored
+IMG_3400.HEIC,elderly-control-food-grind-soft-5mm-R4,25,A,0.47871,0.77205,41.3,97.9,0.77083,0.52467,0.717,31462,0.944/1.011/1.051,1 other coloured patch(es) ignored
+IMG_3401.HEIC,elderly-control-food-grind-soft-5mm-R4,30,A,0.48297,0.76134,41.8,94.1,0.76674,0.58385,0.774,32029,0.938/1.012/1.057,1 other coloured patch(es) ignored
+IMG_3402.HEIC,elderly-control-food-grind-soft-5mm-R4,35,A,0.43595,0.77691,37.2,99.7,0.80994,0.53865,0.783,32707,0.952/1.009/1.043,1 other coloured patch(es) ignored
+IMG_3403.HEIC,elderly-control-food-grind-soft-5mm-R4,40,A,0.28822,0.74607,23.9,88.6,0.91693,0.3922,0.89,37362,0.944/1.011/1.051,1 other coloured patch(es) ignored
+IMG_3404.HEIC,elderly-control-food-grind-soft-5mm-R4,45,A,0.28374,0.75877,23.5,93.2,0.91949,0.36489,0.863,29076,0.947/1.012/1.046,1 other coloured patch(es) ignored
+IMG_3405.HEIC,elderly-control-food-grind-soft-5mm-R4,50,A,0.28711,0.72732,23.8,81.8,0.91757,0.45917,0.911,35528,0.941/1.016/1.049,1 other coloured patch(es) ignored
+IMG_3406.HEIC,elderly-control-food-grind-soft-5mm-R4,50,B,0.39456,0.76978,33.3,97.1,0.84432,0.46792,0.776,34546,0.942/1.016/1.049,1 other coloured patch(es) ignored
+IMG_3407.HEIC,elderly-control-food-grind-soft-5mm-R4,55,A,0.31868,0.7506,26.5,90.2,0.89844,0.41703,0.847,39747,0.938/1.016/1.054,1 other coloured patch(es) ignored
+IMG_3408.HEIC,elderly-control-food-grind-soft-5mm-R4,60,A,0.27264,0.73771,22.5,85.6,0.92567,0.35182,0.877,33134,0.918/1.015/1.080,1 other coloured patch(es) ignored
+IMG_3409.HEIC,elderly-control-food-grind-soft-5mm-R4,65,A,0.14768,0.741,12.0,86.8,0.97819,0.23263,0.998,32972,0.936/1.011/1.062,1 other coloured patch(es) ignored
+IMG_3410.HEIC,elderly-control-food-grind-soft-5mm-R4,70,A,0.14923,0.746,12.2,88.6,0.97773,0.2651,0.986,36290,0.931/1.011/1.068,1 other coloured patch(es) ignored
+IMG_3411.HEIC,elderly-control-food-grind-soft-5mm-R4,75,A,0.16251,0.76536,13.3,95.5,0.97359,0.26943,0.972,32400,0.923/1.009/1.080,1 other coloured patch(es) ignored
+IMG_3412.HEIC,elderly-control-food-grind-soft-5mm-R4,80,A,0.14226,0.74831,11.6,89.4,0.97976,0.2595,0.992,35721,0.928/1.012/1.069,1 other coloured patch(es) ignored
+IMG_3413.HEIC,elderly-control-food-grind-soft-5mm-R4,85,A,0.14535,0.74137,11.8,86.9,0.97887,0.26594,0.992,35538,0.923/1.011/1.079,1 other coloured patch(es) ignored
+IMG_3414.HEIC,elderly-control-food-grind-soft-5mm-R4,90,A,0.16797,0.74745,13.7,89.1,0.97179,0.24748,0.988,31486,0.916/1.016/1.081,1 other coloured patch(es) ignored
+IMG_3415.HEIC,elderly-control-food-grind-soft-5mm-R4,95,A,0.07868,0.72883,6.4,82.4,0.99381,,1.0,28080,0.923/1.011/1.079,1 other coloured patch(es) ignored
+IMG_3416.HEIC,elderly-control-food-grind-soft-5mm-R4,100,A,0.12271,0.75258,10.0,90.9,0.98494,0.21805,0.998,34474,0.916/1.016/1.082,1 other coloured patch(es) ignored
+IMG_3417.HEIC,elderly-control-food-grind-soft-5mm-R4,100,B,0.13062,0.74094,10.6,86.7,0.98294,0.24329,0.992,34597,0.939/1.009/1.059,1 other coloured patch(es) ignored
+IMG_3418.HEIC,elderly-control-food-grind-soft-5mm-R5,5,A,0.7747,0.827,77.6,117.7,0.39983,0.7747,0.502,38393,0.940/1.014/1.053,1 other coloured patch(es) ignored
+IMG_3419.HEIC,elderly-control-food-grind-soft-5mm-R5,10,A,0.74933,0.8334,73.6,120.0,0.4385,0.74947,0.493,35934,0.938/1.009/1.061,1 other coloured patch(es) ignored
+IMG_3420.HEIC,elderly-control-food-grind-soft-5mm-R5,15,A,0.72382,0.82872,69.8,118.3,0.47608,0.72386,0.497,34120,0.938/1.009/1.060,1 other coloured patch(es) ignored
+IMG_3421.HEIC,elderly-control-food-grind-soft-5mm-R5,20,A,0.67165,0.81181,62.8,112.3,0.54889,0.67393,0.542,34432,0.930/1.011/1.069,1 other coloured patch(es) ignored
+IMG_3422.HEIC,elderly-control-food-grind-soft-5mm-R5,25,A,0.53314,0.76614,46.9,95.8,0.71577,0.57656,0.697,35012,0.939/1.009/1.060,1 other coloured patch(es) ignored
+IMG_3423.HEIC,elderly-control-food-grind-soft-5mm-R5,30,A,0.4465,0.8154,38.2,113.5,0.80064,0.47176,0.649,31528,0.940/1.011/1.056,1 other coloured patch(es) ignored
+IMG_3424.HEIC,elderly-control-food-grind-soft-5mm-R5,35,A,0.49279,0.83082,42.7,119.1,0.75715,0.49389,0.525,32536,0.939/1.009/1.060,1 other coloured patch(es) ignored
+IMG_3425.HEIC,elderly-control-food-grind-soft-5mm-R5,40,A,0.51622,0.82903,45.1,118.4,0.73352,0.51621,0.498,31180,0.947/1.007/1.052,1 other coloured patch(es) ignored
+IMG_3426.HEIC,elderly-control-food-grind-soft-5mm-R5,45,A,0.32125,0.74538,26.7,88.3,0.8968,0.41999,0.861,34084,0.939/1.011/1.057,1 other coloured patch(es) ignored
+IMG_3427.HEIC,elderly-control-food-grind-soft-5mm-R5,50,A,0.34501,0.74873,28.8,89.5,0.88097,0.51585,0.876,29929,0.961/1.021/1.021,1 other coloured patch(es) ignored
+IMG_3428.HEIC,elderly-control-food-grind-soft-5mm-R5,50,B,0.28052,0.77322,23.2,98.4,0.92131,0.35119,0.855,29917,0.966/1.015/1.021,1 other coloured patch(es) ignored
+IMG_3429.HEIC,elderly-control-food-grind-soft-5mm-R5,55,A,0.19553,0.73628,16.0,85.1,0.96177,0.31629,0.974,30018,0.967/1.018/1.018,1 other coloured patch(es) ignored
+IMG_3430.HEIC,elderly-control-food-grind-soft-5mm-R5,60,A,0.25692,0.75395,21.2,91.4,0.93399,0.4893,0.928,29967,0.965/1.016/1.021,1 other coloured patch(es) ignored
+IMG_3431.HEIC,elderly-control-food-grind-soft-5mm-R5,65,A,0.17136,0.73132,14.0,83.3,0.97063,0.30718,0.972,37772,0.931/1.007/1.071,1 other coloured patch(es) ignored
+IMG_3432.HEIC,elderly-control-food-grind-soft-5mm-R5,70,A,0.13978,0.74563,11.4,88.4,0.98046,0.44415,0.987,34003,0.940/1.007/1.059,1 other coloured patch(es) ignored
+IMG_3433.HEIC,elderly-control-food-grind-soft-5mm-R5,75,A,0.14099,0.73744,11.5,85.5,0.98012,0.34564,0.981,31887,0.934/1.005/1.070,1 other coloured patch(es) ignored
+IMG_3434.HEIC,elderly-control-food-grind-soft-5mm-R5,80,A,0.15245,0.75354,12.4,91.3,0.97676,0.32437,0.976,26430,0.947/1.004/1.056,1 other coloured patch(es) ignored
+IMG_3435.HEIC,elderly-control-food-grind-soft-5mm-R5,85,A,0.10837,0.74179,8.8,87.0,0.98826,0.35621,0.988,32141,0.940/1.011/1.056,1 other coloured patch(es) ignored
+IMG_3436.HEIC,elderly-control-food-grind-soft-5mm-R5,90,A,0.11784,0.74389,9.6,87.8,0.98611,0.22083,0.997,29358,0.938/1.009/1.060,1 other coloured patch(es) ignored
+IMG_3437.HEIC,elderly-control-food-grind-soft-5mm-R5,95,A,0.15811,0.75065,12.9,90.2,0.975,0.27635,0.975,29734,0.942/1.004/1.062,1 other coloured patch(es) ignored
+IMG_3438.HEIC,elderly-control-food-grind-soft-5mm-R5,100,A,0.10886,0.74914,8.8,89.7,0.98815,0.23564,0.986,31680,0.931/1.007/1.072,1 other coloured patch(es) ignored
+IMG_3439.HEIC,elderly-control-food-grind-soft-5mm-R5,100,B,0.0656,0.75547,5.3,92.0,0.9957,,1.0,29947,0.949/1.005/1.051,1 other coloured patch(es) ignored
+IMG_3440.HEIC,elderly-crush-stiff-15mm-R4,5,A,0.8722,0.83333,96.9,120.0,0.23926,0.87247,0.507,35793,0.930/1.007/1.073,1 other coloured patch(es) ignored
+IMG_3441.HEIC,elderly-crush-stiff-15mm-R4,10,A,0.86017,0.82965,94.0,118.7,0.2601,0.86045,0.506,37208,0.924/1.009/1.079,1 other coloured patch(es) ignored
+IMG_3442.HEIC,elderly-crush-stiff-15mm-R4,15,A,0.83645,0.80764,88.9,110.7,0.30035,0.8397,0.528,38752,0.916/1.016/1.081,1 other coloured patch(es) ignored
+IMG_3443.HEIC,elderly-crush-stiff-15mm-R4,20,A,0.84785,0.7704,91.3,97.3,0.28115,0.86465,0.563,38519,0.934/1.011/1.064,1 other coloured patch(es) ignored
+IMG_3444.HEIC,elderly-crush-stiff-15mm-R4,25,A,0.777,0.70678,78.0,74.4,0.39628,0.85753,0.652,40226,0.926/1.016/1.068,1 other coloured patch(es) ignored
+IMG_3445.HEIC,elderly-crush-stiff-15mm-R4,30,A,0.81705,0.77259,85.0,98.1,0.33244,0.8346,0.569,40961,0.917/1.016/1.080,1 other coloured patch(es) ignored
+IMG_3446.HEIC,elderly-crush-stiff-15mm-R4,35,A,0.80005,0.74068,81.9,86.6,0.35991,0.84015,0.607,43351,0.920/1.011/1.082,1 other coloured patch(es) ignored
+IMG_3447.HEIC,elderly-crush-stiff-15mm-R4,40,A,0.79583,0.74979,81.2,89.9,0.36665,0.83146,0.604,43366,0.925/1.011/1.076,1 other coloured patch(es) ignored
+IMG_3448.HEIC,elderly-crush-stiff-15mm-R4,45,A,0.77479,0.75097,77.6,90.3,0.39971,0.81376,0.614,41130,0.926/1.007/1.079,1 other coloured patch(es) ignored
+IMG_3449.HEIC,elderly-crush-stiff-15mm-R4,50,A,0.80095,0.76393,82.1,95.0,0.35847,0.82259,0.581,37476,0.915/1.017/1.083,1 other coloured patch(es) ignored
+IMG_3450.HEIC,elderly-crush-stiff-15mm-R4,50,B,0.82402,0.78363,86.4,102.1,0.32099,0.83635,0.556,37798,0.929/1.014/1.066,1 other coloured patch(es) ignored
+IMG_3451.HEIC,elderly-crush-stiff-15mm-R5,5,A,0.8532,0.94324,92.4,159.6,0.27205,0.87946,0.422,36739,0.958/1.020/1.025,1 other coloured patch(es) ignored
+IMG_3452.HEIC,elderly-crush-stiff-15mm-R5,10,A,0.86198,0.9075,94.5,146.7,0.25699,0.87159,0.452,35548,0.965/1.016/1.021,1 other coloured patch(es) ignored
+IMG_3453.HEIC,elderly-crush-stiff-15mm-R5,15,A,0.8708,0.82579,96.6,117.3,0.24171,0.87232,0.517,35754,0.960/1.016/1.027,1 other coloured patch(es) ignored
+IMG_3454.HEIC,elderly-crush-stiff-15mm-R5,20,A,0.86205,0.83521,94.5,120.7,0.25687,0.86267,0.512,39880,0.956/1.012/1.035,1 other coloured patch(es) ignored
+IMG_3455.HEIC,elderly-crush-stiff-15mm-R5,25,A,0.8561,0.82152,93.1,115.7,0.26709,0.858,0.521,36817,0.941/1.013/1.052,1 other coloured patch(es) ignored
+IMG_3456.HEIC,elderly-crush-stiff-15mm-R5,30,A,0.8523,0.85941,92.2,129.4,0.27359,0.85249,0.492,37222,0.960/1.016/1.027,1 other coloured patch(es) ignored
+IMG_3457.HEIC,elderly-crush-stiff-15mm-R5,35,A,0.84437,0.83268,90.5,119.8,0.28703,0.84532,0.515,35270,0.955/1.016/1.033,1 other coloured patch(es) ignored
+IMG_3458.HEIC,elderly-crush-stiff-15mm-R5,40,A,0.84643,0.79046,91.0,104.6,0.28356,0.8573,0.551,35974,0.956/1.012/1.034,1 other coloured patch(es) ignored
+IMG_3459.HEIC,elderly-crush-stiff-15mm-R5,45,A,0.80796,0.75167,83.3,90.6,0.34721,0.84394,0.601,34534,0.951/1.012/1.040,1 other coloured patch(es) ignored
+IMG_3460.HEIC,elderly-crush-stiff-15mm-R5,50,A,0.7922,0.74813,80.5,89.3,0.37241,0.83717,0.616,38092,0.960/1.016/1.027,1 other coloured patch(es) ignored
+IMG_3461.HEIC,elderly-crush-stiff-15mm-R5,50,B,0.84807,0.83689,91.3,121.3,0.28078,0.84841,0.509,38799,0.938/1.005/1.064,1 other coloured patch(es) ignored
+IMG_3462.HEIC,tmd-food-crush-stiff-5mm-R4,5,A,0.90111,0.88199,104.8,137.5,0.188,0.9038,0.477,29006,0.940/1.011/1.056,"1 other coloured patch(es) ignored; scored on a lossless crop (x 0.15-0.75, y 0.15-0.85 of the frame): on the full, wide photo the outline took the light box's blue tab and frame"
+IMG_3463.HEIC,tmd-food-crush-stiff-5mm-R4,10,A,0.89267,0.90088,102.3,144.3,0.20314,0.89915,0.464,30358,0.946/1.013/1.047,"1 other coloured patch(es) ignored; scored on a lossless crop (x 0.15-0.75, y 0.15-0.85 of the frame): on the full, wide photo the outline took the light box's blue tab and frame"
+IMG_3464.HEIC,tmd-food-crush-stiff-5mm-R4,15,A,0.89743,0.88284,103.7,137.8,0.19463,0.89998,0.477,32000,0.944/1.023/1.038,1 other coloured patch(es) ignored
+IMG_3465.HEIC,tmd-food-crush-stiff-5mm-R4,20,A,0.89237,0.83241,102.2,119.7,0.20368,0.89286,0.508,27572,0.940/1.016/1.050,"scored on a lossless crop (x 0.15-0.75, y 0.15-0.85 of the frame): on the full, wide photo the outline took the light box's blue tab and frame"
+IMG_3466.HEIC,tmd-food-crush-stiff-5mm-R4,25,A,0.87854,0.8181,98.5,114.5,0.22816,0.88054,0.518,27887,0.937/1.013/1.058,"1 other coloured patch(es) ignored; scored on a lossless crop (x 0.15-0.75, y 0.15-0.85 of the frame): on the full, wide photo the outline took the light box's blue tab and frame"
+IMG_3467.HEIC,tmd-food-crush-stiff-5mm-R4,30,A,0.87833,0.82085,98.4,115.5,0.22854,0.88001,0.517,30208,0.934/1.014/1.060,"scored on a lossless crop (x 0.15-0.75, y 0.15-0.85 of the frame): on the full, wide photo the outline took the light box's blue tab and frame"
+IMG_3468.HEIC,tmd-food-crush-stiff-5mm-R4,35,A,0.87509,0.82573,97.6,117.3,0.23422,0.87615,0.514,31744,0.931/1.016/1.061,"scored on a lossless crop (x 0.15-0.75, y 0.15-0.85 of the frame): on the full, wide photo the outline took the light box's blue tab and frame"
+IMG_3469.HEIC,tmd-food-crush-stiff-5mm-R4,40,A,0.84798,0.76875,91.3,96.8,0.28093,0.86641,0.565,30847,0.940/1.011/1.056,"scored on a lossless crop (x 0.15-0.75, y 0.15-0.85 of the frame): on the full, wide photo the outline took the light box's blue tab and frame"
+IMG_3470.HEIC,tmd-food-crush-stiff-5mm-R4,45,A,0.83542,0.74156,88.7,87.0,0.30207,0.87004,0.592,35207,0.926/1.016/1.069,"scored on a lossless crop (x 0.15-0.75, y 0.15-0.85 of the frame): on the full, wide photo the outline took the light box's blue tab and frame"
+IMG_3471.HEIC,tmd-food-crush-stiff-5mm-R4,50,A,0.80833,0.72265,83.4,80.2,0.3466,0.8654,0.622,40603,0.936/1.013/1.059,1 other coloured patch(es) ignored
+IMG_3472.HEIC,tmd-food-crush-stiff-5mm-R4,50,B,0.85303,0.77675,92.4,99.6,0.27234,0.86714,0.557,39190,0.931/1.016/1.062,1 other coloured patch(es) ignored
+IMG_3473.HEIC,tmd-control-food-crush-stiff-5mm-R4,55,A,0.80748,0.74438,83.3,88.0,0.34798,0.84763,0.605,32360,0.926/1.025/1.058,1 other coloured patch(es) ignored
+IMG_3474.HEIC,tmd-control-food-crush-stiff-5mm-R4,60,A,0.83057,0.75454,87.7,91.6,0.31016,0.8597,0.586,33802,0.937/1.009/1.061,1 other coloured patch(es) ignored
+IMG_3475.HEIC,tmd-control-food-crush-stiff-5mm-R4,60,B,0.83145,0.78033,87.8,100.9,0.30869,0.84743,0.564,35936,0.928/1.020/1.061,1 other coloured patch(es) ignored
+IMG_3476.HEIC,tmd-food-crush-stiff-5mm-R5,5,A,0.87692,0.9064,98.1,146.3,0.23101,0.8875,0.452,32142,0.923/1.009/1.081,1 other coloured patch(es) ignored
+IMG_3477.HEIC,tmd-food-crush-stiff-5mm-R5,10,A,0.88801,0.88621,101.0,139.0,0.21144,0.89239,0.47,36387,0.929/1.011/1.070,1 other coloured patch(es) ignored
+IMG_3478.HEIC,tmd-food-crush-stiff-5mm-R5,15,A,0.88525,0.844,100.3,123.8,0.21634,0.88526,0.497,39333,0.923/1.009/1.081,1 other coloured patch(es) ignored
+IMG_3479.HEIC,tmd-food-crush-stiff-5mm-R5,20,A,0.88958,0.83407,101.4,120.3,0.20865,0.88978,0.506,33508,0.926/1.013/1.072,1 other coloured patch(es) ignored
+IMG_3480.HEIC,tmd-food-crush-stiff-5mm-R5,25,A,0.8879,0.81632,101.0,113.9,0.21163,0.88958,0.518,36699,0.927/1.013/1.070,"scored on a lossless crop (x 0.15-0.75, y 0.15-0.85 of the frame): on the full, wide photo the outline took the light box's blue tab and frame"
+IMG_3481.HEIC,tmd-food-crush-stiff-5mm-R5,30,A,0.86796,0.80974,95.9,111.5,0.24664,0.86988,0.52,44770,0.910/1.027/1.079,1 other coloured patch(es) ignored
+IMG_3482.HEIC,tmd-food-crush-stiff-5mm-R5,35,A,0.86721,0.82659,95.7,117.6,0.24795,0.86799,0.512,35339,0.928/1.009/1.074,"scored on a lossless crop (x 0.15-0.75, y 0.15-0.85 of the frame): on the full, wide photo the outline took the light box's blue tab and frame"
+IMG_3483.HEIC,tmd-food-crush-stiff-5mm-R5,40,A,0.8555,0.8343,93.0,120.3,0.26812,0.85567,0.505,42680,0.915/1.017/1.082,1 other coloured patch(es) ignored
+IMG_3484.HEIC,tmd-food-crush-stiff-5mm-R5,45,A,0.76531,0.69989,76.1,72.0,0.4143,0.85643,0.663,44758,0.928/1.009/1.074,1 other coloured patch(es) ignored
+IMG_3485.HEIC,tmd-food-crush-stiff-5mm-R5,50,A,0.8486,0.79588,91.4,106.5,0.27987,0.85474,0.537,50027,0.915/1.017/1.083,1 other coloured patch(es) ignored
+IMG_3486.HEIC,tmd-food-crush-stiff-5mm-R5,50,B,0.77389,0.69532,77.4,70.3,0.4011,0.86723,0.662,49433,0.904/1.023/1.091,1 other coloured patch(es) ignored
+IMG_3487.HEIC,tmd-control-food-crush-stiff-5mm-R5,55,A,0.85668,0.82885,93.2,118.4,0.2661,0.85732,0.511,44440,0.923/1.013/1.077,1 other coloured patch(es) ignored
+IMG_3488.HEIC,tmd-control-food-crush-stiff-5mm-R5,60,A,0.78192,0.71736,78.8,78.2,0.38859,0.84525,0.637,48445,0.908/1.021/1.088,1 other coloured patch(es) ignored
+IMG_3489.HEIC,tmd-control-food-crush-stiff-5mm-R5,60,B,0.84252,0.81426,90.1,113.1,0.29016,0.84486,0.523,47948,0.895/1.021/1.107,1 other coloured patch(es) ignored
+IMG_3490.HEIC,tmd-food-crush-soft-5mm-R4,5,A,0.7996,0.78762,81.8,103.5,0.36064,0.80455,0.541,38637,0.944/1.014/1.047,1 other coloured patch(es) ignored
+IMG_3491.HEIC,tmd-food-crush-soft-5mm-R4,10,A,0.78155,0.75189,78.7,90.7,0.38918,0.80317,0.587,34404,0.939/1.014/1.054,1 other coloured patch(es) ignored
+IMG_3492.HEIC,tmd-food-crush-soft-5mm-R4,15,A,0.78474,0.76089,79.3,93.9,0.38418,0.80269,0.58,33725,0.942/1.016/1.049,1 other coloured patch(es) ignored
+IMG_3493.HEIC,tmd-food-crush-soft-5mm-R4,20,A,0.76273,0.76422,75.7,95.1,0.41824,0.78018,0.582,33233,0.948/1.014/1.042,1 other coloured patch(es) ignored
+IMG_3494.HEIC,tmd-food-crush-soft-5mm-R4,25,A,0.72574,0.80493,70.1,109.8,0.4733,0.72961,0.548,34672,0.948/1.014/1.043,1 other coloured patch(es) ignored
+IMG_3495.HEIC,tmd-food-crush-soft-5mm-R4,30,A,0.75519,0.81131,74.5,112.1,0.42969,0.75833,0.535,29644,0.963/1.014/1.025,1 other coloured patch(es) ignored
+IMG_3496.HEIC,tmd-food-crush-soft-5mm-R4,35,A,0.64709,0.78168,59.7,101.4,0.58128,0.66871,0.62,32040,0.956/1.013/1.035,1 other coloured patch(es) ignored
+IMG_3497.HEIC,tmd-food-crush-soft-5mm-R4,40,A,0.66837,0.78568,62.3,102.8,0.55328,0.68508,0.597,29760,0.956/1.012/1.034,1 other coloured patch(es) ignored
+IMG_3498.HEIC,tmd-food-crush-soft-5mm-R4,45,A,0.56099,0.77825,49.8,100.2,0.68529,0.60243,0.682,32804,0.954/1.014/1.036,1 other coloured patch(es) ignored
+IMG_3499.HEIC,tmd-food-crush-soft-5mm-R4,50,A,0.58285,0.85991,52.2,129.6,0.66028,0.58264,0.48,31611,0.954/1.011/1.039,1 other coloured patch(es) ignored
+IMG_3500.HEIC,tmd-food-crush-soft-5mm-R4,50,B,0.43126,0.70317,36.8,73.1,0.81401,0.59872,0.861,30910,0.944/1.005/1.057,1 other coloured patch(es) ignored
+IMG_3501.HEIC,tmd-control-food-crush-soft-5mm-R4,55,A,0.44469,0.80834,38.0,111.0,0.80225,0.45546,0.599,31487,0.957/1.009/1.037,1 other coloured patch(es) ignored
+IMG_3502.HEIC,tmd-control-food-crush-soft-5mm-R4,60,A,0.33427,0.79134,27.9,104.9,0.88826,0.36867,0.719,35728,0.951/1.018/1.035,1 other coloured patch(es) ignored
+IMG_3503.HEIC,tmd-control-food-crush-soft-5mm-R4,60,B,0.40894,0.77797,34.7,100.1,0.83276,0.47855,0.766,35000,0.950/1.016/1.038,1 other coloured patch(es) ignored
+IMG_3504.HEIC,tmd-food-crush-soft-5mm-R5,5,A,0.80105,0.79135,82.1,104.9,0.35831,0.80422,0.532,36615,0.945/1.016/1.044,1 other coloured patch(es) ignored
+IMG_3505.HEIC,tmd-food-crush-soft-5mm-R5,10,A,0.81801,0.79976,85.2,107.9,0.33087,0.82038,0.527,29268,0.956/1.018/1.029,1 other coloured patch(es) ignored
+IMG_3506.HEIC,tmd-food-crush-soft-5mm-R5,15,A,0.7936,0.78667,80.8,103.2,0.3702,0.79883,0.544,32115,0.949/1.011/1.045,1 other coloured patch(es) ignored
+IMG_3507.HEIC,tmd-food-crush-soft-5mm-R5,20,A,0.77644,0.83882,77.9,122.0,0.39714,0.77725,0.482,30856,0.956/1.013/1.035,1 other coloured patch(es) ignored
+IMG_3508.HEIC,tmd-food-crush-soft-5mm-R5,25,A,0.6265,0.72028,57.2,79.3,0.6075,0.71126,0.706,32342,0.955/1.011/1.038,1 other coloured patch(es) ignored
+IMG_3509.HEIC,tmd-food-crush-soft-5mm-R5,30,A,0.63997,0.75354,58.8,91.3,0.59044,0.67919,0.65,30171,0.941/1.011/1.055,1 other coloured patch(es) ignored
+IMG_3510.HEIC,tmd-food-crush-soft-5mm-R5,35,A,0.43976,0.70864,37.6,75.1,0.80661,0.60228,0.832,32289,0.956/1.013/1.035,1 other coloured patch(es) ignored
+IMG_3511.HEIC,tmd-food-crush-soft-5mm-R5,40,A,0.4667,0.71352,40.2,76.9,0.78219,0.63815,0.831,27731,0.955/1.013/1.035,1 other coloured patch(es) ignored
+IMG_3512.HEIC,tmd-food-crush-soft-5mm-R5,45,A,0.41812,0.78273,35.5,101.8,0.82517,0.43665,0.666,31440,0.962/1.014/1.026,1 other coloured patch(es) ignored
+IMG_3513.HEIC,tmd-food-crush-soft-5mm-R5,50,A,0.3527,0.77093,29.5,97.5,0.8756,0.40556,0.773,29505,0.964/1.016/1.022,1 other coloured patch(es) ignored
+IMG_3514.HEIC,tmd-food-crush-soft-5mm-R5,50,B,0.18446,0.71768,15.1,78.4,0.96597,0.35275,0.98,29263,0.956/1.012/1.034,1 other coloured patch(es) ignored
+IMG_3515.HEIC,tmd-control-food-crush-soft-5mm-R5,55,A,0.20324,0.73649,16.6,85.1,0.95869,0.31066,0.981,30475,0.964/1.016/1.022,1 other coloured patch(es) ignored
+IMG_3516.HEIC,tmd-control-food-crush-soft-5mm-R5,60,A,0.23011,0.75809,18.9,92.9,0.94705,0.36454,0.926,30669,0.961/1.018/1.023,1 other coloured patch(es) ignored
+IMG_3517.HEIC,tmd-control-food-crush-soft-5mm-R5,60,B,0.173,0.73254,14.1,83.7,0.97007,0.32715,0.991,31412,0.959/1.016/1.027,1 other coloured patch(es) ignored
+IMG_3518.HEIC,healthy-crush-stiff-5mm-R1,5,A,0.85094,0.78535,91.9,102.7,0.2759,0.86249,0.551,31850,0.955/1.016/1.033,1 other coloured patch(es) ignored
+IMG_3519.HEIC,healthy-crush-stiff-5mm-R1,10,A,0.84401,0.77478,90.4,98.9,0.28765,0.86059,0.563,32465,0.946/1.016/1.044,1 other coloured patch(es) ignored
+IMG_3520.HEIC,healthy-crush-stiff-5mm-R1,15,A,0.84369,0.8,90.4,108.0,0.28819,0.84975,0.537,30590,0.938/1.011/1.058,1 other coloured patch(es) ignored
+IMG_3521.HEIC,healthy-crush-stiff-5mm-R1,20,A,0.80936,0.91546,83.6,149.6,0.34494,0.82965,0.418,33931,0.934/1.011/1.064,2 other coloured patch(es) ignored
+IMG_3522.HEIC,healthy-crush-stiff-5mm-R1,25,A,0.80173,0.90201,82.2,144.7,0.35723,0.814,0.434,30564,0.938/1.011/1.058,1 other coloured patch(es) ignored
+IMG_3523.HEIC,healthy-crush-stiff-5mm-R1,30,A,0.79251,0.88286,80.6,137.8,0.37193,0.79832,0.452,29538,0.944/1.014/1.048,1 other coloured patch(es) ignored
+IMG_3524.HEIC,healthy-crush-stiff-5mm-R1,35,A,0.77005,0.82295,76.8,116.3,0.40702,0.77175,0.521,31551,0.946/1.013/1.046,1 other coloured patch(es) ignored
+IMG_3525.HEIC,healthy-crush-stiff-5mm-R1,40,A,0.59109,0.6891,53.1,68.1,0.65062,0.77915,0.784,32076,0.946/1.013/1.046,1 other coloured patch(es) ignored
+IMG_3526.HEIC,healthy-crush-stiff-5mm-R1,45,A,0.71252,0.81877,68.2,114.8,0.49232,0.71442,0.524,25317,0.950/1.016/1.038,"scored on a lossless crop (x 0.2-0.8, y 0.2-0.8 of the frame): on the full, wide photo the outline took the light box's blue tab and frame"
+IMG_3527.HEIC,healthy-crush-stiff-5mm-R1,50,A,0.6261,0.90743,57.2,146.7,0.608,0.66396,0.34,33248,0.947/1.018/1.040,"scored on a lossless crop (x 0.2-0.8, y 0.2-0.8 of the frame): on the full, wide photo the outline took the light box's blue tab and frame"
+IMG_3528.HEIC,healthy-crush-stiff-5mm-R1,50,B,0.7139,0.76226,68.4,94.4,0.49034,0.76296,0.64,33365,0.950/1.016/1.038,1 other coloured patch(es) ignored
+IMG_3529.HEIC,healthy-crush-stiff-5mm-R2,5,A,0.85758,0.85043,93.4,126.2,0.26455,0.85759,0.498,36958,0.947/1.012/1.046,1 other coloured patch(es) ignored
+IMG_3530.HEIC,healthy-crush-stiff-5mm-R2,10,A,0.85197,0.88249,92.2,137.7,0.27415,0.85576,0.469,32015,0.925/1.011/1.076,1 other coloured patch(es) ignored
+IMG_3531.HEIC,healthy-crush-stiff-5mm-R2,15,A,0.8488,0.80387,91.5,109.4,0.27953,0.85535,0.539,35167,0.944/1.014/1.047,1 other coloured patch(es) ignored
+IMG_3532.HEIC,healthy-crush-stiff-5mm-R2,20,A,0.84263,0.83625,90.2,121.1,0.28997,0.84343,0.513,36419,0.950/1.016/1.038,1 other coloured patch(es) ignored
+IMG_3533.HEIC,healthy-crush-stiff-5mm-R2,25,A,0.82269,0.76713,86.1,96.2,0.32319,0.84754,0.582,38259,0.933/1.018/1.058,1 other coloured patch(es) ignored
+IMG_3534.HEIC,healthy-crush-stiff-5mm-R2,30,A,0.74546,0.96177,73.0,166.2,0.4443,0.80769,0.347,38492,0.934/1.014/1.060,1 other coloured patch(es) ignored
+IMG_3535.HEIC,healthy-crush-stiff-5mm-R2,35,A,0.6344,0.71385,58.1,77.0,0.59754,0.76416,0.737,37848,0.949/1.020/1.036,1 other coloured patch(es) ignored
+IMG_3536.HEIC,healthy-crush-stiff-5mm-R2,40,A,0.64929,0.72646,60.0,81.5,0.57842,0.74701,0.707,35681,0.950/1.016/1.038,1 other coloured patch(es) ignored
+IMG_3537.HEIC,healthy-crush-stiff-5mm-R2,45,A,0.62892,0.74689,57.5,88.9,0.60446,0.69686,0.689,30661,0.944/1.011/1.051,"scored on a lossless crop (x 0.2-0.8, y 0.2-0.8 of the frame): on the full, wide photo the outline took the light box's blue tab and frame"
+IMG_3538.HEIC,healthy-crush-stiff-5mm-R2,50,A,0.66126,0.81477,61.4,113.3,0.56273,0.66436,0.537,31695,0.943/1.018/1.046,"scored on a lossless crop (x 0.2-0.8, y 0.2-0.8 of the frame): on the full, wide photo the outline took the light box's blue tab and frame"
+IMG_3539.HEIC,healthy-crush-stiff-5mm-R2,50,B,0.52408,0.71907,45.9,78.9,0.72534,0.65119,0.777,30947,0.948/1.018/1.039,"scored on a lossless crop (x 0.2-0.8, y 0.2-0.8 of the frame): on the full, wide photo the outline took the light box's blue tab and frame"
+IMG_3540.HEIC,healthy-crush-stiff-5mm-R3,5,A,0.86005,0.79467,94.0,106.1,0.26032,0.86769,0.541,36535,0.944/1.011/1.051,1 other coloured patch(es) ignored
+IMG_3541.HEIC,healthy-crush-stiff-5mm-R3,10,A,0.86187,0.81263,94.4,112.5,0.25718,0.86508,0.526,35507,0.940/1.013/1.054,1 other coloured patch(es) ignored
+IMG_3542.HEIC,healthy-crush-stiff-5mm-R3,15,A,0.85018,0.80353,91.8,109.3,0.2772,0.8553,0.534,36493,0.943/1.014/1.048,1 other coloured patch(es) ignored
+IMG_3543.HEIC,healthy-crush-stiff-5mm-R3,20,A,0.76845,0.72024,76.6,79.3,0.40949,0.84231,0.651,35858,0.951/1.013/1.041,1 other coloured patch(es) ignored
+IMG_3544.HEIC,healthy-crush-stiff-5mm-R3,25,A,0.7194,0.98937,69.2,176.2,0.48247,0.82947,0.302,35918,0.944/1.014/1.048,1 other coloured patch(es) ignored
+IMG_3545.HEIC,healthy-crush-stiff-5mm-R3,30,A,0.39851,0.66255,33.7,58.5,0.84119,0.78412,0.911,39767,0.944/1.019/1.042,1 other coloured patch(es) ignored
+IMG_3546.HEIC,healthy-crush-stiff-5mm-R3,35,A,0.34967,0.6695,29.3,61.0,0.87773,0.71305,0.935,36362,0.944/1.014/1.048,1 other coloured patch(es) ignored
+IMG_3547.HEIC,healthy-crush-stiff-5mm-R3,40,A,0.78002,0.91605,78.5,149.8,0.39157,0.80565,0.4,37590,0.923/1.013/1.077,1 other coloured patch(es) ignored
+IMG_3548.HEIC,healthy-crush-stiff-5mm-R3,45,A,0.60353,0.70084,54.5,72.3,0.63575,0.77731,0.777,36011,0.955/1.019/1.030,1 other coloured patch(es) ignored
+IMG_3549.HEIC,healthy-crush-stiff-5mm-R3,50,A,0.53742,0.75655,47.3,92.4,0.71118,0.56623,0.659,32830,0.953/1.014/1.037,"scored on a lossless crop (x 0.2-0.8, y 0.2-0.8 of the frame): on the full, wide photo the outline took the light box's blue tab and frame"
+IMG_3550.HEIC,healthy-crush-stiff-5mm-R3,50,B,0.68361,0.7533,64.3,91.2,0.53267,0.73077,0.647,33095,0.948/1.020/1.036,1 other coloured patch(es) ignored
+IMG_3551.HEIC,healthy-crush-stiff-5mm-R4,5,A,0.87563,0.88077,97.8,137.1,0.23327,0.87854,0.474,35109,0.946/1.021/1.038,1 other coloured patch(es) ignored
+IMG_3552.HEIC,healthy-crush-stiff-5mm-R4,10,A,0.86465,0.83048,95.1,119.0,0.25238,0.86554,0.513,33722,0.948/1.014/1.043,1 other coloured patch(es) ignored
+IMG_3553.HEIC,healthy-crush-stiff-5mm-R4,15,A,0.83825,0.81747,89.2,114.3,0.29733,0.84203,0.529,34212,0.964/1.016/1.022,1 other coloured patch(es) ignored
+IMG_3554.HEIC,healthy-crush-stiff-5mm-R4,20,A,0.82938,0.89297,87.4,141.5,0.31213,0.83692,0.451,37005,0.950/1.013/1.041,1 other coloured patch(es) ignored
+IMG_3555.HEIC,healthy-crush-stiff-5mm-R4,25,A,0.83996,0.88266,89.6,137.8,0.29446,0.84385,0.465,28727,0.955/1.013/1.036,1 other coloured patch(es) ignored
+IMG_3556.HEIC,healthy-crush-stiff-5mm-R4,30,A,0.79474,0.79386,81.0,105.8,0.36838,0.808,0.563,29554,0.949/1.024/1.031,1 other coloured patch(es) ignored
+IMG_3557.HEIC,healthy-crush-stiff-5mm-R4,35,A,0.7218,0.74153,69.5,87.0,0.479,0.79238,0.659,29055,0.962/1.014/1.026,1 other coloured patch(es) ignored
+IMG_3558.HEIC,healthy-crush-stiff-5mm-R4,40,A,0.74528,0.78065,73.0,101.0,0.44456,0.76719,0.588,34377,0.959/1.016/1.027,1 other coloured patch(es) ignored
+IMG_3559.HEIC,healthy-crush-stiff-5mm-R4,45,A,0.74366,0.8074,72.7,110.7,0.44697,0.751,0.55,33038,0.952/1.018/1.034,1 other coloured patch(es) ignored
+IMG_3560.HEIC,healthy-crush-stiff-5mm-R4,50,A,0.75573,0.89631,74.6,142.7,0.42887,0.76611,0.43,35378,0.959/1.016/1.027,1 other coloured patch(es) ignored
+IMG_3561.HEIC,healthy-crush-stiff-5mm-R4,50,B,0.72608,0.82916,70.1,118.5,0.4728,0.72752,0.52,35432,0.959/1.016/1.028,1 other coloured patch(es) ignored
+IMG_3562.HEIC,healthy-crush-stiff-5mm-R5,5,A,0.8934,0.85416,102.5,127.5,0.20184,0.89351,0.494,37156,0.946/1.021/1.038,1 other coloured patch(es) ignored
+IMG_3563.HEIC,healthy-crush-stiff-5mm-R5,10,A,0.87823,0.87926,98.4,136.5,0.22872,0.88019,0.477,32324,0.959/1.016/1.028,1 other coloured patch(es) ignored
+IMG_3564.HEIC,healthy-crush-stiff-5mm-R5,15,A,0.80661,0.73449,83.1,84.4,0.34938,0.86021,0.619,35126,0.959/1.016/1.028,1 other coloured patch(es) ignored
+IMG_3565.HEIC,healthy-crush-stiff-5mm-R5,20,A,0.72329,0.69694,69.7,70.9,0.47686,0.84994,0.7,33487,0.960/1.018/1.024,1 other coloured patch(es) ignored
+IMG_3566.HEIC,healthy-crush-stiff-5mm-R5,25,A,0.79218,0.76676,80.5,96.0,0.37245,0.82619,0.603,30752,0.960/1.019/1.024,1 other coloured patch(es) ignored
+IMG_3567.HEIC,healthy-crush-stiff-5mm-R5,30,A,0.84486,0.85962,90.6,129.5,0.28621,0.84508,0.488,34987,0.947/1.018/1.040,1 other coloured patch(es) ignored
+IMG_3568.HEIC,healthy-crush-stiff-5mm-R5,35,A,0.80091,0.77224,82.1,98.0,0.35855,0.82688,0.585,34167,0.956/1.018/1.029,1 other coloured patch(es) ignored
+IMG_3569.HEIC,healthy-crush-stiff-5mm-R5,40,A,0.80859,0.83803,83.5,121.7,0.34619,0.80951,0.514,35286,0.963/1.017/1.022,1 other coloured patch(es) ignored
+IMG_3570.HEIC,healthy-crush-stiff-5mm-R5,45,A,0.71267,0.8675,68.2,132.3,0.4921,0.71801,0.435,36946,0.967/1.020/1.014,1 other coloured patch(es) ignored
+IMG_3571.HEIC,healthy-crush-stiff-5mm-R5,50,A,0.71851,0.8407,69.1,122.7,0.48375,0.71828,0.475,36724,0.966/1.018/1.018,1 other coloured patch(es) ignored
+IMG_3572.HEIC,healthy-crush-stiff-5mm-R5,50,B,0.5376,0.92035,47.3,151.3,0.71099,0.61589,0.26,36752,0.956/1.013/1.035,"scored on a lossless crop (x 0.2-0.8, y 0.2-0.8 of the frame): on the full, wide photo the outline took the light box's blue tab and frame"
+IMG_3573.HEIC,healthy-crush-stiff-15mm-R1,5,A,0.86741,0.83253,95.7,119.7,0.24761,0.86809,0.511,50174,0.950/1.016/1.038,1 other coloured patch(es) ignored
+IMG_3574.HEIC,healthy-crush-stiff-15mm-R1,10,A,0.86438,0.83104,95.0,119.2,0.25284,0.86495,0.511,51215,0.933/1.018/1.057,1 other coloured patch(es) ignored
+IMG_3575.HEIC,healthy-crush-stiff-15mm-R1,15,A,0.82805,0.76745,87.2,96.3,0.31433,0.84954,0.574,55152,0.938/1.014/1.054,1 other coloured patch(es) ignored
+IMG_3576.HEIC,healthy-crush-stiff-15mm-R1,20,A,0.84409,0.88327,90.5,138.0,0.28752,0.84912,0.462,57905,0.927/1.013/1.071,1 other coloured patch(es) ignored
+IMG_3577.HEIC,healthy-crush-stiff-15mm-R1,25,A,0.75155,0.7322,73.9,83.6,0.43517,0.81823,0.648,52765,0.944/1.011/1.051,1 other coloured patch(es) ignored
+IMG_3578.HEIC,healthy-crush-stiff-15mm-R1,30,A,0.65301,0.6951,60.4,70.2,0.57358,0.78894,0.731,36289,0.944/1.011/1.051,1 other coloured patch(es) ignored
+IMG_3579.HEIC,healthy-crush-stiff-15mm-R1,35,A,0.71047,0.75258,67.9,90.9,0.49523,0.7625,0.644,55950,0.954/1.016/1.033,1 other coloured patch(es) ignored
+IMG_3580.HEIC,healthy-crush-stiff-15mm-R1,40,A,0.67527,0.71178,63.2,76.2,0.54401,0.78538,0.709,51654,0.937/1.013/1.058,1 other coloured patch(es) ignored
+IMG_3581.HEIC,healthy-crush-stiff-15mm-R1,45,A,0.66426,0.80034,61.8,108.1,0.55876,0.67955,0.586,56667,0.951/1.018/1.035,1 other coloured patch(es) ignored
+IMG_3582.HEIC,healthy-crush-stiff-15mm-R1,50,A,0.67543,0.82885,63.2,118.4,0.5438,0.67544,0.5,58393,0.953/1.014/1.036,1 other coloured patch(es) ignored
+IMG_3583.HEIC,healthy-crush-stiff-15mm-R1,50,B,0.70596,0.77464,67.3,98.9,0.50162,0.73553,0.61,56924,0.959/1.019/1.025,1 other coloured patch(es) ignored
+IMG_3584.HEIC,healthy-crush-stiff-15mm-R2,5,A,0.85949,0.81607,93.9,113.8,0.26127,0.86175,0.52,50780,0.942/1.028/1.036,1 other coloured patch(es) ignored
+IMG_3585.HEIC,healthy-crush-stiff-15mm-R2,10,A,0.83448,0.83077,88.5,119.1,0.30364,0.83522,0.511,55906,0.925/1.026/1.059,1 other coloured patch(es) ignored
+IMG_3586.HEIC,healthy-crush-stiff-15mm-R2,15,A,0.82579,0.7447,86.7,88.1,0.31807,0.85962,0.592,61617,0.949/1.011/1.045,1 other coloured patch(es) ignored
+IMG_3587.HEIC,healthy-crush-stiff-15mm-R2,20,A,0.82385,0.76957,86.3,97.0,0.32127,0.84534,0.575,61041,0.950/1.019/1.036,1 other coloured patch(es) ignored
+IMG_3588.HEIC,healthy-crush-stiff-15mm-R2,25,A,0.85774,0.83226,93.5,119.6,0.26429,0.85836,0.509,59936,0.954/1.011/1.039,1 other coloured patch(es) ignored
+IMG_3589.HEIC,healthy-crush-stiff-15mm-R2,30,A,0.80575,0.73607,82.9,85.0,0.35077,0.85077,0.61,57844,0.945/1.013/1.048,1 other coloured patch(es) ignored
+IMG_3590.HEIC,healthy-crush-stiff-15mm-R2,35,A,0.79958,0.75692,81.8,92.5,0.36067,0.83149,0.596,66860,0.943/1.011/1.052,"scored on a lossless crop (x 0.2-0.8, y 0.2-0.8 of the frame): on the full, wide photo the outline took the light box's blue tab and frame"
+IMG_3591.HEIC,healthy-crush-stiff-15mm-R2,40,A,0.75721,0.7262,74.8,81.4,0.42663,0.8261,0.649,63862,0.949/1.016/1.039,1 other coloured patch(es) ignored
+IMG_3592.HEIC,healthy-crush-stiff-15mm-R2,45,A,0.69656,0.75222,66.0,90.8,0.51481,0.75481,0.655,56773,0.957/1.015/1.032,"1 other coloured patch(es) ignored; scored on a lossless crop (x 0.2-0.8, y 0.2-0.8 of the frame): on the full, wide photo the outline took the light box's blue tab and frame"
+IMG_3593.HEIC,healthy-crush-stiff-15mm-R2,50,A,0.43474,0.69831,37.1,71.4,0.81101,0.63413,0.86,55015,0.956/1.015/1.032,"scored on a lossless crop (x 0.2-0.8, y 0.2-0.8 of the frame): on the full, wide photo the outline took the light box's blue tab and frame"
+IMG_3594.HEIC,healthy-crush-stiff-15mm-R2,50,B,0.69343,0.96506,65.6,167.4,0.51916,0.77986,0.307,52716,0.931/1.031/1.047,1 other coloured patch(es) ignored
+IMG_3595.HEIC,healthy-crush-stiff-15mm-R3,5,A,0.85706,0.82445,93.3,116.8,0.26545,0.85835,0.514,50962,0.948/1.009/1.049,1 other coloured patch(es) ignored
+IMG_3596.HEIC,healthy-crush-stiff-15mm-R3,10,A,0.84921,0.77253,91.6,98.1,0.27884,0.8662,0.562,56009,0.949/1.014/1.042,1 other coloured patch(es) ignored
+IMG_3597.HEIC,healthy-crush-stiff-15mm-R3,15,A,0.82009,0.89733,85.6,143.0,0.32745,0.82961,0.445,63827,0.931/1.016/1.061,1 other coloured patch(es) ignored
+IMG_3598.HEIC,healthy-crush-stiff-15mm-R3,20,A,0.85592,0.84369,93.1,123.7,0.2674,0.85591,0.5,50745,0.942/1.012/1.052,1 other coloured patch(es) ignored
+IMG_3599.HEIC,healthy-crush-stiff-15mm-R3,25,A,0.81768,0.883,85.2,137.9,0.3314,0.82207,0.459,59735,0.944/1.011/1.051,1 other coloured patch(es) ignored
+IMG_3600.HEIC,healthy-crush-stiff-15mm-R3,30,A,0.78647,0.90432,79.5,145.6,0.38147,0.79914,0.428,59746,0.950/1.011/1.044,1 other coloured patch(es) ignored
+IMG_3601.HEIC,healthy-crush-stiff-15mm-R3,35,A,0.74658,0.80735,73.2,110.6,0.44263,0.75476,0.551,62091,0.955/1.011/1.038,1 other coloured patch(es) ignored
+IMG_3602.HEIC,healthy-crush-stiff-15mm-R3,40,A,0.71233,0.84007,68.2,122.4,0.49259,0.71209,0.495,56918,0.956/1.012/1.034,"scored on a lossless crop (x 0.2-0.8, y 0.2-0.8 of the frame): on the full, wide photo the outline took the light box's blue tab and frame"
+IMG_3603.HEIC,healthy-crush-stiff-15mm-R3,45,A,0.69354,0.82447,65.6,116.8,0.519,0.69636,0.528,63494,0.959/1.016/1.027,"scored on a lossless crop (x 0.2-0.8, y 0.2-0.8 of the frame): on the full, wide photo the outline took the light box's blue tab and frame"
+IMG_3604.HEIC,healthy-crush-stiff-15mm-R3,50,A,0.6848,0.82218,64.5,116.0,0.53105,0.68802,0.533,60911,0.961/1.013/1.029,"scored on a lossless crop (x 0.2-0.8, y 0.2-0.8 of the frame): on the full, wide photo the outline took the light box's blue tab and frame"
+IMG_3605.HEIC,healthy-crush-stiff-15mm-R3,50,B,0.75883,0.89184,75.0,141.1,0.42418,0.76878,0.431,61038,0.949/1.011/1.044,1 other coloured patch(es) ignored
+IMG_3606.HEIC,healthy-crush-stiff-15mm-R4,5,A,0.85652,0.85374,93.2,127.3,0.26637,0.85658,0.494,48454,0.953/1.014/1.037,1 other coloured patch(es) ignored
+IMG_3607.HEIC,healthy-crush-stiff-15mm-R4,10,A,0.80354,0.96229,82.5,166.4,0.35433,0.85305,0.378,54719,0.957/1.015/1.032,1 other coloured patch(es) ignored
+IMG_3608.HEIC,healthy-crush-stiff-15mm-R4,15,A,0.78765,0.75859,79.7,93.1,0.37961,0.82657,0.608,63424,0.962/1.020/1.020,1 other coloured patch(es) ignored
+IMG_3609.HEIC,healthy-crush-stiff-15mm-R4,20,A,0.77251,0.78541,77.2,102.7,0.40323,0.79016,0.574,53784,0.961/1.013/1.029,1 other coloured patch(es) ignored
+IMG_3610.HEIC,healthy-crush-stiff-15mm-R4,25,A,0.81268,0.88652,84.2,139.1,0.33955,0.81834,0.453,64575,0.954/1.016/1.033,1 other coloured patch(es) ignored
+IMG_3611.HEIC,healthy-crush-stiff-15mm-R4,30,A,0.79987,0.80254,81.9,108.9,0.36021,0.80857,0.548,63461,0.954/1.016/1.033,1 other coloured patch(es) ignored
+IMG_3612.HEIC,healthy-crush-stiff-15mm-R4,35,A,0.74819,0.80415,73.4,109.5,0.44021,0.75809,0.557,58029,0.964/1.016/1.022,1 other coloured patch(es) ignored
+IMG_3613.HEIC,healthy-crush-stiff-15mm-R4,40,A,0.71368,0.89268,68.4,141.4,0.49066,0.72467,0.413,61200,0.959/1.016/1.027,1 other coloured patch(es) ignored
+IMG_3614.HEIC,healthy-crush-stiff-15mm-R4,45,A,0.68294,0.78508,64.2,102.6,0.53359,0.70663,0.604,52703,0.965/1.018/1.018,1 other coloured patch(es) ignored
+IMG_3615.HEIC,healthy-crush-stiff-15mm-R4,50,A,0.69064,0.79378,65.2,105.8,0.52302,0.71042,0.592,57481,0.966/1.018/1.018,1 other coloured patch(es) ignored
+IMG_3616.HEIC,healthy-crush-stiff-15mm-R4,50,B,0.67245,0.90678,62.9,146.4,0.54782,0.69344,0.38,57326,0.962/1.014/1.026,1 other coloured patch(es) ignored
+IMG_3617.HEIC,healthy-crush-stiff-15mm-R5,5,A,0.85147,0.88276,92.1,137.8,0.27499,0.85503,0.468,51254,0.957/1.009/1.037,1 other coloured patch(es) ignored
+IMG_3618.HEIC,healthy-crush-stiff-15mm-R5,10,A,0.84939,0.86845,91.6,132.6,0.27854,0.85081,0.476,53865,0.961/1.012/1.029,1 other coloured patch(es) ignored
+IMG_3619.HEIC,healthy-crush-stiff-15mm-R5,15,A,0.83171,0.87329,87.9,134.4,0.30825,0.8341,0.471,61835,0.956/1.013/1.035,1 other coloured patch(es) ignored
+IMG_3620.HEIC,healthy-crush-stiff-15mm-R5,20,A,0.85605,0.8947,93.1,142.1,0.26718,0.86227,0.46,64050,0.959/1.016/1.027,1 other coloured patch(es) ignored
+IMG_3621.HEIC,healthy-crush-stiff-15mm-R5,25,A,0.81446,0.92306,84.5,152.3,0.33665,0.83399,0.422,63144,0.954/1.011/1.039,1 other coloured patch(es) ignored
+IMG_3622.HEIC,healthy-crush-stiff-15mm-R5,30,A,0.81146,0.85181,84.0,126.7,0.34153,0.8114,0.494,64134,0.959/1.016/1.027,1 other coloured patch(es) ignored
+IMG_3623.HEIC,healthy-crush-stiff-15mm-R5,35,A,0.79488,0.89846,81.0,143.4,0.36817,0.80398,0.438,60594,0.959/1.016/1.028,1 other coloured patch(es) ignored
+IMG_3624.HEIC,healthy-crush-stiff-15mm-R5,40,A,0.78882,0.90547,79.9,146.0,0.37777,0.80064,0.431,59344,0.958/1.014/1.031,1 other coloured patch(es) ignored
+IMG_3625.HEIC,healthy-crush-stiff-15mm-R5,45,A,0.76523,0.92308,76.0,152.3,0.41443,0.79069,0.396,55873,0.962/1.015/1.026,1 other coloured patch(es) ignored
+IMG_3626.HEIC,healthy-crush-stiff-15mm-R5,50,A,0.73888,0.7979,72.0,107.2,0.45406,0.75254,0.569,63433,0.964/1.016/1.022,1 other coloured patch(es) ignored
+IMG_3627.HEIC,healthy-crush-stiff-15mm-R5,50,B,0.77237,0.85852,77.2,129.1,0.40344,0.77237,0.481,61508,0.965/1.016/1.021,1 other coloured patch(es) ignored
+IMG_3630.HEIC,healthy-grind-soft-15mm-R1,10,A,0.76798,0.8191,76.5,114.9,0.41021,0.76836,0.514,63447,0.961/1.018/1.023,1 other coloured patch(es) ignored
+IMG_3631.HEIC,healthy-grind-soft-15mm-R1,15,A,0.60246,0.75066,54.4,90.2,0.63704,0.65342,0.688,82537,0.963/1.014/1.025,1 other coloured patch(es) ignored
+IMG_3632.HEIC,healthy-grind-soft-15mm-R1,20,A,0.73401,0.81918,71.3,114.9,0.46123,0.73411,0.51,69282,0.960/1.016/1.027,1 other coloured patch(es) ignored
+IMG_3633.HEIC,healthy-grind-soft-15mm-R1,25,A,0.58473,0.74409,52.4,87.9,0.6581,0.65477,0.713,89169,0.960/1.016/1.027,1 other coloured patch(es) ignored
+IMG_3634.HEIC,healthy-grind-soft-15mm-R1,30,A,0.5215,0.7306,45.7,83.0,0.72804,0.6314,0.776,77995,0.960/1.016/1.027,1 other coloured patch(es) ignored
+IMG_3635.HEIC,healthy-grind-soft-15mm-R1,35,A,0.41227,0.8117,35.0,112.2,0.83003,0.42305,0.623,67593,0.964/1.016/1.022,1 other coloured patch(es) ignored
+IMG_3636.HEIC,healthy-grind-soft-15mm-R1,40,A,0.43137,0.7486,36.8,89.5,0.81392,0.50606,0.774,85630,0.973/1.019/1.009,1 other coloured patch(es) ignored
+IMG_3637.HEIC,healthy-grind-soft-15mm-R1,45,A,0.39446,0.7888,33.3,104.0,0.8444,0.46032,0.755,85299,0.968/1.014/1.020,1 other coloured patch(es) ignored
+IMG_3638.HEIC,healthy-grind-soft-15mm-R1,50,A,0.265,0.76164,21.9,94.2,0.92978,0.36383,0.875,85713,0.970/1.016/1.016,1 other coloured patch(es) ignored
+IMG_3639.HEIC,healthy-grind-soft-15mm-R1,50,B,0.36511,0.76616,30.6,95.8,0.86669,0.49346,0.836,86194,0.965/1.016/1.021,1 other coloured patch(es) ignored
+IMG_3640.HEIC,healthy-grind-soft-15mm-R2,5,A,0.74446,0.74219,72.8,87.2,0.44578,0.77661,0.611,77642,0.942/1.010/1.054,1 other coloured patch(es) ignored
+IMG_3641.HEIC,healthy-grind-soft-15mm-R2,10,A,0.75829,0.85038,75.0,126.1,0.425,0.7613,0.47,77462,0.934/1.012/1.062,1 other coloured patch(es) ignored
+IMG_3642.HEIC,healthy-grind-soft-15mm-R2,15,A,0.689,0.8147,65.0,113.3,0.52528,0.6913,0.543,84337,0.934/1.012/1.063,1 other coloured patch(es) ignored
+IMG_3643.HEIC,healthy-grind-soft-15mm-R2,20,A,0.56299,0.75701,50.0,92.5,0.68304,0.61666,0.706,79202,0.938/1.012/1.057,1 other coloured patch(es) ignored
+IMG_3644.HEIC,healthy-grind-soft-15mm-R2,25,A,0.53824,0.77308,47.4,98.3,0.7103,0.59118,0.706,83696,0.944/1.014/1.047,1 other coloured patch(es) ignored
+IMG_3645.HEIC,healthy-grind-soft-15mm-R2,30,A,0.34121,0.74648,28.5,88.7,0.88358,0.42604,0.843,86352,0.955/1.010/1.038,1 other coloured patch(es) ignored
+IMG_3646.HEIC,healthy-grind-soft-15mm-R2,35,A,0.26723,0.71843,22.1,78.6,0.92859,0.43227,0.942,84256,0.947/1.007/1.051,1 other coloured patch(es) ignored
+IMG_3647.HEIC,healthy-grind-soft-15mm-R2,40,A,0.25457,0.74709,21.0,89.0,0.93519,0.39291,0.914,70740,0.952/1.012/1.040,1 other coloured patch(es) ignored
+IMG_3648.HEIC,healthy-grind-soft-15mm-R2,45,A,0.22526,0.73546,18.5,84.8,0.94926,0.36398,0.935,85925,0.960/1.011/1.032,1 other coloured patch(es) ignored
+IMG_3649.HEIC,healthy-grind-soft-15mm-R2,50,A,0.33205,0.77362,27.7,98.5,0.88974,0.38889,0.794,88026,0.962/1.012/1.029,1 other coloured patch(es) ignored
+IMG_3650.HEIC,healthy-grind-soft-15mm-R2,50,B,0.31875,0.79338,26.5,105.6,0.8984,0.36578,0.762,87022,0.962/1.018/1.023,1 other coloured patch(es) ignored
+IMG_3651.HEIC,healthy-grind-soft-15mm-R3,5,A,0.75527,0.77262,74.5,98.1,0.42957,0.76755,0.571,81161,0.953/1.009/1.043,1 other coloured patch(es) ignored
+IMG_3652.HEIC,healthy-grind-soft-15mm-R3,10,A,0.65022,0.78271,60.1,101.8,0.57722,0.66645,0.616,82335,0.959/1.011/1.033,1 other coloured patch(es) ignored
+IMG_3653.HEIC,healthy-grind-soft-15mm-R3,15,A,0.6831,0.81887,64.2,114.8,0.53338,0.68395,0.524,68929,0.964/1.016/1.022,1 other coloured patch(es) ignored
+IMG_3654.HEIC,healthy-grind-soft-15mm-R3,20,A,0.48589,0.76334,42.0,94.8,0.76392,0.51538,0.696,84518,0.955/1.011/1.038,1 other coloured patch(es) ignored
+IMG_3655.HEIC,healthy-grind-soft-15mm-R3,25,A,0.52173,0.79321,45.7,105.6,0.7278,0.53794,0.628,87976,0.959/1.011/1.033,1 other coloured patch(es) ignored
+IMG_3656.HEIC,healthy-grind-soft-15mm-R3,30,A,0.6341,0.8121,58.1,112.4,0.59792,0.63649,0.546,82015,0.943/1.012/1.051,1 other coloured patch(es) ignored
+IMG_3657.HEIC,healthy-grind-soft-15mm-R3,35,A,0.26468,0.74757,21.8,89.1,0.92995,0.35213,0.9,82416,0.958/1.009/1.036,1 other coloured patch(es) ignored
+IMG_3658.HEIC,healthy-grind-soft-15mm-R3,40,A,0.31871,0.77322,26.5,98.4,0.89843,0.36602,0.786,81043,0.964/1.014/1.025,1 other coloured patch(es) ignored
+IMG_3659.HEIC,healthy-grind-soft-15mm-R3,45,A,0.30807,0.77665,25.6,99.6,0.90509,0.33371,0.766,82470,0.958/1.009/1.036,1 other coloured patch(es) ignored
+IMG_3660.HEIC,healthy-grind-soft-15mm-R3,50,A,0.26291,0.78569,21.7,102.8,0.93088,0.27764,0.768,77646,0.961/1.012/1.029,1 other coloured patch(es) ignored
+IMG_3661.HEIC,healthy-grind-soft-15mm-R3,50,B,0.32837,0.77528,27.4,99.1,0.89217,0.36987,0.788,77014,0.956/1.007/1.040,1 other coloured patch(es) ignored
+IMG_3662.HEIC,healthy-grind-soft-15mm-R4,5,A,0.76396,0.87003,75.8,133.2,0.41637,0.77651,0.432,76784,0.946/1.007/1.052,1 other coloured patch(es) ignored
+IMG_3663.HEIC,healthy-grind-soft-15mm-R4,10,A,0.7171,0.8001,68.9,108.0,0.48577,0.72169,0.553,79003,0.953/1.009/1.042,1 other coloured patch(es) ignored
+IMG_3664.HEIC,healthy-grind-soft-15mm-R4,15,A,0.71239,0.77466,68.2,98.9,0.4925,0.72435,0.581,86298,0.946/1.007/1.052,1 other coloured patch(es) ignored
+IMG_3665.HEIC,healthy-grind-soft-15mm-R4,20,A,0.70597,0.83633,67.3,121.1,0.50161,0.70614,0.492,83242,0.959/1.016/1.027,1 other coloured patch(es) ignored
+IMG_3666.HEIC,healthy-grind-soft-15mm-R4,25,A,0.62689,0.81827,57.3,114.6,0.60701,0.62698,0.511,86129,0.944/1.005/1.056,1 other coloured patch(es) ignored
+IMG_3667.HEIC,healthy-grind-soft-15mm-R4,30,A,0.50317,0.80618,43.8,110.2,0.74682,0.51362,0.604,87335,0.952/1.009/1.043,1 other coloured patch(es) ignored
+IMG_3668.HEIC,healthy-grind-soft-15mm-R4,35,A,0.56494,0.81893,50.2,114.8,0.68084,0.5686,0.56,93464,0.953/1.009/1.043,1 other coloured patch(es) ignored
+IMG_3669.HEIC,healthy-grind-soft-15mm-R4,40,A,0.5101,0.79476,44.5,106.1,0.7398,0.52145,0.623,83861,0.957/1.014/1.031,1 other coloured patch(es) ignored
+IMG_3670.HEIC,healthy-grind-soft-15mm-R4,45,A,0.47126,0.7981,40.6,107.3,0.77791,0.48198,0.625,71091,0.961/1.013/1.029,1 other coloured patch(es) ignored
+IMG_3671.HEIC,healthy-grind-soft-15mm-R4,50,A,0.30811,0.76864,25.6,96.7,0.90507,0.36912,0.815,68035,0.964/1.011/1.027,1 other coloured patch(es) ignored
+IMG_3672.HEIC,healthy-grind-soft-15mm-R4,50,B,0.46626,0.79936,40.1,107.8,0.7826,0.47757,0.638,71484,0.944/1.009/1.054,1 other coloured patch(es) ignored
+IMG_3673.HEIC,healthy-grind-soft-15mm-R5,5,A,0.75174,0.77597,73.9,99.3,0.43488,0.75917,0.555,81254,0.943/1.009/1.055,1 other coloured patch(es) ignored
+IMG_3674.HEIC,healthy-grind-soft-15mm-R5,10,A,0.55333,0.72097,49.0,79.5,0.69383,0.66712,0.777,77730,0.935/1.011/1.062,1 other coloured patch(es) ignored
+IMG_3675.HEIC,healthy-grind-soft-15mm-R5,15,A,0.54049,0.72997,47.6,82.8,0.70788,0.62079,0.749,87504,0.939/1.011/1.057,1 other coloured patch(es) ignored
+IMG_3676.HEIC,healthy-grind-soft-15mm-R5,20,A,0.53026,0.74254,46.6,87.3,0.71883,0.60789,0.749,82040,0.940/1.011/1.056,1 other coloured patch(es) ignored
+IMG_3677.HEIC,healthy-grind-soft-15mm-R5,25,A,0.39396,0.70609,33.3,74.2,0.8448,0.579,0.899,87524,0.948/1.009/1.048,1 other coloured patch(es) ignored
+IMG_3678.HEIC,healthy-grind-soft-15mm-R5,30,A,0.58424,0.78262,52.4,101.7,0.65866,0.61695,0.664,70292,0.942/1.009/1.056,1 other coloured patch(es) ignored
+IMG_3679.HEIC,healthy-grind-soft-15mm-R5,35,A,0.48616,0.75865,42.1,93.1,0.76365,0.54448,0.743,82595,0.946/1.007/1.052,1 other coloured patch(es) ignored
+IMG_3680.HEIC,healthy-grind-soft-15mm-R5,40,A,0.53499,0.77736,47.1,99.9,0.71378,0.57216,0.677,92013,0.943/1.009/1.054,1 other coloured patch(es) ignored
+IMG_3681.HEIC,healthy-grind-soft-15mm-R5,45,A,0.46408,0.79554,39.9,106.4,0.78463,0.50566,0.694,88385,0.949/1.011/1.045,1 other coloured patch(es) ignored
+IMG_3682.HEIC,healthy-grind-soft-15mm-R5,50,A,0.45982,0.81286,39.5,112.6,0.78857,0.46932,0.594,86901,0.943/1.009/1.055,1 other coloured patch(es) ignored
+IMG_3683.HEIC,healthy-grind-soft-15mm-R5,50,B,0.36371,0.77022,30.5,97.3,0.86772,0.44384,0.8,85849,0.946/1.007/1.053,1 other coloured patch(es) ignored
+IMG_3684.HEIC,healthy-grind-soft-5mm-R1,5,A,0.7462,0.8254,73.1,117.1,0.44318,0.74656,0.49,49095,0.948/1.009/1.048,1 other coloured patch(es) ignored
+IMG_3685.HEIC,healthy-grind-soft-5mm-R1,10,A,0.62783,0.80255,57.4,108.9,0.60583,0.63371,0.561,59885,0.944/1.011/1.051,1 other coloured patch(es) ignored
+IMG_3686.HEIC,healthy-grind-soft-5mm-R1,15,A,0.5913,0.8216,53.1,115.8,0.65037,0.59198,0.515,37297,0.953/1.005/1.045,1 other coloured patch(es) ignored
+IMG_3687.HEIC,healthy-grind-soft-5mm-R1,20,A,0.42759,0.79359,36.4,105.7,0.81717,0.44621,0.661,46230,0.962/1.014/1.026,1 other coloured patch(es) ignored
+IMG_3688.HEIC,healthy-grind-soft-5mm-R1,25,A,0.36264,0.81005,30.4,111.6,0.8685,0.38734,0.662,52207,0.950/1.019/1.036,1 other coloured patch(es) ignored
+IMG_3689.HEIC,healthy-grind-soft-5mm-R1,30,A,0.41834,0.7954,35.5,106.3,0.82499,0.46727,0.711,55713,0.947/1.009/1.049,1 other coloured patch(es) ignored
+IMG_3690.HEIC,healthy-grind-soft-5mm-R1,35,A,0.24855,0.75169,20.5,90.6,0.93822,0.34518,0.93,54310,0.962/1.009/1.032,1 other coloured patch(es) ignored
+IMG_3691.HEIC,healthy-grind-soft-5mm-R1,40,A,0.24505,0.75141,20.2,90.5,0.93995,0.42813,0.954,56993,0.953/1.005/1.046,1 other coloured patch(es) ignored
+IMG_3692.HEIC,healthy-grind-soft-5mm-R1,45,A,0.21416,0.75503,17.6,91.8,0.95414,0.45335,0.974,53541,0.948/1.009/1.048,1 other coloured patch(es) ignored
+IMG_3693.HEIC,healthy-grind-soft-5mm-R1,50,A,0.12405,0.74092,10.1,86.7,0.98461,,1.0,55331,0.946/1.007/1.052,
+IMG_3694.HEIC,healthy-grind-soft-5mm-R1,50,B,0.23488,0.77173,19.3,97.8,0.94483,0.35963,0.918,54918,0.951/1.007/1.046,1 other coloured patch(es) ignored
+IMG_3695.HEIC,healthy-grind-soft-5mm-R2,5,A,0.77353,0.83062,77.4,119.0,0.40166,0.77366,0.493,40630,0.958/1.014/1.031,1 other coloured patch(es) ignored
+IMG_3696.HEIC,healthy-grind-soft-5mm-R2,10,A,0.68363,0.76412,64.3,95.1,0.53265,0.70986,0.616,51489,0.958/1.009/1.036,1 other coloured patch(es) ignored
+IMG_3697.HEIC,healthy-grind-soft-5mm-R2,15,A,0.66171,0.8049,61.5,109.8,0.56214,0.66401,0.537,51242,0.960/1.011/1.033,1 other coloured patch(es) ignored
+IMG_3698.HEIC,healthy-grind-soft-5mm-R2,20,A,0.55391,0.78771,49.1,103.6,0.69318,0.56373,0.604,58019,0.965/1.016/1.021,1 other coloured patch(es) ignored
+IMG_3699.HEIC,healthy-grind-soft-5mm-R2,25,A,0.43402,0.76028,37.0,93.7,0.81163,0.45473,0.712,45674,0.960/1.010/1.032,1 other coloured patch(es) ignored
+IMG_3700.HEIC,healthy-grind-soft-5mm-R2,30,A,0.4782,0.7832,41.3,102.0,0.77133,0.49723,0.68,53363,0.960/1.016/1.027,1 other coloured patch(es) ignored
+IMG_3701.HEIC,healthy-grind-soft-5mm-R2,35,A,0.47332,0.81216,40.8,112.4,0.77597,0.48899,0.635,54539,0.960/1.011/1.033,1 other coloured patch(es) ignored
+IMG_3702.HEIC,healthy-grind-soft-5mm-R2,40,A,0.36957,0.77017,31.1,97.3,0.86342,0.41462,0.791,49359,0.961/1.012/1.029,1 other coloured patch(es) ignored
+IMG_3703.HEIC,healthy-grind-soft-5mm-R2,45,A,0.29992,0.76319,24.9,94.7,0.91005,0.32166,0.804,43096,0.960/1.013/1.029,1 other coloured patch(es) ignored
+IMG_3704.HEIC,healthy-grind-soft-5mm-R2,50,A,0.35641,0.78902,29.9,104.0,0.87297,0.36836,0.695,53511,0.965/1.010/1.026,1 other coloured patch(es) ignored
+IMG_3705.HEIC,healthy-grind-soft-5mm-R2,50,B,0.22349,0.74322,18.3,87.6,0.95005,0.3414,0.973,52478,0.961/1.010/1.032,1 other coloured patch(es) ignored
+IMG_3706.HEIC,healthy-grind-soft-5mm-R3,5,A,0.75489,0.77343,74.4,98.4,0.43014,0.76653,0.568,43852,0.956/1.012/1.035,1 other coloured patch(es) ignored
+IMG_3707.HEIC,healthy-grind-soft-5mm-R3,10,A,0.61907,0.73732,56.3,85.4,0.61675,0.67783,0.687,46206,0.954/1.011/1.039,1 other coloured patch(es) ignored
+IMG_3708.HEIC,healthy-grind-soft-5mm-R3,15,A,0.68464,0.7578,64.4,92.8,0.53127,0.71091,0.613,43625,0.957/1.009/1.037,1 other coloured patch(es) ignored
+IMG_3709.HEIC,healthy-grind-soft-5mm-R3,20,A,0.56734,0.75561,50.5,92.0,0.67812,0.61436,0.685,46878,0.950/1.011/1.044,1 other coloured patch(es) ignored
+IMG_3710.HEIC,healthy-grind-soft-5mm-R3,25,A,0.58675,0.79626,52.6,106.7,0.65572,0.59772,0.589,42728,0.957/1.009/1.037,1 other coloured patch(es) ignored
+IMG_3711.HEIC,healthy-grind-soft-5mm-R3,30,A,0.5133,0.82916,44.8,118.5,0.73652,0.5155,0.542,46393,0.960/1.013/1.030,1 other coloured patch(es) ignored
+IMG_3712.HEIC,healthy-grind-soft-5mm-R3,35,A,0.45617,0.77146,39.1,97.7,0.79191,0.53992,0.764,44690,0.948/1.009/1.048,1 other coloured patch(es) ignored
+IMG_3713.HEIC,healthy-grind-soft-5mm-R3,40,A,0.36478,0.77307,30.6,98.3,0.86693,0.45794,0.801,48137,0.960/1.013/1.029,1 other coloured patch(es) ignored
+IMG_3714.HEIC,healthy-grind-soft-5mm-R3,45,A,0.24149,0.74868,19.9,89.5,0.94168,0.31325,0.898,45455,0.964/1.016/1.022,1 other coloured patch(es) ignored
+IMG_3715.HEIC,healthy-grind-soft-5mm-R3,50,A,0.38018,0.79652,32.0,106.7,0.85546,0.41605,0.706,43479,0.951/1.007/1.047,1 other coloured patch(es) ignored
+IMG_3716.HEIC,healthy-grind-soft-5mm-R3,50,B,0.28738,0.75498,23.8,91.8,0.91741,0.39628,0.863,42040,0.960/1.011/1.033,1 other coloured patch(es) ignored
+IMG_3717.HEIC,healthy-grind-soft-5mm-R4,5,A,0.77918,0.80138,78.3,108.5,0.39288,0.78078,0.524,41533,0.953/1.009/1.043,1 other coloured patch(es) ignored
+IMG_3718.HEIC,healthy-grind-soft-5mm-R4,10,A,0.67958,0.74171,63.8,87.0,0.53817,0.70888,0.622,45439,0.933/1.009/1.067,1 other coloured patch(es) ignored
+IMG_3719.HEIC,healthy-grind-soft-5mm-R4,15,A,0.4763,0.71407,41.1,77.1,0.77314,0.56713,0.784,44841,0.940/1.011/1.056,1 other coloured patch(es) ignored
+IMG_3720.HEIC,healthy-grind-soft-5mm-R4,20,A,0.32126,0.70851,26.7,75.1,0.89679,0.43641,0.92,44597,0.944/1.005/1.057,1 other coloured patch(es) ignored
+IMG_3721.HEIC,healthy-grind-soft-5mm-R4,25,A,0.25242,0.69958,20.8,71.9,0.93628,0.38725,0.986,45186,0.943/1.009/1.054,1 other coloured patch(es) ignored
+IMG_3722.HEIC,healthy-grind-soft-5mm-R4,30,A,0.26346,0.73387,21.7,84.2,0.93059,0.33305,0.976,38102,0.957/1.014/1.031,1 other coloured patch(es) ignored
+IMG_3723.HEIC,healthy-grind-soft-5mm-R4,35,A,0.29914,0.7465,24.8,88.7,0.91051,0.3439,0.919,37059,0.960/1.013/1.030,1 other coloured patch(es) ignored
+IMG_3724.HEIC,healthy-grind-soft-5mm-R4,40,A,0.2924,0.74349,24.2,87.7,0.9145,0.34677,0.962,42518,0.951/1.007/1.047,1 other coloured patch(es) ignored
+IMG_3725.HEIC,healthy-grind-soft-5mm-R4,45,A,0.19929,0.72424,16.3,80.7,0.96028,0.31239,0.995,40327,0.947/1.004/1.055,1 other coloured patch(es) ignored
+IMG_3726.HEIC,healthy-grind-soft-5mm-R4,50,A,0.25308,0.73941,20.8,86.2,0.93595,0.31098,0.933,44487,0.953/1.009/1.043,1 other coloured patch(es) ignored
+IMG_3727.HEIC,healthy-grind-soft-5mm-R4,50,B,0.2313,0.74617,19.0,88.6,0.9465,0.34519,0.958,44255,0.941/1.007/1.059,1 other coloured patch(es) ignored
+IMG_3728.HEIC,healthy-grind-soft-5mm-R5,5,A,0.76287,0.7941,75.7,105.9,0.41803,0.76653,0.539,43368,0.947/1.012/1.046,1 other coloured patch(es) ignored
+IMG_3729.HEIC,healthy-grind-soft-5mm-R5,10,A,0.66635,0.77988,62.1,100.8,0.55597,0.67936,0.59,45489,0.955/1.011/1.038,1 other coloured patch(es) ignored
+IMG_3730.HEIC,healthy-grind-soft-5mm-R5,15,A,0.45889,0.73781,39.4,85.6,0.78942,0.52178,0.775,46065,0.945/1.011/1.050,1 other coloured patch(es) ignored
+IMG_3731.HEIC,healthy-grind-soft-5mm-R5,20,A,0.55601,0.82659,49.3,117.6,0.69085,0.55554,0.516,46061,0.952/1.004/1.049,1 other coloured patch(es) ignored
+IMG_3732.HEIC,healthy-grind-soft-5mm-R5,25,A,0.38514,0.77813,32.5,100.1,0.85167,0.41329,0.754,45433,0.955/1.011/1.038,1 other coloured patch(es) ignored
+IMG_3733.HEIC,healthy-grind-soft-5mm-R5,30,A,0.40942,0.81939,34.7,115.0,0.83237,0.4154,0.587,38987,0.961/1.013/1.029,1 other coloured patch(es) ignored
+IMG_3734.HEIC,healthy-grind-soft-5mm-R5,35,A,0.36619,0.77406,30.7,98.7,0.8659,0.37639,0.705,40004,0.957/1.009/1.037,1 other coloured patch(es) ignored
+IMG_3735.HEIC,healthy-grind-soft-5mm-R5,40,A,0.38225,0.77865,32.2,100.3,0.85388,0.3887,0.699,46287,0.956/1.007/1.040,1 other coloured patch(es) ignored
+IMG_3736.HEIC,healthy-grind-soft-5mm-R5,45,A,0.30159,0.75877,25.0,93.2,0.90905,0.34055,0.855,46421,0.954/1.005/1.044,1 other coloured patch(es) ignored
+IMG_3737.HEIC,healthy-grind-soft-5mm-R5,50,A,0.30611,0.76495,25.4,95.4,0.9063,0.32966,0.834,50986,0.955/1.005/1.044,1 other coloured patch(es) ignored
+IMG_3738.HEIC,healthy-grind-soft-5mm-R5,50,B,0.21895,0.76039,18.0,93.7,0.95206,0.29934,0.923,51974,0.954/1.009/1.041,1 other coloured patch(es) ignored

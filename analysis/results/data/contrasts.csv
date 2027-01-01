@@ -1,0 +1,43 @@
+kind,what,where,a_cond,b_cond,also,score,a,b,diff,lo,hi,p,apart,na,nb
+food,stiff to soft food,"TMD, crushing, 5 mm",T crush stiff 5,T crush soft 5,,viewgum,8.324,46.504,38.18,22.256,54.104,0.0079365,True,5,5
+food,stiff to soft food,"TMD, crushing, 5 mm",T crush stiff 5,T crush soft 5,,rebalanced,4.412,45.284,40.872,25.624,56.12,0.0079365,True,5,5
+food,stiff to soft food,"TMD, crushing, 5 mm",T crush stiff 5,T crush soft 5,,corrected,6.7117,38.656,31.945,18.835,45.055,0.0079365,True,5,5
+food,stiff to soft food,"healthy, crushing, 5 mm",H crush stiff 5,H crush soft 5,sessions,viewgum,25.988,49.43,23.442,4.7155,42.168,0.031746,False,5,5
+food,stiff to soft food,"healthy, crushing, 5 mm",H crush stiff 5,H crush soft 5,sessions,rebalanced,22.472,48.208,25.736,12.1,39.372,0.0079365,True,5,5
+food,stiff to soft food,"healthy, crushing, 5 mm",H crush stiff 5,H crush soft 5,sessions,corrected,22.301,44.623,22.322,12.209,32.436,0.0079365,True,5,5
+path,recorded to redesigned grinding,"healthy, soft, 5 mm",H recorded soft 5,H slide soft 5,sessions,viewgum,41.051,68.617,27.566,17.501,37.632,0.0079365,True,5,5
+path,recorded to redesigned grinding,"healthy, soft, 5 mm",H recorded soft 5,H slide soft 5,sessions,rebalanced,35.442,68.044,32.602,20.885,44.319,0.0079365,True,5,5
+path,recorded to redesigned grinding,"healthy, soft, 5 mm",H recorded soft 5,H slide soft 5,sessions,corrected,33.544,57.513,23.969,12.69,35.248,0.015873,True,5,4
+path,crushing to redesigned grinding,"healthy, soft, 5 mm",H crush soft 5,H slide soft 5,sessions,viewgum,49.43,68.617,19.187,0.42999,37.944,0.055556,False,5,5
+path,crushing to redesigned grinding,"healthy, soft, 5 mm",H crush soft 5,H slide soft 5,sessions,rebalanced,48.208,68.044,19.836,5.9892,33.683,0.015873,False,5,5
+path,crushing to redesigned grinding,"healthy, soft, 5 mm",H crush soft 5,H slide soft 5,sessions,corrected,44.623,57.513,12.89,2.4201,23.359,0.031746,False,5,4
+path,crushing to recorded grinding,"healthy, soft, 5 mm",H crush soft 5,H recorded soft 5,,viewgum,49.43,41.051,-8.3792,-27.051,10.293,0.54762,False,5,5
+path,crushing to recorded grinding,"healthy, soft, 5 mm",H crush soft 5,H recorded soft 5,,rebalanced,48.208,35.442,-12.766,-27.78,2.2484,0.15079,False,5,5
+path,crushing to recorded grinding,"healthy, soft, 5 mm",H crush soft 5,H recorded soft 5,,corrected,44.623,33.544,-11.079,-23.524,1.3652,0.15079,False,5,5
+path,crushing on ridge to redesigned grinding on teeth,"elderly, stiff, 15 mm",E crush stiff 15,E slide stiff 15,surface,viewgum,6.5093,29.764,23.255,11.972,34.537,0.0079365,True,5,5
+path,crushing on ridge to redesigned grinding on teeth,"elderly, stiff, 15 mm",E crush stiff 15,E slide stiff 15,surface,rebalanced,4.262,30.074,25.812,13.314,38.31,0.0079365,True,5,5
+path,crushing on ridge to redesigned grinding on teeth,"elderly, stiff, 15 mm",E crush stiff 15,E slide stiff 15,surface,corrected,4.2592,27.447,23.188,13.518,32.858,0.0079365,True,5,5
+preset,healthy to TMD preset,"crushing, stiff, 5 mm",H crush stiff 5,T crush stiff 5,,viewgum,25.988,8.324,-17.664,-26.364,-8.9646,0.0079365,True,5,5
+preset,healthy to TMD preset,"crushing, stiff, 5 mm",H crush stiff 5,T crush stiff 5,,rebalanced,22.472,4.412,-18.06,-23.49,-12.63,0.0079365,True,5,5
+preset,healthy to TMD preset,"crushing, stiff, 5 mm",H crush stiff 5,T crush stiff 5,,corrected,22.301,6.7117,-15.589,-22.421,-8.7573,0.0079365,True,5,5
+preset,healthy to TMD preset,"crushing, soft, 5 mm",H crush soft 5,T crush soft 5,sessions,viewgum,49.43,46.504,-2.9261,-23.646,17.794,1,False,5,5
+preset,healthy to TMD preset,"crushing, soft, 5 mm",H crush soft 5,T crush soft 5,sessions,rebalanced,48.208,45.284,-2.924,-20.139,14.291,0.54762,False,5,5
+preset,healthy to TMD preset,"crushing, soft, 5 mm",H crush soft 5,T crush soft 5,sessions,corrected,44.623,38.656,-5.967,-20.018,8.0842,0.30952,False,5,5
+preset,healthy to elderly preset,"redesigned grinding, soft, 5 mm",H slide soft 5,E slide soft 5,,viewgum,68.617,61.952,-6.6657,-17.513,4.1817,0.22222,False,5,5
+preset,healthy to elderly preset,"redesigned grinding, soft, 5 mm",H slide soft 5,E slide soft 5,,rebalanced,68.044,59.236,-8.808,-16.402,-1.2138,0.0079365,True,5,5
+preset,healthy to elderly preset,"redesigned grinding, soft, 5 mm",H slide soft 5,E slide soft 5,,corrected,57.513,46.167,-11.346,-18.706,-3.9863,0.031746,False,4,5
+preset,healthy to elderly preset on ridge,"crushing, stiff, 15 mm",H crush stiff 15,E crush stiff 15,surface,viewgum,19.145,6.5093,-12.636,-16.642,-8.6301,0.0079365,True,5,5
+preset,healthy to elderly preset on ridge,"crushing, stiff, 15 mm",H crush stiff 15,E crush stiff 15,surface,rebalanced,18,4.262,-13.738,-17.798,-9.6775,0.0079365,True,5,5
+preset,healthy to elderly preset on ridge,"crushing, stiff, 15 mm",H crush stiff 15,E crush stiff 15,surface,corrected,18.417,4.2592,-14.158,-17.701,-10.615,0.0079365,True,5,5
+size,15 to 5 mm pieces,"healthy, crushing, stiff",H crush stiff 15,H crush stiff 5,,viewgum,19.145,25.988,6.8432,-1.8227,15.509,0.22222,False,5,5
+size,15 to 5 mm pieces,"healthy, crushing, stiff",H crush stiff 15,H crush stiff 5,,rebalanced,18,22.472,4.472,-1.3171,10.261,0.095238,False,5,5
+size,15 to 5 mm pieces,"healthy, crushing, stiff",H crush stiff 15,H crush stiff 5,,corrected,18.417,22.301,3.8838,-2.0482,9.8157,0.30952,False,5,5
+size,15 to 5 mm pieces,"healthy, redesigned grinding, soft",H slide soft 15,H slide soft 5,,viewgum,58.538,68.617,10.08,-0.35098,20.51,0.095238,False,5,5
+size,15 to 5 mm pieces,"healthy, redesigned grinding, soft",H slide soft 15,H slide soft 5,,rebalanced,60.29,68.044,7.754,-1.2674,16.775,0.15079,False,5,5
+size,15 to 5 mm pieces,"healthy, redesigned grinding, soft",H slide soft 15,H slide soft 5,,corrected,51.335,57.513,6.178,-2.6619,15.018,0.19048,False,5,4
+repeat,"same condition, two days later","TMD, crushing, soft, 5 mm","T crush soft 5, 17 Dec",T crush soft 5,sessions,viewgum,38.576,46.504,7.9279,-7.813,23.669,0.15079,False,5,5
+repeat,"same condition, two days later","TMD, crushing, soft, 5 mm","T crush soft 5, 17 Dec",T crush soft 5,sessions,rebalanced,39.726,45.284,5.558,-9.7111,20.827,0.22222,False,5,5
+repeat,"same condition, two days later","TMD, crushing, soft, 5 mm","T crush soft 5, 17 Dec",T crush soft 5,sessions,corrected,33.418,38.656,5.2386,-7.8934,18.371,0.84127,False,5,5
+other,healthy crushing to elderly redesigned grinding,"stiff, 15 mm",H crush stiff 15,E slide stiff 15,preset and path,viewgum,19.145,29.764,10.619,-0.61553,21.853,0.0079365,True,5,5
+other,healthy crushing to elderly redesigned grinding,"stiff, 15 mm",H crush stiff 15,E slide stiff 15,preset and path,rebalanced,18,30.074,12.074,-0.29165,24.44,0.0079365,True,5,5
+other,healthy crushing to elderly redesigned grinding,"stiff, 15 mm",H crush stiff 15,E slide stiff 15,preset and path,corrected,18.417,27.447,9.0298,-0.55892,18.618,0.0079365,True,5,5

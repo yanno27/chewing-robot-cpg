@@ -1,0 +1,76 @@
+specimen,condition,piece,material,thickness_mm,remark
+healthy-crush-stiff-15mm-R1,healthy_crushing_stiff_15mm,1,plasticine,15,
+healthy-crush-stiff-15mm-R2,healthy_crushing_stiff_15mm,2,plasticine,15,
+healthy-crush-stiff-15mm-R3,healthy_crushing_stiff_15mm,3,plasticine,15,
+healthy-crush-stiff-15mm-R4,healthy_crushing_stiff_15mm,4,plasticine,15,
+healthy-crush-stiff-15mm-R5,healthy_crushing_stiff_15mm,5,plasticine,15,
+healthy-crush-stiff-5mm-R1,healthy_crushing_stiff_5mm,1,plasticine,5,
+healthy-crush-stiff-5mm-R2,healthy_crushing_stiff_5mm,2,plasticine,5,
+healthy-crush-stiff-5mm-R3,healthy_crushing_stiff_5mm,3,plasticine,5,
+healthy-crush-stiff-5mm-R4,healthy_crushing_stiff_5mm,4,plasticine,5,
+healthy-crush-stiff-5mm-R5,healthy_crushing_stiff_5mm,5,plasticine,5,
+healthy-grind-soft-15mm-R1,healthy_redesigned-path_soft_15mm,1,play-dough,15,
+healthy-grind-soft-15mm-R2,healthy_redesigned-path_soft_15mm,2,play-dough,15,
+healthy-grind-soft-15mm-R3,healthy_redesigned-path_soft_15mm,3,play-dough,15,
+healthy-grind-soft-15mm-R4,healthy_redesigned-path_soft_15mm,4,play-dough,15,
+healthy-grind-soft-15mm-R5,healthy_redesigned-path_soft_15mm,5,play-dough,15,
+healthy-grind-soft-5mm-R1,healthy_redesigned-path_soft_5mm,1,play-dough,5,
+healthy-grind-soft-5mm-R2,healthy_redesigned-path_soft_5mm,2,play-dough,5,
+healthy-grind-soft-5mm-R3,healthy_redesigned-path_soft_5mm,3,play-dough,5,
+healthy-grind-soft-5mm-R4,healthy_redesigned-path_soft_5mm,4,play-dough,5,
+healthy-grind-soft-5mm-R5,healthy_redesigned-path_soft_5mm,5,play-dough,5,
+elderly-crush-stiff-15mm-R1,elderly_crushing-on-ridge_stiff_15mm,1,plasticine,15,
+elderly-crush-stiff-15mm-R2,elderly_crushing-on-ridge_stiff_15mm,2,plasticine,15,
+elderly-crush-stiff-15mm-R3,elderly_crushing-on-ridge_stiff_15mm,3,plasticine,15,
+elderly-crush-stiff-15mm-R4,elderly_crushing-on-ridge_stiff_15mm,4,plasticine,15,
+elderly-crush-stiff-15mm-R5,elderly_crushing-on-ridge_stiff_15mm,5,plasticine,15,
+elderly-control-grind-stiff-15mm-R1,elderly_redesigned-path_stiff_15mm,1,plasticine,15,
+elderly-control-grind-stiff-15mm-R2,elderly_redesigned-path_stiff_15mm,2,plasticine,15,
+elderly-control-grind-stiff-15mm-R3,elderly_redesigned-path_stiff_15mm,3,plasticine,15,
+elderly-control-grind-stiff-15mm-R4,elderly_redesigned-path_stiff_15mm,4,plasticine,15,
+elderly-control-grind-stiff-15mm-R5,elderly_redesigned-path_stiff_15mm,5,plasticine,15,
+elderly-control-food-grind-soft-5mm-R1,elderly_redesigned-path_soft_5mm,1,play-dough,5,
+elderly-control-food-grind-soft-5mm-R2,elderly_redesigned-path_soft_5mm,2,play-dough,5,
+elderly-control-food-grind-soft-5mm-R3,elderly_redesigned-path_soft_5mm,3,play-dough,5,
+elderly-control-food-grind-soft-5mm-R4,elderly_redesigned-path_soft_5mm,4,play-dough,5,
+elderly-control-food-grind-soft-5mm-R5,elderly_redesigned-path_soft_5mm,5,play-dough,5,
+tmd-food-crush-stiff-5mm-R1,tmd_crushing_stiff_5mm,1,plasticine,5,
+tmd-control-food-crush-stiff-5mm-R1,tmd_crushing_stiff_5mm,1,plasticine,5,"same piece, chewed for 10 more cycles"
+tmd-food-crush-stiff-5mm-R2,tmd_crushing_stiff_5mm,2,plasticine,5,
+tmd-control-food-crush-stiff-5mm-R2,tmd_crushing_stiff_5mm,2,plasticine,5,"same piece, chewed for 10 more cycles"
+tmd-food-crush-stiff-5mm-R3,tmd_crushing_stiff_5mm,3,plasticine,5,
+tmd-control-food-crush-stiff-5mm-R3,tmd_crushing_stiff_5mm,3,plasticine,5,"same piece, chewed for 10 more cycles"
+tmd-food-crush-stiff-5mm-R4,tmd_crushing_stiff_5mm,4,plasticine,5,
+tmd-control-food-crush-stiff-5mm-R4,tmd_crushing_stiff_5mm,4,plasticine,5,"same piece, chewed for 10 more cycles"
+tmd-food-crush-stiff-5mm-R5,tmd_crushing_stiff_5mm,5,plasticine,5,
+tmd-control-food-crush-stiff-5mm-R5,tmd_crushing_stiff_5mm,5,plasticine,5,"same piece, chewed for 10 more cycles"
+tmd-food-crush-soft-5mm-R1,tmd_crushing_soft_5mm,1,play-dough,5,
+tmd-control-food-crush-soft-5mm-R1,tmd_crushing_soft_5mm,1,play-dough,5,"same piece, chewed for 10 more cycles"
+tmd-food-crush-soft-5mm-R2,tmd_crushing_soft_5mm,2,play-dough,5,
+tmd-control-food-crush-soft-5mm-R2,tmd_crushing_soft_5mm,2,play-dough,5,"same piece, chewed for 10 more cycles"
+tmd-food-crush-soft-5mm-R3,tmd_crushing_soft_5mm,3,play-dough,5,
+tmd-control-food-crush-soft-5mm-R3,tmd_crushing_soft_5mm,3,play-dough,5,"same piece, chewed for 10 more cycles"
+tmd-food-crush-soft-5mm-R4,tmd_crushing_soft_5mm,4,play-dough,5,
+tmd-control-food-crush-soft-5mm-R4,tmd_crushing_soft_5mm,4,play-dough,5,"same piece, chewed for 10 more cycles"
+tmd-food-crush-soft-5mm-R5,tmd_crushing_soft_5mm,5,play-dough,5,
+tmd-control-food-crush-soft-5mm-R5,tmd_crushing_soft_5mm,5,play-dough,5,"same piece, chewed for 10 more cycles"
+healthy-crush-5mm,healthy_crushing_soft_5mm,1,play-dough,5,
+healthy-crush-5mm-R1,healthy_crushing_soft_5mm,2,play-dough,5,
+healthy-crush-5mm-R3,healthy_crushing_soft_5mm,3,play-dough,5,
+healthy-crush-5mm-R4,healthy_crushing_soft_5mm,4,play-dough,5,
+healthy-crush-5mm-R5,healthy_crushing_soft_5mm,5,play-dough,5,
+seq5,healthy_human-based-path_soft_5mm,1,play-dough,5,
+healthy-grind-5mm-R1,healthy_human-based-path_soft_5mm,2,play-dough,5,
+healthy-grind-5mm-R3,healthy_human-based-path_soft_5mm,3,play-dough,5,
+healthy-grind-5mm-R4,healthy_human-based-path_soft_5mm,4,play-dough,5,
+healthy-grind-5mm-R5,healthy_human-based-path_soft_5mm,5,play-dough,5,
+tmd-crush-5mm-R1,tmd_crushing_soft_5mm_first-series,1,play-dough,5,
+tmd-crush-5mm-R2,tmd_crushing_soft_5mm_first-series,2,play-dough,5,
+tmd-crush-5mm-R3,tmd_crushing_soft_5mm_first-series,3,play-dough,5,
+tmd-crush-5mm-R4,tmd_crushing_soft_5mm_first-series,4,play-dough,5,
+tmd-crush-5mm-R5,tmd_crushing_soft_5mm_first-series,5,play-dough,5,
+healthy-grind-5mm-R2,healthy_human-based-path_soft_5mm,,play-dough,5,"surplus piece, not part of the group"
+unchewed-plan-batch-5mm,reference,,plasticine,,"unchewed, 0 %"
+mixed-plan-batch,reference,,plasticine,,"mixed by hand, 100 %"
+unchewed-soft-plan,reference,,play-dough,,"unchewed, 0 %"
+mixed-soft-plan,reference,,play-dough,,"mixed by hand, 100 %"
