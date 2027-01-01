@@ -1,0 +1,12 @@
+t_s,kind,label
+9.9405,probe,k 0 N/mm
+12.1382,bite,b 1.00→0.67
+15.8867,bite,b 0.67→0.77
+19.6500,bite,b 0.77→0.87
+23.4052,bite,b 0.87→0.97
+27.1981,bite,b 0.97→1.00
+30.9019,bite,b 1.00→1.00
+32.2599,mix,mostly healthy_human_grinding
+34.6370,bite,b 1.00→1.00
+38.3836,bite,b 1.00→1.00
+42.1165,bite,b 1.00→1.00
