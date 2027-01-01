@@ -1,0 +1,20 @@
+t_s,kind,label
+8.3924,probe,k 6 N/mm
+10.9162,bite,b 1.00→0.45
+12.8626,break,30→3 N
+14.7550,bite,b 0.45→0.57
+18.6350,bite,b 0.57→0.77
+20.3540,break,54→24 N
+22.5207,bite,b 0.77→0.97
+24.5911,break,21→1 N
+26.4446,bite,b 0.97→1.00
+28.3955,break,30→2 N
+30.2730,bite,b 1.00→1.00
+32.1859,break,26→4 N
+33.9514,bite,b 1.00→1.00
+34.1004,mix,mostly healthy_human_grinding
+36.0762,break,21→1 N
+37.6763,bite,b 1.00→1.00
+39.8888,break,23→1 N
+41.4969,bite,b 1.00→1.00
+43.5097,break,70→27 N
