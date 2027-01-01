@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+# runs and plots written by the interface, the demo and the tests
+force_run_results/
+gui_results/
+demo_results/
+# PC build of the firmware
+firmware/*/host_test/build/
+firmware/*/host_test/sim_v4
+firmware/*/host_test/sim_v5
