@@ -1,0 +1,5 @@
+t_s,kind,label
+7.5090,probe,k 5 N/mm
+9.5947,bite,b 1.00→0.87
+11.8692,break,10→1 N
+13.4171,bite,b 0.87→0.68
