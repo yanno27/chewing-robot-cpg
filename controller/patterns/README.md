@@ -15,7 +15,8 @@ eight harmonics of the oscillator's phase and scales it with the opening, so onl
 | `crushing`, `grinding`, `crushing_updown`, `grinding_ellipse` | parametric templates used in the early tests |
 
 **Source.** One healthy adult chewing gum for 30 s (36 cycles), recorded in the lab at 120 Hz with OptiTrack from a skin
-marker on the chin and low-pass filtered at 6 Hz. Only the averaged cycles are in this repository.
+marker on the chin and low-pass filtered at 6 Hz; the recording comes from De Groot's thesis (see the main README). Only the averaged cycles are
+in this repository.
 
 **Classes.** For the two `healthy_human_*` files the cycles were sorted by their shape (principal components of the
 sideways motion), not by their place in the sequence.
