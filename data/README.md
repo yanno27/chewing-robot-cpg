@@ -79,7 +79,7 @@ Older logs have fewer columns; the measured position starts on 16 November, 17:2
 | `photos.csv` | photograph: piece, cycles, face, run; `crop`: part of the frame used, if not all (x0 x1 y0 y1, as shares) |
 | `photo_scores.csv` | photograph: hue spread (`viewgum_sd`), mean hue, resultant length `R`, pixels, and the spread with both colours weighted equally (`sd_balanced`) |
 | `specimen_scores.csv` | piece and cycle count, mean of the faces |
-| `piece_scores.csv` | piece and cycle count, in %: ViewGum score (main score) and corrected score |
+| `piece_scores.csv` | piece and cycle count, in %: score of the report (`viewgum_pct`: hue-spread formula of ViewGum) and corrected score (`corrected_pct`) |
 | `piece_scores_rebalanced.csv` | the same for the rebalanced score, with the shares of unmixed yellow, unmixed blue and mixed pixels |
 
 One face was photographed every five cycles, both faces after 50, 60 and 100. Stiff pieces are plasticine, soft ones play-dough.

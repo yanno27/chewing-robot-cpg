@@ -250,11 +250,9 @@ CELLS = [("H crush stiff 15", "healthy", CRUSH, "stiff\nthick"), ("H crush stiff
          ("H slide soft 5", "healthy", SLIDE, "soft\nthin"), ("H slide soft 15", "healthy", SLIDE, "soft\nthick"),
          ("E crush stiff 15", "elderly", CRUSH, "stiff\nthick\n(ridge)"), ("E slide stiff 15", "elderly", SLIDE, "stiff\nthick"), ("E slide soft 5", "elderly", SLIDE, "soft\nthin"), ("T crush stiff 5", "TMD", CRUSH, "stiff\nthin"), ("T crush soft 5", "TMD", CRUSH, "soft\nthin")]
 XPOS = [0, 1, 2, 3, 4, 5, 6.35, 7.35, 8.35, 9.7, 10.7]
-FOREST = [("softer food", "TMD, crushing", "T crush stiff 5", "T crush soft 5", 0), ("", "healthy, crushing", "H crush stiff 5", "H crush soft 5", 1),
-          ("redesigned path", "soft, from human-based path", "H recorded soft 5", "H slide soft 5", 1), ("", "soft, from crushing", "H crush soft 5", "H slide soft 5", 1), ("", "stiff, from crushing on ridge", "E crush stiff 15", "E slide stiff 15", 2), ("", "stiff, elderly vs healthy crushing", "H crush stiff 15", "E slide stiff 15", 0),
-          ("human-based path", "soft, from crushing", "H crush soft 5", "H recorded soft 5", 0),
-          ("TMD preset", "crushing, stiff", "H crush stiff 5", "T crush stiff 5", 0), ("", "crushing, soft", "H crush soft 5", "T crush soft 5", 1), ("elderly preset", "redesigned path, soft", "H slide soft 5", "E slide soft 5", 0), ("", "crushing on ridge, stiff", "H crush stiff 15", "E crush stiff 15", 2),
-          ("thinner piece", "crushing, stiff", "H crush stiff 15", "H crush stiff 5", 0), ("", "redesigned path, soft", "H slide soft 15", "H slide soft 5", 0), ("repeated later", "TMD, crushing, soft", "T crush soft 5, 17 Dec", "T crush soft 5", 1)]   # 1: other days, 2: also ridge to teeth (the unloading rule, on for some pieces: Appendix A.5 and Table A5)
+CHANGES = [("Food", [("stiff \u2192 soft", "healthy, crushing", "H crush stiff 5", "H crush soft 5"), ("stiff \u2192 soft", "TMD, crushing", "T crush stiff 5", "T crush soft 5")]),
+           ("Path", [("crushing \u2192 human-based grinding", "healthy, soft", "H crush soft 5", "H recorded soft 5"), ("crushing \u2192 redesigned grinding", "healthy, soft", "H crush soft 5", "H slide soft 5"), ("human-based \u2192 redesigned grinding", "healthy, soft", "H recorded soft 5", "H slide soft 5")]),
+           ("Preset", [("healthy \u2192 TMD", "crushing, stiff", "H crush stiff 5", "T crush stiff 5"), ("healthy \u2192 TMD", "crushing, soft", "H crush soft 5", "T crush soft 5"), ("healthy \u2192 elderly", "redesigned grinding, soft", "H slide soft 5", "E slide soft 5")])]   # thin pieces; one thing changes in each row; all comparisons with their intervals: Table A5
 
 
 def feeding():
@@ -270,21 +268,32 @@ def feeding():
     for x0, x1, t in ((-0.4, 5.4, "healthy preset"), (5.95, 8.75, "elderly preset"), (9.25, 11.15, "TMD preset")):
         fig.text(at((x0 + x1) / 2), 0.968, t, ha="center", va="bottom", fontsize=8.5); fig.add_artist(Line2D([at(x0), at(x1)], [0.962, 0.962], color=MUTED, lw=0.7))
     fig.text(0.006, 0.968, "a", fontsize=9, fontweight="bold", va="bottom")
-    ax.legend(handles=[plt.Rectangle((0, 0), 1, 1, fc=tint(c), ec=c, hatch=HATCH[c], lw=0, label=t) for c, t in ((CRUSH, "crushing"), (RECORDED, "human-based path"), (SLIDE, "redesigned path"))], loc="upper left", bbox_to_anchor=(0.0, 1.06), handlelength=1, handleheight=0.8, labelspacing=0.2, borderpad=0)
-    ct = csv("contrasts.csv"); ct = ct[ct.score == "viewgum"].set_index(["a_cond", "b_cond"]); x0, w = 0.385, 0.235; a = fig.add_axes([x0, 0.089, w, 0.417]); y = 0
-    lab = lambda x, y, t, **k: a.text(x, y, t, transform=matplotlib.transforms.blended_transform_factory(fig.transFigure, a.transData), fontsize=7.5, va="center", **k)
-    for t, what, p, q, how in FOREST:
-        if t:
-            y -= 0.32 * (y < 0); lab(0.006, y, t, fontweight="bold"); fig.add_artist(Line2D([0.006, x0 + w + 0.042], [y + 0.66] * 2, transform=matplotlib.transforms.blended_transform_factory(fig.transFigure, a.transData), color=FAINT, lw=0.5)) if y < 0 else None
-        r = ct.loc[(p, q)]; a.hlines(y, r.lo, r.hi, color=INK, lw=1.1); a.plot(r["diff"], y, "o", ms=4.4, mfc=INK if r.lo * r.hi > 0 else "white", mec=INK, mew=1.0)
-        lab(0.162, y, what + ("", "", " †")[how]); lab(x0 + w + 0.038, y, f"{r['diff']:+.0f}".replace("-", "\u2212"), ha="right"); y -= 1
-    a.set(ylim=(y + 0.4, 0.7), yticks=[], xlim=(-30, 58), xticks=[-20, 0, 20, 40], xlabel="change in mixing (points)"); a.spines["left"].set_visible(False); a.axvline(0, color=INK, lw=0.7)
-    fig.text(0.006, 0.512, "b", fontsize=9, fontweight="bold", va="bottom"); fig.text(0.030, 0.512, "What changes the mixing", fontsize=8.5, va="bottom")
+    ax.legend(handles=[plt.Rectangle((0, 0), 1, 1, fc=tint(c), ec=c, hatch=HATCH[c], lw=0, label=t) for c, t in ((CRUSH, "crushing"), (RECORDED, "human-based grinding"), (SLIDE, "redesigned grinding"))], loc="upper left", bbox_to_anchor=(-0.006, 1.06), fontsize=7, handlelength=0.9, handletextpad=0.4, handleheight=0.8, labelspacing=0.2, borderpad=0)
+    ct = csv("contrasts.csv"); ct = ct[ct.score == "viewgum"].set_index(["a_cond", "b_cond"]); x0, w = 0.458, 0.152; a = fig.add_axes([x0, 0.089, w, 0.400]); y = 0
+    tr = matplotlib.transforms.blended_transform_factory(fig.transFigure, a.transData); lab = lambda x, y, t, **k: a.text(x, y, t, transform=tr, va="center", **{"fontsize": 7.5, **k})
+    for g, rows in CHANGES:
+        if y < 0:
+            fig.add_artist(Line2D([0.006, x0 + w + 0.055], [y + 0.36] * 2, transform=tr, color=FAINT, lw=0.5)); y -= 0.3
+        lab(0.006, y, g, fontweight="bold")
+        for what, where, p, q in rows:                            # an arrow from the mean before to the mean after; coloured if the 95 % interval of the difference excludes zero
+            r = ct.loc[(p, q)]; clear = r.lo * r.hi > 0; c = (PROTECT if r["diff"] > 0 else "#b3261e") if clear else "#9a9fa7"; up = 1 if r["diff"] > 0 else -1
+            a.annotate("", (r.b, y), (r.a, y), arrowprops=dict(arrowstyle="-|>,head_length=0.38,head_width=0.2", color=c, lw=2.0 if clear else 1.3, shrinkA=0, shrinkB=0), zorder=3)
+            a.plot(r.a, y, "o", ms=3.6, color=c, mec="white", mew=0.4, zorder=4)
+            for v, d in ((r.a, -up), (r.b, up)):
+                a.annotate(f"{v:.0f}", (v, y), xytext=(4 * d, 0), textcoords="offset points", ha="left" if d > 0 else "right", va="center", fontsize=7, color=INK if clear else MUTED)
+            lab(0.066, y, what); lab(0.447, y, where, color=MUTED, fontsize=7, ha="right")
+            lab(x0 + w + 0.055, y, f"{r['diff']:+.0f}".replace("-", "\u2212"), ha="right", color=c if clear else MUTED, fontweight="bold" if clear else "normal"); y -= 1
+    a.set(ylim=(y + 0.4, 0.6), yticks=[], xlim=(-6, 82), xticks=[0, 25, 50, 75], xlabel="mixing after 50 cycles (%)"); a.spines["left"].set_visible(False)
+    for v in (0, 25, 50, 75):
+        a.axvline(v, color=BAND, lw=0.7, zorder=0)
+    fig.text(0.006, 0.512, "b", fontsize=9, fontweight="bold", va="bottom"); fig.text(0.030, 0.512, "What changes the mixing (thin pieces)", fontsize=8.5, va="bottom")
+    fig.text(x0 + w + 0.055, 0.496, "points", fontsize=7, color=MUTED, ha="right", va="bottom")
     f = csv("force_mixing.csv"); a = fig.add_axes([0.752, 0.089, 0.24, 0.400])
-    for k, c, mk, t, xy, ha in (("H crush stiff 15", CRUSH, "o", "healthy,\nthick", (72, 9.5), "center"), ("H crush stiff 5", CRUSH, "s", "healthy,\nthin", (46, 34), "left"), ("E crush stiff 15", CRUSH, "^", "elderly,\nridge", (12, 5.5), "center"),
-                                ("T crush stiff 5", CRUSH, "D", "TMD", (37, 6), "left"), ("E slide stiff 15", SLIDE, "o", "elderly,\nredesigned\npath", (3, 40), "left")):
-        g = f[f.condition == k]; a.plot(g.peak_N, g.viewgum, mk, ms=4.4, mfc="none" if mk == "^" else c, mec=c if mk == "^" else "white", mew=0.9 if mk == "^" else 0.5, zorder=4 if mk == "^" else 3); a.text(*xy, t, fontsize=7.5, ha=ha, va="center", color=c)
-    a.set(xlim=(0, 84), ylim=(0, 52), xlabel="peak force per bite (N)", ylabel="mixing after 50 cycles (%)", xticks=[0, 20, 40, 60, 80], yticks=[0, 10, 20, 30, 40, 50])
+    for k, c, mk, t in (("H crush stiff 15", CRUSH, "o", "healthy, thick"), ("H crush stiff 5", CRUSH, "s", "healthy, thin"), ("T crush stiff 5", "#8E44AD", "D", "TMD, thin"),
+                        ("E crush stiff 15", CRUSH, "^", "elderly, ridge"), ("E slide stiff 15", SLIDE, "o", "elderly, grinding")):
+        g = f[f.condition == k]; a.plot(g.peak_N, g.viewgum, mk, ms=4.4, mfc="white" if mk == "^" else c, mec=c if mk == "^" else "white", mew=0.9 if mk == "^" else 0.5, zorder=4 if mk == "^" else 3, label=t)
+    a.legend(loc="lower left", bbox_to_anchor=(-0.235, 0.80), ncol=2, fontsize=7, handlelength=0.8, handletextpad=0.35, columnspacing=0.7, labelspacing=0.25, borderpad=0)
+    a.set(xlim=(0, 84), ylim=(0, 62), xlabel="peak force per bite (N)", ylabel="mixing (%)", xticks=[0, 20, 40, 60, 80], yticks=[0, 10, 20, 30, 40, 50]); a.spines["left"].set_bounds(0, 50); a.yaxis.set_label_coords(-0.15, 0.40)
     fig.text(0.700, 0.512, "c", fontsize=9, fontweight="bold", va="bottom"); fig.text(0.724, 0.512, "Stiff food: mixing and force", fontsize=8.5, va="bottom")
     save(fig, "fig_feeding")
 
@@ -327,9 +336,9 @@ def app_tracking():
     save(fig, "fig_app_tracking")
 
 
-ROWS = [("H crush stiff 15", "healthy, crushing, stiff thick"), ("H crush stiff 5", "healthy, crushing, stiff thin"), ("H slide soft 15", "healthy, redesigned path, soft thick"), ("H slide soft 5", "healthy, redesigned path, soft thin"),
-        ("E crush stiff 15", "elderly, crushing on ridge, stiff thick"), ("E slide stiff 15", "elderly, redesigned path, stiff thick"), ("E slide soft 5", "elderly, redesigned path, soft thin"),
-        ("T crush stiff 5", "TMD, crushing, stiff thin"), ("T crush soft 5", "TMD, crushing, soft thin"), ("H crush soft 5", "healthy, crushing, soft thin *"), ("H recorded soft 5", "healthy, human-based path, soft thin *"), ("T crush soft 5, 17 Dec", "TMD, crushing, soft thin *")]
+ROWS = [("H crush stiff 15", "healthy, crushing, stiff thick"), ("H crush stiff 5", "healthy, crushing, stiff thin"), ("H slide soft 15", "healthy, redesigned grinding, soft thick"), ("H slide soft 5", "healthy, redesigned grinding, soft thin"),
+        ("E crush stiff 15", "elderly, crushing on ridge, stiff thick"), ("E slide stiff 15", "elderly, redesigned grinding, stiff thick"), ("E slide soft 5", "elderly, redesigned grinding, soft thin"),
+        ("T crush stiff 5", "TMD, crushing, stiff thin"), ("T crush soft 5", "TMD, crushing, soft thin"), ("H crush soft 5", "healthy, crushing, soft thin *"), ("H recorded soft 5", "healthy, human-based grinding, soft thin *"), ("T crush soft 5, 17 Dec", "TMD, crushing, soft thin *")]
 
 
 def app_mixing():
@@ -340,7 +349,7 @@ def app_mixing():
         for _, v in g.groupby("piece"):
             v = v.sort_values("cycles"); a.plot(np.r_[0, v.cycles], np.r_[0, v.viewgum], color=c, lw=0.7, alpha=0.45)
         m = g.groupby("cycles").viewgum.agg(["mean", "size"]); m = m[m["size"] >= 4]; a.plot(np.r_[0, m.index], np.r_[0, m["mean"]], color=c, lw=1.8)
-        a.text(0, 1.03, name.replace("redesigned path, ", "redesigned path,\n").replace("human-based path, ", "human-based path,\n").replace("crushing on ridge, ", "crushing on ridge,\n").replace("crushing, ", "crushing,\n"), transform=a.transAxes, fontsize=7.5, va="bottom", linespacing=1.05); a.axhline(50, color=FAINT, lw=0.6)
+        a.text(0, 1.03, name.replace("redesigned grinding, ", "redesigned grinding,\n").replace("human-based grinding, ", "human-based grinding,\n").replace("crushing on ridge, ", "crushing on ridge,\n").replace("crushing, ", "crushing,\n"), transform=a.transAxes, fontsize=7.5, va="bottom", linespacing=1.05); a.axhline(50, color=FAINT, lw=0.6)
         a.set(xlim=(0, 100), ylim=(-6, 100), xticks=[0, 25, 50, 75, 100], yticks=[0, 50, 100])
     for a in axs[-1]:
         a.set_xlabel("chewing cycles")
@@ -361,7 +370,7 @@ def app_pieces():
     for j in range(5):
         ax.text(x0 + j * (2 * s + gap) + s, H - 0.10, f"piece {j + 1}", fontsize=7.5, ha="center", va="center")
     for i, (k, name) in enumerate(ROWS):
-        y = H - 0.24 - P * (i + 0.5) + 0.03; a, b = name.split(", ", 1); ax.text(0, y, a + ",\n" + (b.replace("redesigned path, ", "redesigned path,\n") if "redesigned" in b else b.replace("human-based path, ", "human-based path,\n").replace("crushing on ridge, ", "crushing on ridge,\n").replace("crushing, ", "crushing,\n")), fontsize=7.5, va="center", linespacing=1.05)
+        y = H - 0.24 - P * (i + 0.5) + 0.03; a, b = name.split(", ", 1); ax.text(0, y, a + ",\n" + (b.replace("redesigned grinding, ", "redesigned grinding,\n") if "redesigned" in b else b.replace("human-based grinding, ", "human-based grinding,\n").replace("crushing on ridge, ", "crushing on ridge,\n").replace("crushing, ", "crushing,\n")), fontsize=7.5, va="center", linespacing=1.05)
         for j, lab in enumerate(an.COND[k][0]):
             for q, side in enumerate("AB"):
                 put(os.path.join(PIECES, f"{lab}_50_{side}.png"), x0 + j * (2 * s + gap) + q * s, y)

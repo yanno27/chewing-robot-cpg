@@ -4,10 +4,10 @@ Yellow and blue pieces are chewed, photographed in a light box and scored by how
 
 | Script | What it does |
 |---|---|
-| `score_specimens.py` | finds the piece on each photograph of a folder and measures its hue spread, as ViewGum does; writes the scores and a contact sheet to check the outlines |
+| `score_specimens.py` | finds the piece on each photograph of a folder and measures its hue spread with the formula of ViewGum; writes the scores and a contact sheet to check the outlines |
 | `score_wide.py` | the same, for photographs taken from further away |
-| `piece_scores.py` | puts the scores on a scale from unchewed (0 %) to mixed by hand (100 %), both faces pooled: the main score of the report, and the corrected score |
-| `rebalanced_score.py` | the rebalanced score, which corrects for a face that shows more of one colour |
+| `piece_scores.py` | puts the scores on a scale from unchewed (0 %) to mixed by hand (100 %), both faces pooled: the score of the report, and a variant that weights both colours equally (corrected score) |
+| `rebalanced_score.py` | a second variant, which brings the unmixed colours back to their shares in the unchewed piece (rebalanced score) |
 | `viewgum_score.py` | the formulas, and a check of single images against ViewGum 1.4 |
 
 ```
